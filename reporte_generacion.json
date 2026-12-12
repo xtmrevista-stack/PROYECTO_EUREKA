@@ -1,0 +1,187 @@
+{
+  "generado": "2026-12-12 22:57 UTC",
+  "fuentes_totales": 582,
+  "fuentes_con_entradas": 556,
+  "fuentes_vacias": [
+    {
+      "fuente": "ARXIV CS AI",
+      "url": "https://arxiv.org/rss/cs.AI"
+    },
+    {
+      "fuente": "ARXIV FÍSICA CUÁNTICA",
+      "url": "https://arxiv.org/rss/quant-ph"
+    },
+    {
+      "fuente": "INDEPENDENT CIENCIA",
+      "url": "https://www.independent.co.uk/news/science/rss"
+    }
+  ],
+  "fuentes_error": [
+    {
+      "fuente": "ANID CHILE",
+      "url": "https://anid.cl/feed/",
+      "error": "403 Client Error: Forbidden for url: https://anid.cl/feed/"
+    },
+    {
+      "fuente": "NASA JPL",
+      "url": "https://www.jpl.nasa.gov/feeds/news",
+      "error": "403 Client Error: Forbidden for url: https://www.jpl.nasa.gov/feeds/news"
+    },
+    {
+      "fuente": "LOS ALAMOS LAB [RSS portada]",
+      "url": "https://www.lanl.gov/rss.xml",
+      "error": "404 Client Error: Not Found for url: https://www.lanl.gov/rss.xml"
+    },
+    {
+      "fuente": "TOYOTA RESEARCH INSTITUTE NEWS",
+      "url": "https://www.tri.global/rss.xml",
+      "error": "403 Client Error: Forbidden for url: https://www.tri.global/rss.xml"
+    },
+    {
+      "fuente": "MDPI",
+      "url": "https://www.mdpi.com/rss",
+      "error": "403 Client Error: Forbidden for url: https://www.mdpi.com/rss"
+    },
+    {
+      "fuente": "ARXIV Q-BIO",
+      "url": "https://arxiv.org/rss/q-bio",
+      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/q-bio"
+    },
+    {
+      "fuente": "ARXIV CS.RO",
+      "url": "https://arxiv.org/rss/cs.RO",
+      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/cs.RO"
+    },
+    {
+      "fuente": "ARXIV CS.CL",
+      "url": "https://arxiv.org/rss/cs.CL",
+      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/cs.CL"
+    },
+    {
+      "fuente": "ARXIV CS.LG",
+      "url": "https://arxiv.org/rss/cs.LG",
+      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/cs.LG"
+    },
+    {
+      "fuente": "PIB INDIA CIENCIA",
+      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+      "error": "403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"
+    },
+    {
+      "fuente": "UFSC",
+      "url": "https://noticias.ufsc.br/feed/",
+      "error": "HTTPSConnectionPool(host='noticias.ufsc.br', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='noticias.ufsc.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+    },
+    {
+      "fuente": "CBC HEALTH",
+      "url": "https://www.cbc.ca/cmlink/rss-health",
+      "error": "HTTPSConnectionPool(host='www.cbc.ca', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "fuente": "CBC TECHNOLOGY",
+      "url": "https://www.cbc.ca/cmlink/rss-technology",
+      "error": "HTTPSConnectionPool(host='www.cbc.ca', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "fuente": "CSIC",
+      "url": "https://www.csic.es/es/rss.xml",
+      "error": "HTTPSConnectionPool(host='www.csic.es', port=443): Max retries exceeded with url: /es/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.csic.es', port=443) at 0x7fe0d896f230>, 'Connection to www.csic.es timed out. (connect timeout=12)'))"
+    },
+    {
+      "fuente": "ROYAL IRISH ACADEMY",
+      "url": "https://www.ria.ie/feed/",
+      "error": "403 Client Error: Forbidden for url: https://www.ria.ie/feed/"
+    },
+    {
+      "fuente": "SLOVENSKA AKADEMIA VIED",
+      "url": "https://www.sav.sk/rss/",
+      "error": "HTTPSConnectionPool(host='www.sav.sk', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "fuente": "CNR ITALIA",
+      "url": "https://www.cnr.it/news/rss",
+      "error": "HTTPSConnectionPool(host='www.cnr.it', port=443): Max retries exceeded with url: /news/rss (Caused by SSLError(SSLError(1, '[SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)')))"
+    },
+    {
+      "fuente": "NEC PRESS",
+      "url": "https://www.nec.com/en/press/rss.xml",
+      "error": "403 Client Error: Forbidden for url: https://www.nec.com/en/press/rss.xml"
+    },
+    {
+      "fuente": "CIMAT",
+      "url": "https://www.cimat.mx/feed/",
+      "error": "403 Client Error: Forbidden for url: https://www.cimat.mx/feed/"
+    },
+    {
+      "fuente": "ENS PARIS",
+      "url": "https://www.ens.psl.eu/rss.xml",
+      "error": "HTTPSConnectionPool(host='www.ens.psl.eu', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "fuente": "TECH IN ASIA",
+      "url": "https://www.techinasia.com/feed",
+      "error": "403 Client Error: Forbidden for url: https://www.techinasia.com/feed"
+    },
+    {
+      "fuente": "U. ESTATAL DE NOVOSIBIRSK RSS",
+      "url": "https://nsu.ru/n/media/news/rss/",
+      "error": "403 Client Error: Forbidden for url: https://nsu.ru/n/media/news/rss/"
+    },
+    {
+      "fuente": "U. THAMMASAT EN",
+      "url": "https://tu.ac.th/en/feed",
+      "error": "HTTPSConnectionPool(host='tu.ac.th', port=443): Read timed out. (read timeout=12)"
+    }
+  ],
+  "entradas": 150,
+  "con_imagen": 144,
+  "en_espanol": 150,
+  "sin_traducir": 0,
+  "descartadas_sin_traducir": 0,
+  "en_ingles_marcado": 0,
+  "por_idioma_original": {
+    "cs": 1,
+    "da": 1,
+    "de": 7,
+    "en": 79,
+    "es": 19,
+    "fi": 1,
+    "fr": 5,
+    "hu": 3,
+    "it": 3,
+    "ja": 2,
+    "nb": 1,
+    "nl": 7,
+    "pl": 4,
+    "pt": 5,
+    "ro": 4,
+    "ru": 3,
+    "und": 2,
+    "zh": 3
+  },
+  "rango_fechas": "2026-12-11 a 2026-12-12",
+  "por_area": {
+    "ANTROPOLOGÍA": 1,
+    "ARQUITECTURA": 2,
+    "ARTES PLÁSTICAS": 5,
+    "BIOLOGÍA": 9,
+    "BIOTECNOLOGÍA": 4,
+    "CIENCIA": 28,
+    "CIENCIAS SOCIALES": 4,
+    "CLIMA": 7,
+    "COMUNICACIÓN": 1,
+    "ENERGÍA": 7,
+    "ESPACIO": 20,
+    "FILOSOFÍA": 1,
+    "FÍSICA": 7,
+    "IA": 2,
+    "INTELIGENCIA ARTIFICIAL": 11,
+    "MATEMÁTICAS": 2,
+    "NEUROCIENCIA": 4,
+    "PSICOANÁLISIS": 2,
+    "PSICOLOGÍA": 2,
+    "QUÍMICA": 3,
+    "SALUD": 12,
+    "TECNOLOGÍA": 16
+  }
+}
