@@ -29,9 +29,10 @@ Esta v2, solo feedparser + requests + BeautifulSoup:
     escritura (árabe, japonés, chino, ruso...) y palabras frecuentes
     (francés, alemán, neerlandés, portugués, italiano...). Cadena:
     clave oficial si existe en el entorno (Azure/DeepL/Google Cloud) ->
-    Argos Translate offline (directo xx->es solo existe en->es y pt->es;
-    el resto pivota xx->en->es, modelos ~90 MB en caché) -> endpoint gtx
-    de Google con reintentos -> MyMemory -> LibreTranslate configurado.
+    endpoint gtx de Google sin llave (mejor calidad probada fase 6; si
+    da 429 repetido se marca muerto) -> NLLB-200 distilled 600M offline
+    (CTranslate2 int8, pivote xx->en->es en el modelo) -> Argos offline
+    -> MyMemory -> LibreTranslate configurado. Ver TRADUCCION.md fase 6.
     Cada noticia guarda idioma_original e idioma="es".
     Fase 4: si todo falla, la noticia se DESCARTA de esa corrida;
     ninguna noticia visible queda sin traducir ni marcada "[XX]".

@@ -26,7 +26,18 @@ y multilingües de la fase 3):
     1. API oficial con clave si existe en el entorno:
        AZURE_TRANSLATOR_KEY + AZURE_TRANSLATOR_REGION, DEEPL_API_KEY o
        GOOGLE_TRANSLATE_API_KEY.
-    2. Argos Translate offline, si está instalado (sin cuota ni clave).
+    2. Endpoint gtx de Google (sin clave; mejor calidad en las pruebas
+       del 12 dic 2026, pero no oficial y con límite por IP: si da 429
+       repetido se marca muerta en esta corrida y sigue la cadena).
+    3. NLLB-200 distilled 600M de Meta, offline con CTranslate2 int8
+       (~620 MB en caché, sin cuota ni clave; 200 idiomas). Probado:
+       directo xx->es falla en pares poco frecuentes (de "Froschart"
+       -> "helado", nl "kikker" -> "cucaracha", da "meteorsværmen" ->
+       "parásito"), así que para xx!=en pivota xx->en->es DENTRO del
+       mismo modelo, con lo que acertó las 10 frases de prueba
+       (incl. hr, que Argos no tiene). Licencia CC-BY-NC 4.0:
+       uso no comercial. Se desactiva con NLLB_DESACTIVADO=1.
+    4. Argos Translate offline, si está instalado (sin cuota ni clave).
        Directo xx->es si existe modelo; si no, pivote xx->en->es.
        OJO, verificado en el índice real de paquetes Argos (100 paquetes):
        directos a español SOLO existen en->es y pt->es; para fr, de, nl,
@@ -37,17 +48,16 @@ y multilingües de la fase 3):
        (~/.local/share/argos-translate/packages, ~90 MB por modelo).
        Se puede desactivar con ARGOS_AUTO_INSTALAR=0 (p. ej. sin red:
        entonces Argos solo usa lo ya instalado y la cadena sigue).
-    3. Endpoint no oficial de Google (client=gtx) con sl=<origen|auto>,
-       pausa y reintentos ante HTTP 429.
-    4. MyMemory API directa (cuota diaria por IP; sube si se define
+    5. MyMemory API directa (cuota diaria por IP; sube si se define
        MYMEMORY_EMAIL con un email registrado). Necesita código origen.
-    5. LibreTranslate solo si LIBRETRANSLATE_URL está configurada
+    6. LibreTranslate solo si LIBRETRANSLATE_URL está configurada
        (las instancias públicas sin clave no respondieron en las pruebas).
-    6. Si todo falla: devuelve el texto original marcado con el código
+    7. Si todo falla: devuelve el texto original marcado con el código
        del idioma original, p. ej. "[FR] ", "[AR] ", "[??] " si ni el
        idioma se pudo detectar. Nunca inventa una traducción.
 
-Dependencias: solo `requests` (ya la usa el generador). Argos es opcional.
+Dependencias: solo `requests`. NLLB (ctranslate2+sentencepiece+
+huggingface_hub) y Argos son opcionales: si no están, se saltan.
 """
 
 import os
@@ -67,6 +77,8 @@ _argos = None                # módulo translate de Argos, o False si no está
 _argos_pares = None          # set de (desde, hasta) instalados, o None
 _argos_indice = None         # paquetes disponibles según el índice, o None
 _vias_muertas = set()        # vías que fallaron por cuota/clave en esta corrida
+_nllb = None                 # (translator, sentencepiece) o False
+_fallos_gtx = 0              # 429 seguidos en gtx
 
 
 def _log(msg):
@@ -457,6 +469,90 @@ def _via_argos(texto, origen, dest):
     return resultado
 
 
+# ------------------------------------------------- NLLB-200 (Meta, offline)
+# Códigos FLORES-200 por código ISO usado en este módulo.
+_FLORES = {
+    "en": "eng_Latn", "es": "spa_Latn", "fr": "fra_Latn", "de": "deu_Latn",
+    "nl": "nld_Latn", "ar": "arb_Arab", "fa": "pes_Arab", "ur": "urd_Arab",
+    "ja": "jpn_Jpan", "zh": "zho_Hans", "ru": "rus_Cyrl", "uk": "ukr_Cyrl",
+    "da": "dan_Latn", "hr": "hrv_Latn", "id": "ind_Latn", "pt": "por_Latn",
+    "it": "ita_Latn", "ko": "kor_Hang", "pl": "pol_Latn", "cs": "ces_Latn",
+    "sk": "slk_Latn", "sl": "slv_Latn", "ro": "ron_Latn", "hu": "hun_Latn",
+    "fi": "fin_Latn", "sv": "swe_Latn", "nb": "nob_Latn", "no": "nob_Latn",
+    "tr": "tur_Latn", "el": "ell_Grek", "he": "heb_Hebr", "hi": "hin_Deva",
+    "bn": "ben_Beng", "th": "tha_Thai", "vi": "vie_Latn", "ca": "cat_Latn",
+    "gl": "glg_Latn", "ms": "zsm_Latn", "sq": "als_Latn", "et": "est_Latn",
+    "lt": "lit_Latn", "lv": "lvs_Latn", "bg": "bul_Cyrl", "sr": "srp_Cyrl",
+    "mk": "mkd_Cyrl", "bs": "bos_Latn", "ga": "gle_Latn", "cy": "cym_Latn",
+    "eu": "eus_Latn", "is": "isl_Latn", "mt": "mlt_Latn", "af": "afr_Latn",
+    "sw": "swh_Latn", "tl": "tgl_Latn", "fil": "tgl_Latn",
+}
+_NLLB_REPO = os.environ.get(
+    "NLLB_REPO_CT2", "JustFrederik/nllb-200-distilled-600M-ct2-int8")
+
+
+def _cargar_nllb():
+    """Carga NLLB-200 distilled 600M en CTranslate2 int8, o None.
+
+    El modelo (~620 MB) se descarga una sola vez a la caché de
+    Hugging Face (HF_HOME); en GitHub Actions va en actions/cache.
+    """
+    global _nllb
+    if _nllb is not None:
+        return _nllb or None
+    if os.environ.get("NLLB_DESACTIVADO") == "1":
+        _nllb = False
+        return None
+    try:
+        import ctranslate2
+        import sentencepiece as spm
+        from huggingface_hub import hf_hub_download, snapshot_download
+        ruta = os.environ.get("NLLB_MODELO_CT2") or snapshot_download(_NLLB_REPO)
+        tok = hf_hub_download("facebook/nllb-200-distilled-600M",
+                              "sentencepiece.bpe.model")
+        sp = spm.SentencePieceProcessor()
+        sp.load(tok)
+        traductor = ctranslate2.Translator(
+            ruta, device="cpu", compute_type="int8",
+            inter_threads=int(os.environ.get("NLLB_INTER_THREADS", "2")),
+            intra_threads=int(os.environ.get("NLLB_INTRA_THREADS", "4")))
+        _nllb = (traductor, sp)
+        _log("NLLB-200 distilled 600M (CT2 int8) cargado.")
+    except Exception as e:
+        _log(f"NLLB no disponible: {type(e).__name__}: {e}")
+        _nllb = False
+        return None
+    return _nllb
+
+
+def _nllb_traducir_frases(frases, origen, dest):
+    traductor, sp = _cargar_nllb()
+    entradas = [sp.encode(f, out_type=str) + ["</s>", _FLORES[origen]]
+                for f in frases]
+    resultados = traductor.translate_batch(
+        entradas, target_prefix=[[_FLORES[dest]]] * len(frases),
+        beam_size=4, max_decoding_length=512)
+    return [sp.decode(r.hypotheses[0][1:]) for r in resultados]
+
+
+def _via_nllb(texto, origen, dest):
+    if origen == "und" or origen not in _FLORES or dest not in _FLORES:
+        return None
+    if _cargar_nllb() is None:
+        return None
+    # NLLB trabaja por frases (máx. ~1024 tokens): trocear por oración.
+    frases = [f.strip() for f in re.split(r"(?<=[.!?…])\s+", texto)
+              if f.strip()] or [texto]
+    if origen != "en" and dest != "en":
+        # Directo xx->es es débil en pares poco frecuentes (probado
+        # 12 dic 2026: de/nl/da con errores graves); el pivote por
+        # inglés dentro del mismo modelo acertó las 10 frases prueba.
+        frases = _nllb_traducir_frases(frases, origen, "en")
+        origen = "en"
+    return " ".join(_nllb_traducir_frases(frases, origen, dest))
+
+
+
 def _via_google_gtx(texto, origen, dest):
     """Endpoint no oficial translate.googleapis.com (client=gtx).
 
@@ -486,11 +582,17 @@ def _via_google_gtx(texto, origen, dest):
             espera *= 2
             continue
         if r.status_code == 200:
+            globals()["_fallos_gtx"] = 0
             return "".join(seg[0] for seg in r.json()[0] if seg and seg[0])
         if r.status_code == 429 and intento < REINTENTOS_GTX - 1:
             time.sleep(espera)
             espera *= 2
             continue
+        if r.status_code == 429:
+            globals()["_fallos_gtx"] = globals().get("_fallos_gtx", 0) + 1
+            if globals()["_fallos_gtx"] >= 3:
+                _vias_muertas.add("google_gtx")
+                _log("gtx dio 429 repetido; se marca muerta en esta corrida.")
         r.raise_for_status()
     return None
 
@@ -537,8 +639,9 @@ _VIAS = [
     ("azure", _via_azure, 9000),
     ("deepl", _via_deepl, 9000),
     ("google_cloud", _via_google_cloud, 9000),
-    ("argos", _via_argos, 4000),
     ("google_gtx", _via_google_gtx, 1800),
+    ("nllb", _via_nllb, 4000),
+    ("argos", _via_argos, 4000),
     ("mymemory", _via_mymemory, 450),   # MyMemory limita q a ~500 caracteres
     ("libretranslate", _via_libretranslate, 4000),
 ]

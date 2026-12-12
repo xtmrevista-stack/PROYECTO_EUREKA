@@ -271,3 +271,90 @@ Nota fase 3: algunos modelos Argos necesitan `sacremoses>=0.0.53,<0.2` en la ins
 - El generador ya no marca `[DA]`/`[HR]`/`[ID]`: si título o resumen no
   se pueden traducir al español, la noticia se descarta de esa corrida.
   Se seleccionan candidatas de más (1,4×) para seguir llegando a 150.
+
+## Fase 6 (12 dic 2026): mejorar la calidad — DeepL, NLLB y demás opciones
+
+El usuario notó traducciones malas y pidió revisar DeepL y otras opciones.
+Volumen Eureka: 150 títulos+resúmenes ≈ 40–60 mil caracteres/día
+≈ 1,2–1,8 millones/mes. Eso manda: una cuota gratis mensual menor que
+eso no alcanza sola.
+
+### Cuotas gratis verificadas en web (12 dic 2026)
+
+| Opción | Gratis real | ¿Llave/cuenta? | ¿Alcanza para Eureka? |
+|---|---|---|---|
+| **DeepL API** | OJO, cambió: el plan nuevo **Developer da 1.000.000 de caracteres UNA SOLA VEZ, no se renueva** (support.deepl.com, "DeepL API plans", consultado 12 dic 2026). El viejo API Free de 500.000/mes ya no acepta altas nuevas. | Sí, cuenta DeepL | No como solución permanente: 1 millón total ≈ menos de un mes de Eureka. Después, Growth de pago. |
+| **Azure Translator F0** | **2.000.000 caracteres/mes, gratis permanente** (verificado nov–dic 2026 en varias fuentes contra la página de precios de Azure) | Sí, cuenta Azure (tarjeta para verificar identidad) | **Sí, es la única cuota gratis mensual que cubre Eureka entero** (1,2–1,8 M/mes). |
+| **Google Cloud Translation** | 500.000 caracteres/mes gratis, luego $20/millón | Sí, cuenta Google Cloud con facturación/tarjeta | No sola: cubre ~1/3 del mes. |
+| LibreTranslate público | Sin clave no respondió (pruebas fase 2); libretranslate.com exige clave de pago. Autoalojado usa modelos Argos: misma calidad que Argos. | — | No mejora calidad. |
+| MyMemory | Cuota diaria por IP, agotada en pruebas (429) | No | No. |
+
+### Modelos locales sin llave, probados/comparados
+
+| Modelo | Calidad | Idiomas → español | Tamaño / velocidad CPU | Licencia |
+|---|---|---|---|---|
+| **NLLB-200 distilled 600M (Meta), CTranslate2 int8** | Buena; ver prueba abajo | 200 idiomas. Directo xx→es débil en pares raros; pivote xx→en→es en el mismo modelo, excelente en la prueba | ~620 MB en caché; ~1,7–3,9 s/frase en esta VM (1,5 CPU), el doble con pivote | CC-BY-NC 4.0 (no comercial) |
+| Argos (actual) | Regular; pivote xx→en→es, errores como ja "rana"→"guirrones"; no tiene croata | Directo solo en→es y pt→es | ~90 MB/modelo, 0,2–0,3 s/frase | MIT / modelos CC |
+| MarianMT/OPUS-MT Helsinki-NLP | Parecida a Argos (Argos se basa en OPUS-MT) | Un modelo por par (~300 MB c/u); habría que bajar decenas | Rápido, <0,15 s/frase | CC-BY/Apache |
+| MADLAD-400 3B (Google) | Muy buena, comparable a NLLB 3.3B | 400+ idiomas, directo | ~1,65 GB int8, 1–3 s/frase o más; pesado para Actions diario | Apache 2.0 |
+| Bergamot (Mozilla) | Parecida a OPUS-MT, pensado para navegador | Pocos pares | Ligero | MPL |
+| SeamlessM4T v2 (Meta) | Buena, pero es voz+texto, 2,3B, ~5 GB | ~100 idiomas texto | Pesado para esto | CC-BY-NC |
+
+### Prueba real (12 dic 2026, 10 frases, misma frase "nueva especie de rana…")
+
+En en/fr/zh/ru/ar todos acertaron. Diferencias concretas:
+
+- **de** "eine neue Froschart": Argos ✓ "nueva especie de rana";
+  NLLB directo ✗ "un nuevo **helado**"; NLLB pivote ✓; Google gtx ✓.
+- **nl** "een nieuwe kikkersoort": Argos ✓; NLLB directo ✗ "nueva
+  especie de **cucaracha**"; NLLB pivote ✓; gtx ✓.
+- **da** "Se meteorsværmen Geminiderne danse": Argos falló (dependencia);
+  NLLB directo ✗ "Ver el **parásito** de meteoros"; NLLB pivote ✓
+  "Vea la lluvia de meteoros…"; gtx ✓ mejor: "observe cómo baila la
+  lluvia de meteoritos Gemínidas".
+- **ja**: Argos ✗ "nuevas especies de **guirrones**"; NLLB directo y
+  pivote ✓; gtx ✓.
+- **hr**: Argos ✗ no tiene modelo croata; NLLB directo y pivote ✓; gtx ✓.
+- **Google gtx (sin llave) fue el mejor en las 10**, pero es un endpoint
+  no oficial con límite por IP (429 ocasional en fases anteriores).
+
+### Cadena nueva (fase 6, en traductor_fallback.py)
+
+1. API con llave si existe en secrets: Azure → DeepL → Google Cloud.
+2. **Google gtx sin llave** (mejor calidad probada; si da 429 repetido
+   se marca muerta en esa corrida y sigue la cadena).
+3. **NLLB-200 distilled 600M offline** (CTranslate2 int8, pivote
+   xx→en→es dentro del modelo; sin cuota ni llave; ~620 MB en caché).
+4. Argos offline (respaldo rápido).
+5. MyMemory → LibreTranslate configurado. Si todo falla, la noticia
+   se descarta (fase 4): ninguna visible sin traducir.
+
+En GitHub Actions diario cabe: gtx resuelve la mayoría en minutos;
+si su IP es bloqueada, NLLB traduce todo offline (más lento, decenas
+de minutos en el peor caso, dentro del límite de 6 h de Actions).
+El modelo NLLB se guarda en actions/cache (ver workflow local).
+
+### Cómo obtener una llave gratis (opcional, mejora a calidad comercial)
+
+La llave NUNCA se comparte en chat: va directo en GitHub Secrets
+(repo PROYECTO_EUREKA → Settings → Secrets and variables → Actions →
+New repository secret).
+
+**Azure (recomendada: 2 millones/mes gratis, cubre Eureka):**
+1. Crear cuenta en azure.microsoft.com (pide tarjeta para verificar,
+   no cobra en el nivel F0).
+2. En el portal de Azure, crear un recurso "Translator" y elegir el
+   nivel de precios **Free F0**.
+3. En el recurso, "Keys and Endpoint": copiar KEY 1 y la región.
+4. En GitHub Secrets crear `AZURE_TRANSLATOR_KEY` y
+   `AZURE_TRANSLATOR_REGION` con esos valores.
+
+**DeepL (1 millón una sola vez, no se renueva):**
+1. Crear cuenta en deepl.com y elegir el plan API **Developer** (gratis).
+2. En la cuenta, pestaña de claves API, copiar la clave.
+3. En GitHub Secrets crear `DEEPL_API_KEY`. Al agotarse el millón,
+   la cadena sigue sola con gtx/NLLB/Argos.
+
+**Google Cloud (500.000/mes):** crear proyecto en console.cloud.google.com,
+activar Cloud Translation API y facturación, crear clave API y guardarla
+como secreto `GOOGLE_TRANSLATE_API_KEY`.
