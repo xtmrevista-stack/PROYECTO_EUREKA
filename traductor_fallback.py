@@ -580,6 +580,21 @@ def traducir_con_info(texto, dest="es", idioma_origen=None):
         if any(p is None for p in partes):
             continue  # vía no configurada / sin modelo para este par
         resultado = " ".join(p.strip() for p in partes).strip()
+        # Fase 4: Argos a veces devuelve el texto idéntico (p. ej. en->es
+        # con "Star shots over Denmark...") y lo daba por traducido.
+        # Si la salida es idéntica a la entrada y hay varias palabras,
+        # esa vía no tradujo: se prueba la siguiente (gtx, etc.).
+        if resultado and resultado.strip().lower() == texto.strip().lower() and len(texto.split()) > 3:
+            _log(f"{nombre} devolvió el texto idéntico ({origen}->{dest}); se prueba otra vía.")
+            continue
+        # Fase 4: el pivote Argos xx->en->es a veces se queda en inglés
+        # (da->en bien, en->es devuelve el inglés tal cual). Si la salida
+        # se detecta claramente en otro idioma, no es español: otra vía.
+        if resultado and dest == "es" and len(resultado.split()) > 4:
+            salida = detectar_idioma(resultado)
+            if salida not in ("es", "und"):
+                _log(f"{nombre} dejó la salida en {salida}, no en español; se prueba otra vía.")
+                continue
         if resultado:
             return {"texto": resultado, "ok": True,
                     "idioma_original": origen, "idioma": dest,

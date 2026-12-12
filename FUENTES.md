@@ -1,148 +1,33 @@
-# Proyecto Eureka — fuentes (fase 3, 12 dic 2026)
+# Proyecto Eureka — fuentes (fase 4, 12 dic 2026)
 
-**Total registrado: 2084 fuentes.** Funcionan hoy, verificadas con petición real al RSS: **707** en `fuentes.json`. No respondieron / sin RSS público localizado: **1377** en `fuentes_fallidas.json` (se conservan todas para reintentar; un fallo no demuestra que el feed no exista, puede ser bloqueo 403/proxy).
+**Alcance corregido por el usuario:** solo ciencia, tecnología, descubrimientos, invenciones y humanidades (ciencias sociales, exactas, biológicas y médicas, psicoanálisis, psicología, filosofía, antropología, sociología, comunicación, estética, artes plásticas y arquitectura). Sin noticias generales, deportes, sucesos, política general ni farándula.
 
-Empresas de IA incluidas que funcionan: Meta Newsroom y Meta AI (tag AI), OpenAI, Google DeepMind/AI/Research, Microsoft Research/Cloud, Mistral AI, Hugging Face, NVIDIA, Apple ML, Amazon Science, IBM Research, Samsung, Qwen, Yandex, Stability AI, ARM y decenas más. Sin RSS público accesible hoy: Anthropic, xAI, Cohere, DeepSeek, Baidu, Tencent AI, ByteDance, Moonshot/Kimi, Zhipu, Sber, VK (quedan registradas como fallidas).
+**Total registrado: 2084 fuentes.** Activas y verificadas en `fuentes.json`: **591**. Retiradas en fase 4 por generalistas/mediocres: **116** (detalle en `fuentes_retiradas_fase4.json`, también en `fuentes_fallidas.json` con motivo, para que no vuelvan a entrar). No respondieron / sin RSS público / retiradas: **1493** en `fuentes_fallidas.json`.
 
-## Que funcionan, por país
-| País | Fuentes |
-|---|---|
-| Internacional | 187 |
-| Global | 39 |
-| EEUU | 38 |
-| Estados Unidos | 36 |
-| Alemania | 24 |
-| Rusia | 22 |
-| Francia | 20 |
-| Japón | 20 |
-| Italia | 17 |
-| España | 14 |
-| Países Bajos | 12 |
-| Canadá | 11 |
-| India | 11 |
-| Reino Unido | 11 |
-| China | 10 |
-| México | 10 |
-| Brasil | 8 |
-| Turquía | 8 |
-| Australia | 7 |
-| Nigeria | 7 |
-| Polonia | 7 |
-| Argentina | 6 |
-| Chile | 6 |
-| Corea del Sur | 6 |
-| Irán | 6 |
-| Israel | 6 |
-| Rumanía | 6 |
-| Austria | 5 |
-| Bélgica | 5 |
-| Chequia | 5 |
-| Cuba | 5 |
-| Filipinas | 5 |
-| Grecia | 5 |
-| Hong Kong | 5 |
-| Hungría | 5 |
-| Indonesia | 5 |
-| Pakistán | 5 |
-| Suecia | 5 |
-| Emiratos Árabes Unidos | 4 |
-| Finlandia | 4 |
-| Irlanda | 4 |
-| Malasia | 4 |
-| Qatar | 4 |
-| Singapur | 4 |
-| Sudáfrica | 4 |
-| Taiwán | 4 |
-| Ucrania | 4 |
-| Vietnam | 4 |
-| Colombia | 3 |
-| Kazajistán | 3 |
-| Noruega | 3 |
-| Nueva Zelanda | 3 |
-| Perú | 3 |
-| Portugal | 3 |
-| Suiza | 3 |
-| Arabia Saudita | 2 |
-| Bulgaria | 2 |
-| Croacia | 2 |
-| Dinamarca | 2 |
-| Egipto | 2 |
-| Eslovaquia | 2 |
-| Ghana | 2 |
-| Paraguay | 2 |
-| Tailandia | 2 |
-| Argelia | 1 |
-| Bangladés | 1 |
-| Bolivia | 1 |
-| Costa Rica | 1 |
-| Costa de Marfil | 1 |
-| El Salvador | 1 |
-| Estonia | 1 |
-| Guatemala | 1 |
-| Islandia | 1 |
-| Lituania | 1 |
-| Marruecos | 1 |
-| Mozambique | 1 |
-| Nicaragua | 1 |
-| Panamá | 1 |
-| Puerto Rico | 1 |
-| Serbia | 1 |
-| Uruguay | 1 |
-| Venezuela | 1 |
+Antes (fase 3): 707 activas, 81 de NOTICIAS GENERALES. Ahora: 591 activas, **0 de NOTICIAS GENERALES**.
 
-## Que funcionan, por idioma
-| Idioma | Fuentes |
-|---|---|
-| en | 466 |
-| es | 58 |
-| de | 25 |
-| fr | 23 |
-| ru | 18 |
-| it | 16 |
-| pt | 12 |
-| nl | 12 |
-| ja | 9 |
-| pl | 7 |
-| ro | 6 |
-| cs | 5 |
-| el | 5 |
-| hu | 5 |
-| zh | 3 |
-| fi | 3 |
-| id | 3 |
-| fa | 3 |
-| ar | 3 |
-| no | 3 |
-| sv | 3 |
-| tr | 3 |
-| vi | 3 |
-| bg | 2 |
-| hr | 2 |
-| da | 2 |
-| sk | 2 |
-| et | 1 |
-| is | 1 |
-| he | 1 |
-| lt | 1 |
-| sr | 1 |
+Se conservan: revistas y medios de ciencia/tecnología (Science, Nature y sus revistas, ScienceAlert, Science News, phys.org, Tech Xplore, Medical Xpress, New Scientist, Live Science, Physics World, etc.), agencias de investigación (NASA, ESA, CERN, CNRS, Max Planck/Fraunhofer/Leibniz, RIKEN, CAS, CSIC, CONACYT, etc.), empresas de IA (Meta, OpenAI, Mistral, Qwen, Yandex, Stability AI, DeepMind, Microsoft, NVIDIA, etc.; Anthropic registrada sin RSS público), universidades del ranking mundial y sus agencias/boletines, y fuentes específicas de humanidades y ciencias sociales.
 
-## Que funcionan, por área
+Ejemplos retiradas: INQUIRER FILIPINAS, GMA NEWS PH, PHILSTAR, RAPPLER, AL JAZEERA, TASS, RIA NOVOSTI, RT, NHK NOTICIAS, JAPAN TIMES, KOREA HERALD, HAARETZ, GRANMA, DW ENGLISH, UN NEWS, BUG.HR e INDEX ZNANOST HR (feed amplio con sucesos/deportes/música), CIPER, LA SILLA VACIA, JACOBIN, HESPRESS, PREMIUM TIMES, ECONOMIC TIMES, BBC CULTURA (entretenimiento) y portadas generalistas como ZEIT/DIE PRESSE/DE STANDAARD sin sección de ciencia en la URL.
+
+El generador además descarta por tema (deportes, sucesos/policial, política general, farándula, mercados, actos administrativos universitarios) y exige relevancia ciencia/tecnología/humanidades en título/resumen.
+
+## Activas por área
 | Área | Fuentes |
 |---|---|
-| CIENCIA | 291 |
-| NOTICIAS GENERALES | 81 |
-| TECNOLOGÍA | 63 |
+| CIENCIA | 282 |
+| TECNOLOGÍA | 61 |
 | IA | 57 |
 | SALUD | 30 |
-| CIENCIAS SOCIALES | 27 |
-| CULTURA | 21 |
 | CLIMA | 19 |
-| ESPACIO | 17 |
+| CULTURA | 18 |
+| ESPACIO | 16 |
 | FÍSICA | 13 |
 | INTELIGENCIA ARTIFICIAL | 12 |
 | BIOLOGÍA | 10 |
 | ARQUITECTURA | 8 |
 | ARTES PLÁSTICAS | 8 |
+| CIENCIAS SOCIALES | 7 |
 | BIOTECNOLOGÍA | 7 |
 | FILOSOFÍA | 7 |
 | COMUNICACIÓN | 6 |
@@ -155,4 +40,107 @@ Empresas de IA incluidas que funcionan: Meta Newsroom y Meta AI (tag AI), OpenAI
 | SOCIOLOGÍA | 2 |
 | ANTROPOLOGÍA | 2 |
 
-Detalle fase 3 en `fase3/fuentes_ia.json`, `fase3/fuentes_europa.json`, `fase3/fuentes_asia.json`, `fase3/fuentes_america_oceania_africa.json` (cada candidata probada con OK/falla y motivo).
+## Activas por idioma
+| Idioma | Fuentes |
+|---|---|
+| en | 396 |
+| es | 44 |
+| de | 23 |
+| fr | 23 |
+| it | 16 |
+| pt | 11 |
+| nl | 11 |
+| ru | 9 |
+| ja | 7 |
+| pl | 7 |
+| ro | 6 |
+| cs | 5 |
+| el | 5 |
+| hu | 5 |
+| fi | 3 |
+| no | 3 |
+| sv | 3 |
+| bg | 2 |
+| zh | 2 |
+| da | 2 |
+| sk | 2 |
+| et | 1 |
+| id | 1 |
+| is | 1 |
+| he | 1 |
+| lt | 1 |
+| sr | 1 |
+
+## Activas por país
+| País | Fuentes |
+|---|---|
+| Internacional | 185 |
+| EEUU | 38 |
+| Global | 37 |
+| Estados Unidos | 36 |
+| Alemania | 23 |
+| Francia | 20 |
+| Italia | 17 |
+| Japón | 16 |
+| España | 14 |
+| Países Bajos | 12 |
+| Canadá | 11 |
+| Reino Unido | 11 |
+| Rusia | 11 |
+| México | 9 |
+| Australia | 7 |
+| Brasil | 7 |
+| Polonia | 7 |
+| Argentina | 6 |
+| China | 6 |
+| India | 6 |
+| Rumanía | 6 |
+| Chequia | 5 |
+| Chile | 5 |
+| Grecia | 5 |
+| Hungría | 5 |
+| Nigeria | 5 |
+| Suecia | 5 |
+| Austria | 4 |
+| Bélgica | 4 |
+| Finlandia | 4 |
+| Irlanda | 4 |
+| Israel | 3 |
+| Noruega | 3 |
+| Nueva Zelanda | 3 |
+| Portugal | 3 |
+| Suiza | 3 |
+| Bulgaria | 2 |
+| Corea del Sur | 2 |
+| Cuba | 2 |
+| Dinamarca | 2 |
+| Emiratos Árabes Unidos | 2 |
+| Eslovaquia | 2 |
+| Indonesia | 2 |
+| Malasia | 2 |
+| Singapur | 2 |
+| Sudáfrica | 2 |
+| Turquía | 2 |
+| Arabia Saudita | 1 |
+| Argelia | 1 |
+| Bolivia | 1 |
+| Colombia | 1 |
+| Costa de Marfil | 1 |
+| El Salvador | 1 |
+| Estonia | 1 |
+| Ghana | 1 |
+| Hong Kong | 1 |
+| Islandia | 1 |
+| Kazajistán | 1 |
+| Lituania | 1 |
+| Mozambique | 1 |
+| Nicaragua | 1 |
+| Pakistán | 1 |
+| Panamá | 1 |
+| Paraguay | 1 |
+| Perú | 1 |
+| Puerto Rico | 1 |
+| Qatar | 1 |
+| Serbia | 1 |
+| Tailandia | 1 |
+| Taiwán | 1 |

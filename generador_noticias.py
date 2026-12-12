@@ -10,8 +10,10 @@ Reemplaza a generador_noticias.py (v1, de Gemini), que tenía estos fallos:
   * inventaba resúmenes genéricos cuando el feed no traía texto.
 
 Esta v2, solo feedparser + requests + BeautifulSoup:
-  * lee fuentes.json (707 RSS verificados, fase 3 12 dic 2026, de 2084 registradas; ver FUENTES.md.
-    Se conservan también las 1377 fuentes que fallan en fuentes_fallidas.json,
+  * lee fuentes.json (591 RSS específicos de ciencia/tecnología/humanidades
+    verificados, fase 4 12 dic 2026, de 2084 registradas; ver FUENTES.md.
+    Las fuentes generalistas retiradas y las que fallan están en
+    fuentes_fallidas.json / fuentes_retiradas_fase4.json,
     sin borrar ninguna, para reintentarlas);
   * fecha REAL de publicación (published_parsed / updated_parsed), nunca aleatoria;
   * título y resumen REALES del feed (primeras 2-3 frases, máx. ~450 caracteres,
@@ -30,9 +32,9 @@ Esta v2, solo feedparser + requests + BeautifulSoup:
     Argos Translate offline (directo xx->es solo existe en->es y pt->es;
     el resto pivota xx->en->es, modelos ~90 MB en caché) -> endpoint gtx
     de Google con reintentos -> MyMemory -> LibreTranslate configurado.
-    Cada noticia guarda idioma_original y, si se tradujo, idioma="es".
-    Si todo falla, se conserva el original marcado con su código
-    ("[FR]", "[AR]", "[EN]"...) e idioma=<código original>.
+    Cada noticia guarda idioma_original e idioma="es".
+    Fase 4: si todo falla, la noticia se DESCARTA de esa corrida;
+    ninguna noticia visible queda sin traducir ni marcada "[XX]".
     NUNCA se inventa un resumen ni una traducción. deep-translator y
     googletrans quedaron descartados: hoy devuelven TooManyRequests /
     timeout desde esta VM.
@@ -183,6 +185,47 @@ def og_image(url: str) -> str:
     except Exception:
         pass
     return ""
+
+
+# Fase 4: Eureka es solo ciencia, tecnología, descubrimientos,
+# invenciones y humanidades. Se descartan deportes, sucesos/policial,
+# política general, farándula y mercados aunque vengan en un feed amplio.
+TEMAS_EXCLUIDOS = [
+    "arrested", "arrestados", "police said", "policía dijo", "boxing", "boxeo",
+    "football match", "partido de fútbol", "world cup", "copa del mundo",
+    "tyson fury", "anthony joshua", "game awards", "video game awards",
+    "stock market", "bolsa de valores", "election campaign", "campaña electoral",
+    "celebrity", "farándula", "illegal mining operation", "explotación minera ilegal",
+]
+
+TERMINOS_RELEVANCIA = [
+    "investig", "research", "estudio", "study", "científ", "scientist",
+    "descubr", "discover", "tecnolog", "technology", "innovac", "innovation",
+    "laborator", "experimento", "experiment", "hallazgo", "finding",
+    "universidad", "university", "académic", "academic", "revista", "journal",
+    "forschung", "wissenschaft", "recherche", "chercheur", "onderzoek",
+    "pesquisa", "ricerca", "badania", "naukow", "výzkum", "kutatás",
+]
+ADMIN_EXCLUIDO = [
+    "graduac", "gradúa", "aniversario", "nombramiento", "sala de estudio",
+    "aviso sobre", "suspensión temporal", "ceremonia de", "touchdown",
+    "casino", "códigos promocionales", "megamansión", "salario mínimo",
+    "hipoteca", "precio del petróleo", "compra estrella", "caen de precio",
+    "explosiones cerca", "primeros disparos", "bandas sonoras, rap",
+    "hoy no circula", "qué autos pueden circular",
+]
+
+def es_relevante(texto: str, area_fuente: str) -> bool:
+    low = texto.lower()
+    if any(p in low for p in ADMIN_EXCLUIDO):
+        return False
+    if any(p in low for p in TERMINOS_RELEVANCIA):
+        return True
+    return any(p in low for _, palabras in REGLAS_AREA for p in palabras)
+
+def es_tema_excluido(texto: str) -> bool:
+    low = texto.lower()
+    return any(p in low for p in TEMAS_EXCLUIDOS)
 
 
 AREAS_ESPECIFICAS = {
@@ -345,6 +388,8 @@ def main():
             )
             if not titulo or len(resumen_raw) < 40:
                 continue
+            if f.get("area") == "NOTICIAS GENERALES" or es_tema_excluido(titulo + " " + resumen_raw) or not es_relevante(titulo + " " + resumen_raw, f.get("area", "")):
+                continue
             resumen = recortar_resumen(resumen_raw)
             area = clasificar(titulo + " " + resumen, f["area"])
             # Idioma declarado: campo de la fuente si existe (idioma /
@@ -380,19 +425,19 @@ def main():
 
     items.sort(key=lambda x: x["_ts"], reverse=True)
     # Selección equilibrada: ronda por (idioma de fuente, país, área) para
-    # mezclar países e idiomas, no solo lo más nuevo en inglés. Las fuentes
-    # de noticias generales van después de las de ciencia/tecnología/IA.
+    # mezclar países e idiomas, no solo lo más nuevo en inglés. Fase 4:
+    # ya no hay fuentes de noticias generales en fuentes.json.
     def _prioridad(it):
-        return 1 if it["area"] == "NOTICIAS GENERALES" else 0
+        return 0
     grupos = collections.defaultdict(list)
     for it in items:
         grupos[(it.get("_idioma_fuente") or "und", it.get("pais"), it["area"])].append(it)
     for g in grupos.values():
         g.sort(key=lambda x: (_prioridad(x), -x["_ts"]))
     seleccion, claves = [], sorted(grupos, key=lambda k: -grupos[k][0]["_ts"])
-    while len(seleccion) < args.max and any(grupos.values()):
+    while len(seleccion) < int(args.max * 1.4) and any(grupos.values()):
         for k in list(claves):
-            if grupos[k] and len(seleccion) < args.max:
+            if grupos[k] and len(seleccion) < int(args.max * 1.4):
                 seleccion.append(grupos[k].pop(0))
     items = seleccion
 
@@ -432,14 +477,12 @@ def main():
         else:
             it["idioma"] = origen
 
-    # Marcar lo que quedó sin traducir con el código de su idioma
-    # original ("[FR]", "[AR]", "[EN]", "[??]" si no se detectó):
-    # honesto, no se inventó ninguna traducción.
+    # Fase 4: ninguna noticia visible sin traducir. Lo que no se pudo
+    # traducir al español se descarta de esta corrida (no se marca
+    # "[DA]"/"[HR]"/"[ID]" ni se inventa traducción) y se recorta a --max.
+    descartadas_sin_traducir = [it for it in items if it["idioma"] != "es"]
+    items = [it for it in items if it["idioma"] == "es"][:args.max]
     for it in items:
-        if it["idioma"] != "es" and not it["titulo"].startswith("["):
-            codigo = it["idioma_original"].upper()
-            marca = f"[{codigo if codigo != 'UND' else '??'}] "
-            it["titulo"] = marca + it["titulo"]
         it.pop("_ts", None)
         it.pop("_idioma_fuente", None)
 
@@ -454,6 +497,7 @@ def main():
         "con_imagen": sum(1 for it in items if it["img"]),
         "en_espanol": sum(1 for it in items if it["idioma"] == "es"),
         "sin_traducir": sum(1 for it in items if it["idioma"] != "es"),
+        "descartadas_sin_traducir": len(descartadas_sin_traducir),
         "en_ingles_marcado": sum(1 for it in items if it["idioma"] == "en"),
         "por_idioma_original": {
             cod: sum(1 for it in items if it["idioma_original"] == cod)

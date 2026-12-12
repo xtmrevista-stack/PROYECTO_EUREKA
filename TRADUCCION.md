@@ -254,3 +254,20 @@ queda marcado `[FR]`, `[AR]` o `[??]`, sin inventar nada.
   es el documentado por cada API, no medido aquí.
 
 Nota fase 3: algunos modelos Argos necesitan `sacremoses>=0.0.53,<0.2` en la instalación ligera; sin él fallan da/id y otros. Añadirlo al workflow junto a argostranslate.
+
+## Fase 4 (12 dic 2026): ninguna noticia sin traducir
+
+- Argos sí tiene modelos da->en e id->en (vía pivote a español); no tiene
+  modelo de croata (hr) en su índice, así que hr va por la cadena de
+  respaldo (Google gtx en la prueba) y, si todo falla, se descarta.
+- Corrección: el pivote Argos a veces se quedaba en inglés
+  (da->en bien, en->es devolvía el inglés idéntico, p. ej. el título
+  danés de Videnskab.dk de la foto del usuario). Ahora
+  `traductor_fallback.py` rechaza salidas idénticas a la entrada y
+  salidas detectadas claramente en otro idioma que no sea español, y
+  prueba la siguiente vía. Prueba: «Stjerneskud over Danmark...» ->
+  «Estrellas fugaces sobre Dinamarca: observe cómo baila la lluvia de
+  meteoritos Gemínidas en el cielo nocturno» (vía gtx tras Argos).
+- El generador ya no marca `[DA]`/`[HR]`/`[ID]`: si título o resumen no
+  se pueden traducir al español, la noticia se descarta de esa corrida.
+  Se seleccionan candidatas de más (1,4×) para seguir llegando a 150.
