@@ -1,31 +1,71 @@
-name: Actualización Eureka Final
+# Proyecto Eureka v2 — Actualización diaria de noticias
+# Reemplaza al workflow v1 (cada 6 h, con googletrans + spacy, parado desde
+# el 26 may 2026). Corre una vez al día a las 07:00 hora de México
+# (13:00 UTC en horario estándar CST, UTC-6; en horario de verano CDT,
+# UTC-5, son las 12:00 UTC — la diferencia de una hora es aceptable para
+# un resumen diario) y regenera noticias.json solo si cambió.
+name: Actualización diaria Eureka
+
 on:
   schedule:
-    - cron: '0 */6 * * *'
-  workflow_dispatch:
+    - cron: '0 13 * * *'   # 07:00 America/Mexico_City (CST)
+  workflow_dispatch:       # también se puede lanzar a mano
 
 permissions:
   contents: write
 
 jobs:
-  build:
+  actualizar:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.10'
-      - name: Instalar Dependencias
+          python-version: '3.12'
+      - name: Instalar dependencias ligeras
+        run: pip install feedparser requests beautifulsoup4
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.local/share/argos-translate
+            ~/.local/cache/argos-translate
+            ~/.cache/huggingface
+          key: argos-nllb-v2
+      - name: Instalar Argos Translate (traducción offline, sin cuota ni clave)
         run: |
-          pip install feedparser googletrans==4.0.0-rc1 spacy requests
-          python -m spacy download es_core_news_lg
-      - name: Ejecutar Cerebro
-        run: python generador_noticias.py
-      - name: Publicar Cambios
+          pip install --no-deps argostranslate ctranslate2 sentencepiece minisbd onnxruntime filelock
+          pip install huggingface_hub
+          python3 - <<'EOF'
+          import os, sys, types
+          sys.modules.setdefault("stanza", types.ModuleType("stanza"))
+          os.environ["ARGOS_CHUNK_TYPE"] = "MINISBD"
+          from argostranslate import package, translate
+          if not any(l.code == "en" for l in translate.get_installed_languages()):
+              package.update_package_index()
+              pkg = next(p for p in package.get_available_packages()
+                         if p.from_code == "en" and p.to_code == "es")
+              package.install_from_path(pkg.download())
+          EOF
+      - name: Descargar NLLB-200 distilled 600M CT2 int8 (offline, ~620 MB, queda en caché)
         run: |
-          git config --global user.name "Eureka-Bot"
-          git config --global user.email "bot@eureka.com"
-          git add noticias.json
-          git commit -m "Sincronización de Archivo Científico" || echo "Sin cambios"
+          python3 - <<'EOF'
+          from huggingface_hub import hf_hub_download, snapshot_download
+          snapshot_download("JustFrederik/nllb-200-distilled-600M-ct2-int8")
+          hf_hub_download("facebook/nllb-200-distilled-600M", "sentencepiece.bpe.model")
+          EOF
+      - name: Generar noticias
+        env:
+          AZURE_TRANSLATOR_KEY: ${{ secrets.AZURE_TRANSLATOR_KEY }}
+          AZURE_TRANSLATOR_REGION: ${{ secrets.AZURE_TRANSLATOR_REGION }}
+          DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}
+          GOOGLE_TRANSLATE_API_KEY: ${{ secrets.GOOGLE_TRANSLATE_API_KEY }}
+        run: python3 generador_noticias_v2.py --max 150
+      - name: Publicar cambios solo si hay noticias nuevas
+        run: |
+          git config user.name "Eureka-Bot"
+          git config user.email "bot@eureka.com"
+          git add noticias.json reporte_generacion.json
+          git diff --cached --quiet || git commit -m "Actualización diaria Eureka $(date -u +%Y-%m-%d)"
           git push
