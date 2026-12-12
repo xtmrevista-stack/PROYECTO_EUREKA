@@ -194,7 +194,7 @@ async function guardarPDF(id){
       <p>${escapeHtml(texto)}</p>
       <p><strong>Fuente:</strong> ${escapeHtml(n.fuente||'')} · ${escapeHtml(n.fecha_texto||n.fecha||'')}</p>
       <p>Enlace original: ${escapeHtml(n.link||'')}</p>
-      <script>window.onload=()=>setTimeout(()=>window.print(),400)<\/script><script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+      <script>window.onload=()=>setTimeout(()=>window.print(),400)<\/script>
 </body></html>`);
     w.document.close();
   }
