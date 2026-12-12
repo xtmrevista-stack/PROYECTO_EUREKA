@@ -10,8 +10,8 @@ Reemplaza a generador_noticias.py (v1, de Gemini), que tenía estos fallos:
   * inventaba resúmenes genéricos cuando el feed no traía texto.
 
 Esta v2, solo feedparser + requests + BeautifulSoup:
-  * lee fuentes.json (187 RSS verificados el 11-12 dic 2026; ver FUENTES.md.
-    Se conservan también las 249 fuentes que fallan en fuentes_fallidas.json,
+  * lee fuentes.json (707 RSS verificados, fase 3 12 dic 2026, de 2084 registradas; ver FUENTES.md.
+    Se conservan también las 1377 fuentes que fallan en fuentes_fallidas.json,
     sin borrar ninguna, para reintentarlas);
   * fecha REAL de publicación (published_parsed / updated_parsed), nunca aleatoria;
   * título y resumen REALES del feed (primeras 2-3 frases, máx. ~450 caracteres,
@@ -20,12 +20,19 @@ Esta v2, solo feedparser + requests + BeautifulSoup:
     si no hay, se intenta og:image del artículo; si tampoco hay, img queda vacía
     y la página muestra un placeholder neutro con el nombre de la fuente);
   * deduplica por enlace; solo noticias de los últimos 45 días; máx. 6 por fuente;
-  * traducción al español con cadena de respaldo (ver TRADUCCION.md y
-    traductor_fallback.py, pruebas del 11-12 dic 2026): clave oficial si
-    existe en el entorno (Azure/DeepL/Google Cloud) -> Argos Translate
-    offline (sin cuota ni clave, modelo en->es de 88 MB) -> endpoint gtx
+  * traducción MULTILINGÜE al español con cadena de respaldo (ver
+    TRADUCCION.md y traductor_fallback.py): el idioma original se toma
+    de la fuente si lo declara (campo idioma/idioma_origen/lang en
+    fuentes.json, o el language del feed) y si no se detecta por
+    escritura (árabe, japonés, chino, ruso...) y palabras frecuentes
+    (francés, alemán, neerlandés, portugués, italiano...). Cadena:
+    clave oficial si existe en el entorno (Azure/DeepL/Google Cloud) ->
+    Argos Translate offline (directo xx->es solo existe en->es y pt->es;
+    el resto pivota xx->en->es, modelos ~90 MB en caché) -> endpoint gtx
     de Google con reintentos -> MyMemory -> LibreTranslate configurado.
-    Si todo falla, se conserva el inglés marcado "[EN]" e idioma="en".
+    Cada noticia guarda idioma_original y, si se tradujo, idioma="es".
+    Si todo falla, se conserva el original marcado con su código
+    ("[FR]", "[AR]", "[EN]"...) e idioma=<código original>.
     NUNCA se inventa un resumen ni una traducción. deep-translator y
     googletrans quedaron descartados: hoy devuelven TooManyRequests /
     timeout desde esta VM.
@@ -39,6 +46,8 @@ Uso:
     python3 generador_noticias_v2.py --max 120  # límite de entradas
 """
 import argparse
+import collections
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import html
 import json
 import re
@@ -57,7 +66,7 @@ SALIDA = BASE / "noticias.json"
 REPORTE = BASE / "reporte_generacion.json"
 
 VENTANA_DIAS = 45
-MAX_POR_FUENTE = 6
+MAX_POR_FUENTE = 3
 MAX_TOTAL = 150
 MAX_RESUMEN = 450
 USER_AGENT = "ProyectoEureka/2.0 (+https://github.com/xtmrevista-stack/PROYECTO_EUREKA)"
@@ -216,40 +225,62 @@ def parece_espanol(texto: str) -> bool:
 
 
 class Traductor:
-    """Traduce con la cadena de respaldo de traductor_fallback.py.
+    """Traduce al español con la cadena de respaldo de traductor_fallback.py.
 
-    Orden: clave oficial (Azure/DeepL/Google Cloud) -> Argos offline ->
-    Google gtx con reintentos -> MyMemory -> LibreTranslate configurado.
-    Si todo falla, traducir() devuelve el original marcado "[EN] " y
-    aquí se detecta para conservar idioma="en". Nunca se inventa nada.
+    Orden: clave oficial (Azure/DeepL/Google Cloud) -> Argos offline
+    (directo xx->es si hay modelo; si no, pivote xx->en->es) -> Google
+    gtx con reintentos -> MyMemory -> LibreTranslate configurado.
+    Si todo falla, el texto queda en su idioma original y la noticia se
+    marca con su código ("[FR]", "[AR]", "[EN]"...). Nunca se inventa nada.
     """
 
     def __init__(self):
-        self._traducir = None
+        self._traducir_con_info = None
+        self._detectar = None
         self._cache = {}
         try:
-            from traductor_fallback import traducir as _t
-            self._traducir = _t
+            from traductor_fallback import traducir_con_info, detectar_idioma
+            self._traducir_con_info = traducir_con_info
+            self._detectar = detectar_idioma
         except Exception as e:
             print(f"  [traductor] traductor_fallback no disponible: {e}",
                   file=sys.stderr)
 
-    def traducir_uno(self, texto: str):
-        """Devuelve (texto_traducido, ok). ok=False si quedó en inglés."""
-        if not texto or self._traducir is None:
-            return texto, False
-        if texto in self._cache:
-            return self._cache[texto]
-        try:
-            out = self._traducir(texto, dest="es")
-        except Exception as e:
-            print(f"  [traductor] falló: {e}", file=sys.stderr)
-            out = "[EN] " + texto
-        if out.startswith("[EN] "):
-            resultado = (texto, False)
+    def detectar(self, texto: str, idioma_fuente=None) -> str:
+        """Idioma original: el declarado por la fuente o el detectado."""
+        if self._detectar is not None:
+            return self._detectar(texto, idioma_origen=idioma_fuente)
+        if idioma_fuente:
+            return str(idioma_fuente).strip().lower().split("-")[0]
+        return "es" if parece_espanol(texto) else "und"
+
+    def traducir_uno(self, texto: str, idioma_origen=None):
+        """Devuelve (texto, ok, idioma_original).
+
+        ok=False si quedó sin traducir (texto = original, sin marca;
+        la marca "[XX]" se pone al final, sobre el título).
+        """
+        if not texto:
+            return texto, True, idioma_origen or "und"
+        clave = (texto, idioma_origen)
+        if clave in self._cache:
+            return self._cache[clave]
+        if self._traducir_con_info is None:
+            resultado = (texto, False, idioma_origen or "und")
         else:
-            resultado = (out.strip(), True)
-        self._cache[texto] = resultado
+            try:
+                info = self._traducir_con_info(
+                    texto, dest="es", idioma_origen=idioma_origen)
+            except Exception as e:
+                print(f"  [traductor] falló: {e}", file=sys.stderr)
+                info = {"texto": texto, "ok": False,
+                        "idioma_original": idioma_origen or "und"}
+            if info["ok"]:
+                resultado = (info["texto"].strip(), True,
+                             info["idioma_original"])
+            else:
+                resultado = (texto, False, info["idioma_original"])
+        self._cache[clave] = resultado
         return resultado
 
 
@@ -275,13 +306,23 @@ def main():
     hoy = datetime.now(timezone.utc)
     limite = hoy - timedelta(days=args.dias)
 
+    # Descarga en paralelo (707 fuentes: secuencial tardaría demasiado).
+    def _descargar(f):
+        try:
+            r = requests.get(f["url"], headers={"User-Agent": USER_AGENT}, timeout=12)
+            r.raise_for_status()
+            return f, feedparser.parse(r.content), None
+        except Exception as e:
+            return f, None, str(e)
+    descargadas = []
+    with ThreadPoolExecutor(max_workers=32) as ex:
+        for fut in as_completed([ex.submit(_descargar, f) for f in fuentes]):
+            descargadas.append(fut.result())
     vistos, items = set(), []
     fuentes_ok, fuentes_vacias, fuentes_error = [], [], []
-    for f in fuentes:
-        try:
-            d = feedparser.parse(f["url"], agent=USER_AGENT)
-        except Exception as e:
-            fuentes_error.append({"fuente": f["fuente"], "url": f["url"], "error": str(e)})
+    for f, d, error in descargadas:
+        if error or d is None:
+            fuentes_error.append({"fuente": f["fuente"], "url": f["url"], "error": error or "sin datos"})
             continue
         if not d.entries:
             fuentes_vacias.append({"fuente": f["fuente"], "url": f["url"]})
@@ -306,10 +347,17 @@ def main():
                 continue
             resumen = recortar_resumen(resumen_raw)
             area = clasificar(titulo + " " + resumen, f["area"])
+            # Idioma declarado: campo de la fuente si existe (idioma /
+            # idioma_origen / lang / language) o el language del feed.
+            # Si ninguno lo declara, se detecta al traducir.
+            idioma_fuente = (f.get("idioma") or f.get("idioma_origen")
+                             or f.get("lang") or f.get("language")
+                             or d.feed.get("language") or None)
             vistos.add(link)
             items.append({
                 "titulo": titulo,
                 "resumen": resumen,
+                "resumen_largo": recortar_resumen(resumen_raw, 1200),
                 "area": area,
                 "palabras_clave": palabras_clave(titulo + " " + resumen, area),
                 "fecha": fecha.strftime("%Y-%m-%d"),
@@ -318,14 +366,35 @@ def main():
                 "link": link,
                 "fuente": f["fuente"],
                 "procedencia": f["fuente"],
+                "pais": f.get("pais", "Internacional"),
                 "leyenda": area,
-                "idioma": "es" if parece_espanol(titulo + " " + resumen) else "en",
+                # Provisional hasta traducir: idioma_original se fija con
+                # la detección sobre título+resumen; idioma pasa a "es"
+                # solo si título Y resumen se tradujeron (o ya eran es).
+                "idioma": "es" if parece_espanol(titulo + " " + resumen) else "und",
+                "idioma_original": "und",
+                "_idioma_fuente": idioma_fuente,
                 "_ts": fecha.timestamp(),
             })
             n_fuente += 1
 
     items.sort(key=lambda x: x["_ts"], reverse=True)
-    items = items[: args.max]
+    # Selección equilibrada: ronda por (idioma de fuente, país, área) para
+    # mezclar países e idiomas, no solo lo más nuevo en inglés. Las fuentes
+    # de noticias generales van después de las de ciencia/tecnología/IA.
+    def _prioridad(it):
+        return 1 if it["area"] == "NOTICIAS GENERALES" else 0
+    grupos = collections.defaultdict(list)
+    for it in items:
+        grupos[(it.get("_idioma_fuente") or "und", it.get("pais"), it["area"])].append(it)
+    for g in grupos.values():
+        g.sort(key=lambda x: (_prioridad(x), -x["_ts"]))
+    seleccion, claves = [], sorted(grupos, key=lambda k: -grupos[k][0]["_ts"])
+    while len(seleccion) < args.max and any(grupos.values()):
+        for k in list(claves):
+            if grupos[k] and len(seleccion) < args.max:
+                seleccion.append(grupos[k].pop(0))
+    items = seleccion
 
     # og:image de respaldo solo para las seleccionadas sin imagen (máx. 60).
     if not args.no_og:
@@ -336,25 +405,43 @@ def main():
                 it["img"] = img
             time.sleep(0.2)
 
-    # Traducción al español con cadena de respaldo (traductor_fallback.py).
-    # Título y resumen por separado; solo se marca "es" si AMBOS se tradujeron.
+    # Traducción multilingüe al español con cadena de respaldo
+    # (traductor_fallback.py). El idioma original se detecta UNA vez
+    # sobre título+resumen (más fiable que el título solo, que es corto)
+    # o se toma del declarado por la fuente, y se pasa al traductor para
+    # título y resumen. Solo se marca idioma="es" si AMBOS se tradujeron
+    # (o si ya estaban en español); idioma_original siempre se guarda.
     trad = Traductor()
     for it in items:
-        if it["idioma"] != "en":
+        origen = trad.detectar(it["titulo"] + " " + it["resumen"],
+                               idioma_fuente=it.get("_idioma_fuente"))
+        it["idioma_original"] = origen
+        if origen == "es":
+            it["idioma"] = "es"
             continue
-        tit, ok_tit = trad.traducir_uno(it["titulo"])
-        res, ok_res = trad.traducir_uno(it["resumen"])
+        tit, ok_tit, _ = trad.traducir_uno(it["titulo"], idioma_origen=origen)
+        res, ok_res, _ = trad.traducir_uno(it["resumen"], idioma_origen=origen)
         if ok_tit and ok_res and tit and res:
             it["titulo"] = tit
             it["resumen"] = recortar_resumen(res)
+            if it.get("resumen_largo") and it["resumen_largo"] != it["resumen"]:
+                largo, ok_largo, _ = trad.traducir_uno(it["resumen_largo"], idioma_origen=origen)
+                it["resumen_largo"] = recortar_resumen(largo, 1200) if ok_largo else it["resumen"]
             it["palabras_clave"] = it["palabras_clave"].replace("AI", "IA")
             it["idioma"] = "es"
+        else:
+            it["idioma"] = origen
 
-    # Marcar lo que quedó en inglés (honesto: no se inventó traducción).
+    # Marcar lo que quedó sin traducir con el código de su idioma
+    # original ("[FR]", "[AR]", "[EN]", "[??]" si no se detectó):
+    # honesto, no se inventó ninguna traducción.
     for it in items:
-        if it["idioma"] == "en" and not it["titulo"].startswith("[EN]"):
-            it["titulo"] = "[EN] " + it["titulo"]
+        if it["idioma"] != "es" and not it["titulo"].startswith("["):
+            codigo = it["idioma_original"].upper()
+            marca = f"[{codigo if codigo != 'UND' else '??'}] "
+            it["titulo"] = marca + it["titulo"]
         it.pop("_ts", None)
+        it.pop("_idioma_fuente", None)
 
     SALIDA.write_text(json.dumps(items, ensure_ascii=False, indent=2), encoding="utf-8")
     reporte = {
@@ -366,7 +453,11 @@ def main():
         "entradas": len(items),
         "con_imagen": sum(1 for it in items if it["img"]),
         "en_espanol": sum(1 for it in items if it["idioma"] == "es"),
+        "sin_traducir": sum(1 for it in items if it["idioma"] != "es"),
         "en_ingles_marcado": sum(1 for it in items if it["idioma"] == "en"),
+        "por_idioma_original": {
+            cod: sum(1 for it in items if it["idioma_original"] == cod)
+            for cod in sorted({it["idioma_original"] for it in items})},
         "rango_fechas": f"{items[-1]['fecha']} a {items[0]['fecha']}" if items else "",
         "por_area": {a: sum(1 for it in items if it["area"] == a)
                      for a in sorted({it["area"] for it in items})},

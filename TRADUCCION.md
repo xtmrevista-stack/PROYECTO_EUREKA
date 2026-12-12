@@ -142,3 +142,115 @@ Hoy solo funcionan de verdad **Argos offline** (sin cuota ni clave, modelo
 de 88 MB) y el **endpoint `gtx` de Google con reintentos**; la cadena
 recomendada es clave oficial si existe → Argos → gtx → MyMemory →
 LibreTranslate configurado → original marcado `[EN]`.
+
+---
+
+# Fase 3: traducción multilingüe (fr, de, nl, ar, ja, zh, ru, pt, it, ko, hi...)
+
+Fecha de las pruebas: 11 de diciembre de 2026 (noche), desde esta VM.
+Esto amplía lo de arriba, que era solo inglés→español. La cadena de
+respaldo es la misma, pero ahora sirve para cualquier idioma de origen.
+
+## La idea, en simple
+
+1. **¿En qué idioma viene la noticia?** Primero se mira si la fuente lo
+   declara (campo `idioma`/`idioma_origen`/`lang` en `fuentes.json`, o el
+   `language` del feed). Si no, se detecta solo:
+   - por la **escritura**: letras árabes→árabe, kana→japonés, han→chino,
+     cirílico→ruso (o ucraniano si trae ї/є/ґ), hangul→coreano,
+     devanagari→hindi, hebreo, griego, tailandés, bengalí...
+   - por **palabras frecuentes y acentos** en alfabeto latino: francés,
+     alemán, neerlandés, portugués, italiano, español, inglés, catalán,
+     gallego, sueco, danés, noruego, finés, polaco, checo, rumano,
+     turco, indonesio, etc.
+   - Si no se sabe, queda `und` (indeterminado) y lo intentan las vías
+     que autodetectan (Google gtx con `sl=auto`, Azure/Google/DeepL/
+     Libre sin origen). Argos y MyMemory se saltan: necesitan el código.
+2. **Traducir al español** con la misma cadena: clave oficial si existe
+   → Argos offline → Google gtx (`sl=<idioma>` o `sl=auto`) → MyMemory
+   (`langpair=xx|es`) → LibreTranslate configurado → original marcado
+   con su código: `[FR]`, `[AR]`, `[JA]`, `[EN]`, `[??]` si ni el
+   idioma se detectó. Nunca se inventa una traducción.
+3. Cada noticia guarda **`idioma_original`** (p. ej. `"fr"`) y, si se
+   tradujo, **`idioma: "es"`**. Si no se pudo, `idioma` queda con el
+   código original y el título lleva la marca `[XX]`.
+
+## Qué modelos Argos existen de verdad (índice consultado, no supuesto)
+
+El índice oficial de paquetes Argos tiene **100 paquetes**. Directos a
+español solo existen **`en->es`** y **`pt->es`**. Para francés, alemán,
+neerlandés, árabe, japonés, chino, ruso, italiano, coreano, hindi y
+demás existe `xx->en`, así que la ruta es **pivote `xx->en->es`**:
+se traduce dos veces (primero al inglés, luego al español). Funciona,
+pero cada paso puede perder o torcer algo (ver ejemplos abajo).
+
+Modelos que el código descarga **solo cuando hacen falta**, una vez, a
+la caché `~/.local/share/argos-translate/packages` (71–166 MB cada uno
+instalado; los 12 de la prueba suman 1,3 GB). Se puede apagar la
+descarga automática con `ARGOS_AUTO_INSTALAR=0`. En GitHub Actions
+conviene cachear esa carpeta (como en la Opción A de arriba) para no
+redescargar en cada corrida; la primera corrida con un idioma nuevo
+tardará lo que tarde su modelo (en la prueba, 24–117 s por idioma
+incluida la descarga; ya en caché, 1,5–3,1 s por frase con pivote).
+
+Nota de entorno: en esta VM Argos no estaba instalado en el Python del
+sistema; se instaló ligero (sin stanza/torch, como arriba) en el venv
+`~/.local/share/proyecto-eureka/venv`. El generador usa Argos si el
+Python que lo ejecuta lo tiene; si no, la cadena sigue con gtx, etc.
+
+## Prueba real: misma frase científica en 13 idiomas
+
+Frases escritas para esta prueba (mismo contenido: «Científicos
+descubrieron una nueva especie de rana en la selva amazónica y el nuevo
+telescopio observará galaxias lejanas»), sin decirle el idioma al
+traductor: detección + traducción, todo vía Argos offline.
+
+| Idioma | ¿Detectado bien? | Ruta | Salida exacta en español |
+|---|---|---|---|
+| Inglés (en) | Sí | directo en->es | Los científicos han descubierto una nueva especie de rana en la selva amazónica, y el nuevo telescopio observará galaxias distantes. |
+| Español (es) | Sí | ya estaba en español | (sin cambios) |
+| Francés (fr) | Sí | pivote fr->en->es | Los investigadores han descubierto una nueva especie de rana en el bosque amazónico y el nuevo telescopio observará galaxias distantes. |
+| Alemán (de) | Sí | pivote de->en->es | Los investigadores han descubierto un nuevo **diagrama de ranas** en la selva amazónica, y el nuevo telescopio observará galaxias distantes. |
+| Neerlandés (nl) | Sí | pivote nl->en->es | Los investigadores han descubierto una nueva especie de rana en la selva amazónica y el nuevo telescopio **detectará** galaxias distantes. |
+| Árabe (ar) | Sí | pivote ar->en->es | Los científicos descubrieron un nuevo tipo de rana en la selva amazónica, y el nuevo telescopio estará viendo galaxias distantes. |
+| Japonés (ja) | Sí | pivote ja->en->es | Los científicos **descubrirán** nuevas especies de **guirrones** en la selva amazónica y el nuevo telescopio observará la galaxia distante. |
+| Chino (zh) | Sí | pivote zh->en->es | Los científicos han descubierto una nueva especie de ranas en la selva amazónica, y nuevos telescopios observarán galaxias distantes. |
+| Ruso (ru) | Sí | pivote ru->en->es | Los científicos han descubierto una nueva especie de rana en la selva amazónica, y un nuevo telescopio observará galaxias distantes. |
+| Portugués (pt) | Sí | **directo pt->es** | Los científicos descubrieron una nueva especie de sapo en la selva amazónica y el nuevo telescopio observará galaxias lejanas. |
+| Italiano (it) | Sí | pivote it->en->es | Los científicos han descubierto un nuevo tipo de rana en el bosque amazónico y el nuevo telescopio observará galaxias distantes. |
+| Coreano (ko) | Sí | pivote ko->en->es | Los científicos encontraron una nueva especie de rana en **Amazon Rainforest**, y nuevos telescopios verán la galaxia lejana. |
+| Hindi (hi) | Sí | pivote hi->en->es | Los científicos han descubierto una nueva especie de rana en la selva amazónica y nuevos telescopios observarán galaxias distantes. |
+
+Resultado: **13 de 13 detectados y traducidos** (el español quedó tal
+cual). También se probaron títulos cortos en fr/de/nl/es/en/pt/it/ko/hi
+(detección correcta en los 9) y el fallo total simulado: el original
+queda marcado `[FR]`, `[AR]` o `[??]`, sin inventar nada.
+
+## Limitaciones honestas
+
+- **El pivote por inglés a veces tuerce el sentido**: «Froschart»
+  (especie de rana) salió «diagrama de ranas» en alemán y «gráfico de
+  ranas» en otra frase; en japonés «rana» salió «guirrones» (palabra
+  inventada por el modelo) y el tiempo verbal cambió a futuro; en
+  coreano quedó un trozo sin traducir («Amazon Rainforest»). Para
+  titulares de ciencia se entiende casi todo, pero no es calidad de
+  traductor humano ni de DeepL/Google con clave.
+- **La detección en textos muy cortos puede fallar** entre idiomas
+  parecidos (es/pt/ca/gl, da/nb, id/ms). Por eso el generador detecta
+  sobre título+resumen juntos y, si la fuente declara su idioma, ese
+  manda. Ante la duda el detector devuelve `und` en vez de adivinar.
+- Cirílico sin letras distintivas se asume ruso (podría ser búlgaro,
+  serbio, macedonio o kazajo); escritura árabe sin letras persas/urdu
+  se asume árabe. Si la fuente declara el idioma, no hay problema.
+- Cada idioma nuevo con Argos cuesta una descarga única de ~71–166 MB
+  y ~1,5–3 s por frase con pivote en esta VM: con muchas fuentes de
+  muchos países, la primera corrida será lenta y la caché pesará
+  varios GB si se acumulan decenas de idiomas. Solo se descarga el
+  modelo del idioma que de verdad aparece.
+- Las vías con clave (Azure/DeepL/Google) y gtx/MyMemory quedaron
+  generalizadas a cualquier origen en el código, pero en esta prueba
+  no se ejercitaron con idiomas distintos del inglés (no hay claves en
+  el entorno y Argos respondió primero). Su comportamiento multilingüe
+  es el documentado por cada API, no medido aquí.
+
+Nota fase 3: algunos modelos Argos necesitan `sacremoses>=0.0.53,<0.2` en la instalación ligera; sin él fallan da/id y otros. Añadirlo al workflow junto a argostranslate.

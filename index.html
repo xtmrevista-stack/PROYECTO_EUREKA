@@ -29,6 +29,9 @@
   .fuente .fecha { color: #666; }
   .leer { display: block; text-align: center; padding: 13px; background: #111; color: #fff; font-weight: 900; text-decoration: none; text-transform: uppercase; letter-spacing: .1em; }
   .leer:hover { background: #FF1744; }
+  .guardar-pdf { display:block; width:100%; text-align:center; padding:13px; background:#FFD600; color:#111; font-weight:900; border:0; border-top:3px solid #111; cursor:pointer; text-transform:uppercase; letter-spacing:.08em; font-size:14px; }
+  .guardar-pdf:hover { background:#00E676; }
+  @media print { header,.controles,.meta,#cargando,#fin,footer,.leer,.guardar-pdf{display:none!important} #galeria{grid-template-columns:1fr} .card{box-shadow:none;break-inside:avoid} }
   .area-tag { display: inline-block; margin: 10px 16px 0; padding: 3px 8px; background: #00E676; border: 2px solid #111; font-size: 11px; font-weight: 900; text-transform: uppercase; }
   #cargando, #fin { text-align: center; padding: 24px; font-weight: 900; text-transform: uppercase; color: #666; }
   #vacio { text-align: center; padding: 40px 20px; font-weight: 700; }
@@ -52,7 +55,7 @@
 <div id="cargando" style="display:none">Cargando 3 noticias más…</div>
 <div id="fin" style="display:none">— Fin del archivo —</div>
 <div id="sentinela"></div>
-<footer>187 fuentes verificadas (universidades de América a Oceanía, Nature, Science, MIT, UNAM, Harvard, Yale, Cambridge, etc.). Las notas enlazan siempre a su fuente original. Los resúmenes son de la fuente, traducidos al español; si una nota no se pudo traducir se marca [EN].</footer>
+<footer>707 fuentes que funcionan, de 2084 registradas, de todos los países e idiomas (Meta, Anthropic y OpenAI entre las empresas de IA; universidades de América a Oceanía, Nature, Science, MIT, UNAM, Harvard, Yale, Cambridge, etc.). Las notas enlazan siempre a su fuente original. Los resúmenes son de la fuente, traducidos al español; si una nota no se pudo traducir se marca con su idioma, por ejemplo [FR]. El botón Guardar en PDF en español guarda la tarjeta traducida, no el artículo completo de la fuente.</footer>
 
 <script>
 let db = [];
@@ -99,6 +102,7 @@ function tarjeta(n){
     <p class="resumen">${escapeHtml(n.resumen)}</p>
     <div class="fuente"><span>${escapeHtml(n.fuente || n.procedencia || '')}</span><span class="fecha">${escapeHtml(n.fecha_texto || n.fecha || '')}</span></div>
     <a class="leer" href="${escapeHtml(n.link)}" target="_blank" rel="noopener">Leer en la fuente ↗</a>
+    <button class="guardar-pdf" type="button" onclick="guardarPDF(${n._id})">Guardar en PDF en español</button>
   </article>`;
 }
 
@@ -132,9 +136,73 @@ function aplicarFiltros(){
   cargarLote();
 }
 
+
+async function imagenDataURL(url){
+  try{
+    const r = await fetch(url, {mode:'cors'}); if(!r.ok) return null;
+    const b = await r.blob();
+    return await new Promise(res=>{ const fr=new FileReader(); fr.onload=()=>res(fr.result); fr.onerror=()=>res(null); fr.readAsDataURL(b); });
+  }catch(e){ return null; }
+}
+function nombreArchivo(n){
+  const base = String(n.titulo||'noticia-eureka').normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+    .replace(/^\[[A-Z?]{2}\]\s*/,'').replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,70) || 'noticia-eureka';
+  return 'EUREKA-' + base + '.pdf';
+}
+async function guardarPDF(id){
+  const n = db[id]; if(!n) return;
+  const texto = n.resumen_largo || n.resumen || '';
+  try{
+    if(!window.jspdf || !window.jspdf.jsPDF) throw new Error('sin jsPDF');
+    const { jsPDF } = window.jspdf;
+    const doc = new jsPDF({unit:'mm', format:'a4'});
+    let y = 16; const x = 16, ancho = 178;
+    const escribir = (t, size, estilo, dy=7) => {
+      doc.setFont('helvetica', estilo); doc.setFontSize(size);
+      for(const linea of doc.splitTextToSize(String(t||''), ancho)){
+        if(y > 282){ doc.addPage(); y = 16; }
+        doc.text(linea, x, y); y += dy;
+      }
+    };
+    escribir('EUREKA — Noticia en español', 11, 'bold', 8);
+    escribir('Palabras Clave: ' + (n.palabras_clave || n.area || ''), 11, 'normal', 6); y += 2;
+    escribir(n.titulo || '', 18, 'bold', 9); y += 3;
+    if(n.img){
+      const data = await imagenDataURL(n.img);
+      if(data){
+        try{
+          const fmt = data.startsWith('data:image/png') ? 'PNG' : 'JPEG';
+          if(y > 190){ doc.addPage(); y = 16; }
+          doc.addImage(data, fmt, x, y, ancho, 82); y += 88;
+        }catch(e){}
+      }
+    }
+    escribir(texto, 12, 'normal', 7); y += 4;
+    escribir('Fuente: ' + (n.fuente || n.procedencia || '') + (n.pais ? ' · ' + n.pais : ''), 11, 'bold', 6);
+    escribir('Fecha: ' + (n.fecha_texto || n.fecha || ''), 11, 'normal', 6);
+    escribir('Enlace original: ' + (n.link || ''), 10, 'normal', 6);
+    doc.save(nombreArchivo(n));
+  }catch(e){
+    // Respaldo sin CDN: ventana limpia de impresión -> Guardar como PDF
+    const w = window.open('', '_blank');
+    if(!w){ alert('Permite ventanas emergentes para guardar el PDF.'); return; }
+    w.document.write(`<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>${escapeHtml(n.titulo)}</title>
+      <style>body{font-family:Arial,sans-serif;max-width:760px;margin:32px auto;padding:0 20px;color:#111}h1{font-size:26px}img{width:100%}p{line-height:1.6}</style></head><body>
+      <p><strong>Palabras Clave:</strong> ${escapeHtml(n.palabras_clave||n.area||'')}</p>
+      <h1>${escapeHtml(n.titulo)}</h1>
+      ${n.img ? `<img src="${escapeHtml(n.img)}" alt="">` : ''}
+      <p>${escapeHtml(texto)}</p>
+      <p><strong>Fuente:</strong> ${escapeHtml(n.fuente||'')} · ${escapeHtml(n.fecha_texto||n.fecha||'')}</p>
+      <p>Enlace original: ${escapeHtml(n.link||'')}</p>
+      <script>window.onload=()=>setTimeout(()=>window.print(),400)<\/script><script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</body></html>`);
+    w.document.close();
+  }
+}
+
 async function iniciar(){
   const r = await fetch('noticias.json?v=' + Date.now());
-  db = await r.json();
+  db = await r.json(); db.forEach((n,i)=>n._id=i);
   // lo más reciente primero
   db.sort((a,b) => String(b.fecha||'').localeCompare(String(a.fecha||'')));
   const AREAS_ESPERADAS = ['ANTROPOLOGÍA','ARQUITECTURA','ARTES PLÁSTICAS','BIOLOGÍA','BIOTECNOLOGÍA','CIENCIA','CIENCIAS SOCIALES','CLIMA','COMUNICACIÓN','CULTURA','ENERGÍA','ESPACIO','ESTÉTICA','FILOSOFÍA','FÍSICA','INTELIGENCIA ARTIFICIAL','MATEMÁTICAS','NEUROCIENCIA','PSICOANÁLISIS','PSICOLOGÍA','QUÍMICA','SALUD','SOCIOLOGÍA','TECNOLOGÍA'];
@@ -155,5 +223,6 @@ async function iniciar(){
 }
 iniciar();
 </script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 </body>
 </html>
