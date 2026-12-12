@@ -35,7 +35,7 @@ jobs:
           key: argos-nllb-v2
       - name: Instalar Argos Translate (traducción offline, sin cuota ni clave)
         run: |
-          pip install --no-deps argostranslate ctranslate2 sentencepiece minisbd onnxruntime filelock
+          pip install --no-deps argostranslate ctranslate2 sentencepiece minisbd onnxruntime filelock numpy
           pip install huggingface_hub
           python3 - <<'EOF'
           import os, sys, types
