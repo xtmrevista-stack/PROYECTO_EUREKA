@@ -10,8 +10,8 @@ Reemplaza a generador_noticias.py (v1, de Gemini), que tenía estos fallos:
   * inventaba resúmenes genéricos cuando el feed no traía texto.
 
 Esta v2, solo feedparser + requests + BeautifulSoup:
-  * lee fuentes.json (591 RSS específicos de ciencia/tecnología/humanidades
-    verificados, fase 4 12 dic 2026, de 2084 registradas; ver FUENTES.md.
+  * lee fuentes.json (RSS específicos de ciencia/tecnología/humanidades
+    verificados, fase 5 12 dic 2026 (ver FUENTES.md para el total); ver FUENTES.md.
     Las fuentes generalistas retiradas y las que fallan están en
     fuentes_fallidas.json / fuentes_retiradas_fase4.json,
     sin borrar ninguna, para reintentarlas);
@@ -93,12 +93,11 @@ REGLAS_AREA = [
     ("PSICOLOGÍA", ["psychology", "psicología", "mental health", "salud mental", "depression", "depresión", "anxiety", "ansiedad", "therapy", "terapia", "behavior", "conducta"]),
     ("FILOSOFÍA", ["philosophy", "filosofía", "ethics", "ética", "consciousness", "conciencia"]),
     ("ARQUITECTURA", ["architecture", "arquitectura", "architect", "arquitecto", "building design", "urban design", "diseño urbano"]),
-    ("ARTES PLÁSTICAS", ["art exhibition", "exposición de arte", "painting", "pintura", "sculpture", "escultura", "museum", "museo", "gallery", "galería de arte", "artist", "artista"]),
+    ("ARTES PLÁSTICAS", ["art exhibition", "exposición de arte", "exhibition", "exposición", "painting", "pintura", "sculpture", "escultura", "museum", "museo", "gallery", "galería de arte", "artist", "artista", "auction", "subasta", "christie", "sotheby", "banksy", "artwork", "obra de arte", "art collection", "colección de arte", "louvre", "smithsonian", "british museum"]),
     ("ANTROPOLOGÍA", ["anthropology", "antropología", "anthropologist", "arqueología", "archaeology", "cultural heritage", "patrimonio cultural"]),
     ("SOCIOLOGÍA", ["sociology", "sociología", "sociologist", "sociólogo", "social inequality", "desigualdad social"]),
     ("COMUNICACIÓN", ["journalism", "periodismo", "media studies", "comunicación", "newsroom", "redacción", "press freedom", "libertad de prensa"]),
     ("ESTÉTICA", ["aesthetics", "estética", "aesthetic theory", "teoría estética"]),
-    ("CULTURA", ["literature", "literatura", "poetry", "poesía", "novel", "novela", "history", "historia", "culture", "cultura"]),
     ("TECNOLOGÍA", ["technology", "tecnología", "robot", "chip", "semiconductor", "software", "computer", "computadora", "internet", "smartphone", "quantum comput"]),
 ]
 
@@ -111,7 +110,7 @@ TERMINOS_CLAVE = [
     "BIOLOGÍA", "EVOLUCIÓN", "ADN", "PROTEÍNA", "QUÍMICA", "FUSIÓN", "AGUJERO NEGRO",
     "SATÉLITE", "COHETE", "TELESCOPIO", "MEDICINA", "ENSAYO CLÍNICO", "CAMBIO CLIMÁTICO",
     "ARQUITECTURA", "ARTE", "FILOSOFÍA", "ANTROPOLOGÍA", "SOCIOLOGÍA", "COMUNICACIÓN",
-    "CULTURA", "ESTÉTICA", "LITERATURA", "HISTORIA", "MUSEO", "UNIVERSIDAD", "UNAM",
+    "ESTÉTICA", "MUSEO", "SUBASTA", "BANKSY", "EXPOSICIÓN", "UNIVERSIDAD", "UNAM",
 ]
 
 
@@ -190,12 +189,30 @@ def og_image(url: str) -> str:
 # Fase 4: Eureka es solo ciencia, tecnología, descubrimientos,
 # invenciones y humanidades. Se descartan deportes, sucesos/policial,
 # política general, farándula y mercados aunque vengan en un feed amplio.
+# Fase 5: fuera cultura de entretenimiento (cine, TV, series, estrenos,
+# celebridades, deportes) aunque venga de una fuente conservada. Lo que
+# sí entra de arte: artistas plásticos, museos, exposiciones, patrimonio,
+# arqueología y subastas (Banksy, Christie's, Sotheby's...).
 TEMAS_EXCLUIDOS = [
     "arrested", "arrestados", "police said", "policía dijo", "boxing", "boxeo",
     "football match", "partido de fútbol", "world cup", "copa del mundo",
     "tyson fury", "anthony joshua", "game awards", "video game awards",
     "stock market", "bolsa de valores", "election campaign", "campaña electoral",
-    "celebrity", "farándula", "illegal mining operation", "explotación minera ilegal",
+    "celebrity", "celebrities", "farándula", "illegal mining operation",
+    "explotación minera ilegal",
+    # cine / TV / series / estrenos
+    "christmas movie", "película de navidad", "película navideña", "new movie",
+    "movie review", "film review", "reseña de la película", "estreno de la película",
+    "film festival", "festival de cine", "box office", "taquilla",
+    "tv series", "television series", "serie de televisión", "serie de tv",
+    "tv show", "netflix", "hbo", "disney+", "streaming series",
+    "season finale", "final de temporada", "new season of", "nueva temporada de",
+    "actor ", "actress", "actriz", "starring", "protagonizada por",
+    "hockey", "heated rivalry", "romance novel", "novela romántica",
+    "bestseller", "best seller", "book club", "club de lectura",
+    # deportes
+    "champions league", "premier league", "nfl", "nba", "olympic games",
+    "juegos olímpicos", "gol de", "goalkeeper", "portero del",
 ]
 
 TERMINOS_RELEVANCIA = [
@@ -205,6 +222,8 @@ TERMINOS_RELEVANCIA = [
     "universidad", "university", "académic", "academic", "revista", "journal",
     "forschung", "wissenschaft", "recherche", "chercheur", "onderzoek",
     "pesquisa", "ricerca", "badania", "naukow", "výzkum", "kutatás",
+    "museum", "museo", "exhibition", "exposición", "auction", "subasta",
+    "artist", "artista plástico", "painting", "pintura", "sculpture", "escultura",
 ]
 ADMIN_EXCLUIDO = [
     "graduac", "gradúa", "aniversario", "nombramiento", "sala de estudio",
@@ -230,7 +249,7 @@ def es_tema_excluido(texto: str) -> bool:
 
 AREAS_ESPECIFICAS = {
     "PSICOANÁLISIS", "ARQUITECTURA", "ARTES PLÁSTICAS", "ANTROPOLOGÍA",
-    "SOCIOLOGÍA", "COMUNICACIÓN", "ESTÉTICA", "CULTURA", "FILOSOFÍA",
+    "SOCIOLOGÍA", "COMUNICACIÓN", "ESTÉTICA", "FILOSOFÍA",
     "CIENCIAS SOCIALES",
 }
 
@@ -238,6 +257,8 @@ AREAS_ESPECIFICAS = {
 def clasificar(texto: str, area_fuente: str) -> str:
     # Las fuentes de humanidades ya vienen bien clasificadas: una nota de
     # ArchDaily es ARQUITECTURA aunque mencione "technology".
+    if area_fuente == "CULTURA":
+        area_fuente = "ARTES PLÁSTICAS"
     if area_fuente in AREAS_ESPECIFICAS:
         return area_fuente
     low = texto.lower()

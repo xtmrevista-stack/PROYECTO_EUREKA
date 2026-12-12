@@ -1,16 +1,20 @@
-# Proyecto Eureka — fuentes (fase 4, 12 dic 2026)
+# Proyecto Eureka — fuentes (fase 5, 12 dic 2026)
 
-**Alcance corregido por el usuario:** solo ciencia, tecnología, descubrimientos, invenciones y humanidades (ciencias sociales, exactas, biológicas y médicas, psicoanálisis, psicología, filosofía, antropología, sociología, comunicación, estética, artes plásticas y arquitectura). Sin noticias generales, deportes, sucesos, política general ni farándula.
+**Alcance corregido por el usuario:** solo ciencia, tecnología, descubrimientos, invenciones y humanidades serias. Sin noticias generales, deportes, sucesos, política general, farándula ni **cultura de entretenimiento** (cine, TV, series, estrenos, celebridades, literatura comercial). De arte solo: artistas plásticos, museos, exposiciones, patrimonio, arqueología y subastas (Banksy, Christie's, Sotheby's, etc.). Ya no existe el área CULTURA genérica.
 
-**Total registrado: 2084 fuentes.** Activas y verificadas en `fuentes.json`: **591**. Retiradas en fase 4 por generalistas/mediocres: **116** (detalle en `fuentes_retiradas_fase4.json`, también en `fuentes_fallidas.json` con motivo, para que no vuelvan a entrar). No respondieron / sin RSS público / retiradas: **1493** en `fuentes_fallidas.json`.
+**Total registrado: 2111 fuentes.** Activas y verificadas en `fuentes.json`: **582**. Sin RSS público accesible / retiradas: **1529** en `fuentes_fallidas.json` (registro histórico, no se borra ninguna).
 
-Antes (fase 3): 707 activas, 81 de NOTICIAS GENERALES. Ahora: 591 activas, **0 de NOTICIAS GENERALES**.
+Antes (fase 4): 591 activas, 18 CULTURA. Ahora: **582 activas, 0 CULTURA, 0 NOTICIAS GENERALES**. Retiradas en fase 5: **12** (detalle en `fuentes_retiradas_fase5.json`): LITERARY HUB (la nota de la película navideña de hockey de la foto), ELECTRIC LIT, GUARDIAN LIBROS, GUERNICA, LONDON REVIEW, NEW YORKER CULTURA, NYT ARTES, OPEN CULTURE, PARIS REVIEW BLOG, THE MARGINALIAN, THE MILLIONS, LETRAS LIBRES. El generador además descarta por tema cine/TV/series/estrenos/celebridades/deportes aunque vengan de una fuente conservada.
 
-Se conservan: revistas y medios de ciencia/tecnología (Science, Nature y sus revistas, ScienceAlert, Science News, phys.org, Tech Xplore, Medical Xpress, New Scientist, Live Science, Physics World, etc.), agencias de investigación (NASA, ESA, CERN, CNRS, Max Planck/Fraunhofer/Leibniz, RIKEN, CAS, CSIC, CONACYT, etc.), empresas de IA (Meta, OpenAI, Mistral, Qwen, Yandex, Stability AI, DeepMind, Microsoft, NVIDIA, etc.; Anthropic registrada sin RSS público), universidades del ranking mundial y sus agencias/boletines, y fuentes específicas de humanidades y ciencias sociales.
+Renombradas a su área específica: SMITHSONIAN CULTURA → ARTES PLÁSTICAS, SMITHSONIAN HISTORIA e INAH → ANTROPOLOGÍA, JSTOR DAILY / BBC EDUCACIÓN / ROYAL IRISH ACADEMY → CIENCIAS SOCIALES, PUBLIC DOMAIN REVIEW → ESTÉTICA.
 
-Ejemplos retiradas: INQUIRER FILIPINAS, GMA NEWS PH, PHILSTAR, RAPPLER, AL JAZEERA, TASS, RIA NOVOSTI, RT, NHK NOTICIAS, JAPAN TIMES, KOREA HERALD, HAARETZ, GRANMA, DW ENGLISH, UN NEWS, BUG.HR e INDEX ZNANOST HR (feed amplio con sucesos/deportes/música), CIPER, LA SILLA VACIA, JACOBIN, HESPRESS, PREMIUM TIMES, ECONOMIC TIMES, BBC CULTURA (entretenimiento) y portadas generalistas como ZEIT/DIE PRESSE/DE STANDAARD sin sección de ciencia en la URL.
+## Museos y subastas (fase 5, probados con petición real el 12 dic 2026)
 
-El generador además descarta por tema (deportes, sucesos/policial, política general, farándula, mercados, actos administrativos universitarios) y exige relevancia ciencia/tecnología/humanidades en título/resumen.
+**Con RSS funcionando y activos:** GUGGENHEIM, SMITHSONIAN MAGAZINE (ciencia, arte e historia), INAH (México), FREUD MUSEUM, y prensa de arte/subastas ARTNET NEWS, THE ART NEWSPAPER, HYPERALLERGIC, ARTFORUM, COLOSSAL, GUARDIAN ARTE Y DISEÑO, más los nuevos **ARTNEWS**, **ART REVIEW** e **INVALUABLE SUBASTAS**. Christie's, Sotheby's, Phillips, Bonhams y Banksy entran por Artnet/Art Newspaper/Artnews (en la muestra del 12 dic salió una nota de Sotheby's vía Artnews y exposiciones de museos vía NRC).
+
+**Registrados sin RSS público accesible hoy** (en `fuentes_fallidas.json`, para reintentar, no forzados): BRITISH MUSEUM (403), LOUVRE, SMITHSONIAN INSTITUTION (si.edu), MET MUSEUM (429), MOMA (403), TATE, MUSEO DEL PRADO (403), REINA SOFÍA, CENTRE POMPIDOU, UFFIZI, HERMITAGE, MUSEO NACIONAL DE ANTROPOLOGÍA MX (468; INAH sí activo), CHRISTIE'S, PHILLIPS, BONHAMS, V&A, NATIONAL GALLERY LONDON, RIJKSMUSEUM, MUSEO THYSSEN, MUNAL, MUSEO TAMAYO, MUSEO FRANZ MAYER, WHITNEY, SFMOMA, LACMA. SOTHEBY'S y MACBA tienen RSS pero con el canal vacío (0 entradas) el 12 dic 2026.
+
+Se conservan además: Science, Nature, ScienceAlert, Science News, phys.org, Tech Xplore, Medical Xpress, New Scientist, Live Science, agencias (NASA, ESA, CERN, CNRS, RIKEN, CAS...), empresas de IA (Meta, OpenAI, Mistral, Qwen, Yandex, Stability, DeepMind...; Anthropic registrada sin RSS público), universidades del ranking mundial y fuentes específicas de humanidades/ciencias sociales.
 
 ## Activas por área
 | Área | Fuentes |
@@ -20,14 +24,13 @@ El generador además descarta por tema (deportes, sucesos/policial, política ge
 | IA | 57 |
 | SALUD | 30 |
 | CLIMA | 19 |
-| CULTURA | 18 |
 | ESPACIO | 16 |
 | FÍSICA | 13 |
 | INTELIGENCIA ARTIFICIAL | 12 |
+| ARTES PLÁSTICAS | 11 |
+| CIENCIAS SOCIALES | 10 |
 | BIOLOGÍA | 10 |
 | ARQUITECTURA | 8 |
-| ARTES PLÁSTICAS | 8 |
-| CIENCIAS SOCIALES | 7 |
 | BIOTECNOLOGÍA | 7 |
 | FILOSOFÍA | 7 |
 | COMUNICACIÓN | 6 |
@@ -35,16 +38,17 @@ El generador además descarta por tema (deportes, sucesos/policial, política ge
 | PSICOLOGÍA | 5 |
 | PSICOANÁLISIS | 5 |
 | ENERGÍA | 4 |
+| ANTROPOLOGÍA | 4 |
 | MATEMÁTICAS | 3 |
 | QUÍMICA | 3 |
 | SOCIOLOGÍA | 2 |
-| ANTROPOLOGÍA | 2 |
+| ESTÉTICA | 1 |
 
 ## Activas por idioma
 | Idioma | Fuentes |
 |---|---|
-| en | 396 |
-| es | 44 |
+| en | 388 |
+| es | 43 |
 | de | 23 |
 | fr | 23 |
 | it | 16 |
@@ -74,8 +78,8 @@ El generador además descarta por tema (deportes, sucesos/policial, política ge
 ## Activas por país
 | País | Fuentes |
 |---|---|
-| Internacional | 185 |
-| EEUU | 38 |
+| Internacional | 174 |
+| EEUU | 40 |
 | Global | 37 |
 | Estados Unidos | 36 |
 | Alemania | 23 |
@@ -84,10 +88,10 @@ El generador además descarta por tema (deportes, sucesos/policial, política ge
 | Japón | 16 |
 | España | 14 |
 | Países Bajos | 12 |
+| Reino Unido | 12 |
 | Canadá | 11 |
-| Reino Unido | 11 |
 | Rusia | 11 |
-| México | 9 |
+| México | 8 |
 | Australia | 7 |
 | Brasil | 7 |
 | Polonia | 7 |

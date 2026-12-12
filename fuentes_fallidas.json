@@ -12323,5 +12323,340 @@
     "pais": "Perú",
     "idioma": "es",
     "motivo": "RETIRADA fase 4: medio generalista/político o feed amplio con sucesos, deportes o farándula; fuera del alcance"
+  },
+  {
+    "fuente": "BRITISH MUSEUM",
+    "url": "https://www.britishmuseum.org",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "Reino Unido",
+    "idioma": "en",
+    "motivo": "home 403, sin RSS público accesible en rutas probadas",
+    "notas": "Probada 12 dic 2026 fase 5 con petición real. No forzar; reintentar en futuras rondas."
+  },
+  {
+    "fuente": "LOUVRE",
+    "url": "https://www.louvre.fr",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "Francia",
+    "idioma": "fr",
+    "motivo": "home 200, sin RSS público en rutas probadas",
+    "notas": "Probada 12 dic 2026 fase 5 con petición real. No forzar; reintentar en futuras rondas."
+  },
+  {
+    "fuente": "SMITHSONIAN INSTITUTION",
+    "url": "https://www.si.edu",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "EEUU",
+    "idioma": "en",
+    "motivo": "sin RSS público accesible; Smithsonian Magazine sí activo",
+    "notas": "Probada 12 dic 2026 fase 5 con petición real. No forzar; reintentar en futuras rondas."
+  },
+  {
+    "fuente": "MET MUSEUM",
+    "url": "https://www.metmuseum.org",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "EEUU",
+    "idioma": "en",
+    "motivo": "home 429, sin RSS accesible",
+    "notas": "Probada 12 dic 2026 fase 5 con petición real. No forzar; reintentar en futuras rondas."
+  },
+  {
+    "fuente": "CENTRE POMPIDOU",
+    "url": "https://www.centrepompidou.fr",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "Francia",
+    "idioma": "fr",
+    "motivo": "home 200, sin RSS público en rutas probadas",
+    "notas": "Probada 12 dic 2026 fase 5 con petición real. No forzar; reintentar en futuras rondas."
+  },
+  {
+    "fuente": "UFFIZI",
+    "url": "https://www.uffizi.it",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "Italia",
+    "idioma": "it",
+    "motivo": "home 200, sin RSS público en rutas probadas",
+    "notas": "Probada 12 dic 2026 fase 5 con petición real. No forzar; reintentar en futuras rondas."
+  },
+  {
+    "fuente": "HERMITAGE",
+    "url": "https://www.hermitagemuseum.org",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "Rusia",
+    "idioma": "ru",
+    "motivo": "sin respuesta, sin RSS accesible",
+    "notas": "Probada 12 dic 2026 fase 5 con petición real. No forzar; reintentar en futuras rondas."
+  },
+  {
+    "fuente": "MUSEO NACIONAL DE ANTROPOLOGÍA MX",
+    "url": "https://www.mna.inah.gob.mx",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "México",
+    "idioma": "es",
+    "motivo": "home 468, sin RSS accesible; INAH sí activo",
+    "notas": "Probada 12 dic 2026 fase 5 con petición real. No forzar; reintentar en futuras rondas."
+  },
+  {
+    "fuente": "REINA SOFÍA",
+    "url": "https://www.museoreinasofia.es",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "España",
+    "idioma": "es",
+    "motivo": "home 200, sin RSS público en rutas probadas",
+    "notas": "Probada 12 dic 2026 fase 5 con petición real. No forzar; reintentar en futuras rondas."
+  },
+  {
+    "fuente": "CHRISTIES",
+    "url": "https://www.christies.com",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "Reino Unido",
+    "idioma": "en",
+    "motivo": "home 200, sin RSS público; cobertura vía Artnet/Art Newspaper",
+    "notas": "Probada 12 dic 2026 fase 5 con petición real. No forzar; reintentar en futuras rondas."
+  },
+  {
+    "fuente": "SOTHEBYS",
+    "url": "https://www.sothebys.com/en/index.rss",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "EEUU",
+    "idioma": "en",
+    "motivo": "RSS existe pero canal vacío, 0 entradas el 12 dic 2026",
+    "notas": "Probada 12 dic 2026 fase 5 con petición real. No forzar; reintentar en futuras rondas."
+  },
+  {
+    "fuente": "PHILLIPS",
+    "url": "https://www.phillips.com",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "Reino Unido",
+    "idioma": "en",
+    "motivo": "home 200, sin RSS público; cobertura vía Artnet/Art Newspaper",
+    "notas": "Probada 12 dic 2026 fase 5 con petición real. No forzar; reintentar en futuras rondas."
+  },
+  {
+    "fuente": "BONHAMS",
+    "url": "https://www.bonhams.com",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "Reino Unido",
+    "idioma": "en",
+    "motivo": "home 200, sin RSS público; cobertura vía Artnet/Art Newspaper",
+    "notas": "Probada 12 dic 2026 fase 5 con petición real. No forzar; reintentar en futuras rondas."
+  },
+  {
+    "fuente": "V&A MUSEUM",
+    "url": "https://www.vam.ac.uk",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "Reino Unido",
+    "idioma": "en",
+    "motivo": "home 200, sin RSS público en rutas probadas",
+    "notas": "Probada 12 dic 2026 fase 5 con petición real. No forzar; reintentar en futuras rondas."
+  },
+  {
+    "fuente": "NATIONAL GALLERY LONDON",
+    "url": "https://www.nationalgallery.org.uk",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "Reino Unido",
+    "idioma": "en",
+    "motivo": "home 200, sin RSS público en rutas probadas",
+    "notas": "Probada 12 dic 2026 fase 5 con petición real. No forzar; reintentar en futuras rondas."
+  },
+  {
+    "fuente": "RIJKSMUSEUM",
+    "url": "https://www.rijksmuseum.nl",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "Países Bajos",
+    "idioma": "nl",
+    "motivo": "timeout, sin RSS accesible",
+    "notas": "Probada 12 dic 2026 fase 5 con petición real. No forzar; reintentar en futuras rondas."
+  },
+  {
+    "fuente": "MUSEO THYSSEN",
+    "url": "https://www.museothyssen.org",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "España",
+    "idioma": "es",
+    "motivo": "home 200, sin RSS público en rutas probadas",
+    "notas": "Probada 12 dic 2026 fase 5 con petición real. No forzar; reintentar en futuras rondas."
+  },
+  {
+    "fuente": "MUNAL",
+    "url": "https://munal.mx",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "México",
+    "idioma": "es",
+    "motivo": "home 200, sin RSS público en rutas probadas",
+    "notas": "Probada 12 dic 2026 fase 5 con petición real. No forzar; reintentar en futuras rondas."
+  },
+  {
+    "fuente": "MUSEO TAMAYO",
+    "url": "https://museotamayo.org",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "México",
+    "idioma": "es",
+    "motivo": "home 200, sin RSS público en rutas probadas",
+    "notas": "Probada 12 dic 2026 fase 5 con petición real. No forzar; reintentar en futuras rondas."
+  },
+  {
+    "fuente": "MUSEO FRANZ MAYER",
+    "url": "https://franzmayer.org.mx",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "México",
+    "idioma": "es",
+    "motivo": "home 200, sin RSS público en rutas probadas",
+    "notas": "Probada 12 dic 2026 fase 5 con petición real. No forzar; reintentar en futuras rondas."
+  },
+  {
+    "fuente": "MACBA",
+    "url": "https://www.macba.cat/feed",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "España",
+    "idioma": "es",
+    "motivo": "RSS responde pero canal vacío, 0 entradas el 12 dic 2026",
+    "notas": "Probada 12 dic 2026 fase 5 con petición real. No forzar; reintentar en futuras rondas."
+  },
+  {
+    "fuente": "WHITNEY MUSEUM",
+    "url": "https://whitney.org",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "EEUU",
+    "idioma": "en",
+    "motivo": "home 200, sin RSS público en rutas probadas",
+    "notas": "Probada 12 dic 2026 fase 5 con petición real. No forzar; reintentar en futuras rondas."
+  },
+  {
+    "fuente": "SFMOMA",
+    "url": "https://www.sfmoma.org",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "EEUU",
+    "idioma": "en",
+    "motivo": "home 200, sin RSS público en rutas probadas",
+    "notas": "Probada 12 dic 2026 fase 5 con petición real. No forzar; reintentar en futuras rondas."
+  },
+  {
+    "fuente": "LACMA",
+    "url": "https://www.lacma.org",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "EEUU",
+    "idioma": "en",
+    "motivo": "home 200, sin RSS público en rutas probadas",
+    "notas": "Probada 12 dic 2026 fase 5 con petición real. No forzar; reintentar en futuras rondas."
+  },
+  {
+    "fuente": "ELECTRIC LIT",
+    "url": "https://electricliterature.com/feed/",
+    "area": "CULTURA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 15:48:34. Retirada 12 dic 2026, no borrar registro.",
+    "pais": "Internacional",
+    "idioma": "en",
+    "motivo": "Retirada fase 5: literatura comercial/entretenimiento"
+  },
+  {
+    "fuente": "GUARDIAN LIBROS",
+    "url": "https://www.theguardian.com/books/rss",
+    "area": "CULTURA",
+    "region": "Europa",
+    "notas": "Verificado 12 dic 2026: 27 entradas, última Fri, 11 Dec 2026 10:00:02. Retirada 12 dic 2026, no borrar registro.",
+    "pais": "Internacional",
+    "idioma": "en",
+    "motivo": "Retirada fase 5: libros/entretenimiento"
+  },
+  {
+    "fuente": "GUERNICA",
+    "url": "https://www.guernicamag.com/feed/",
+    "area": "CULTURA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 20 entradas, última Sat, 12 Dec 2026 00:17:20. Retirada 12 dic 2026, no borrar registro.",
+    "pais": "Internacional",
+    "idioma": "en",
+    "motivo": "Retirada fase 5: revista literaria/cultural general"
+  },
+  {
+    "fuente": "LITERARY HUB",
+    "url": "https://lithub.com/feed/",
+    "area": "CULTURA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 18:57:54. Retirada 12 dic 2026, no borrar registro.",
+    "pais": "Internacional",
+    "idioma": "en",
+    "motivo": "Retirada fase 5: cultura-entretenimiento/literatura comercial (nota de película navideña de hockey de la foto del usuario)"
+  },
+  {
+    "fuente": "LONDON REVIEW",
+    "url": "https://www.lrb.co.uk/feeds/rss",
+    "area": "CULTURA",
+    "region": "Europa",
+    "notas": "Última entrada 27 nov 2026. Verificado 12 dic 2026: 22 entradas, última Fri, 27 Nov 2026 00:00:00. Retirada 12 dic 2026, no borrar registro.",
+    "pais": "Internacional",
+    "idioma": "en",
+    "motivo": "Retirada fase 5: revista literaria"
+  },
+  {
+    "fuente": "NEW YORKER CULTURA",
+    "url": "https://www.newyorker.com/feed/culture",
+    "area": "CULTURA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 41 entradas, última Thu, 10 Dec 2026 11:00:00. Retirada 12 dic 2026, no borrar registro.",
+    "pais": "Internacional",
+    "idioma": "en",
+    "motivo": "Retirada fase 5: cultura-entretenimiento (cine/TV/celebridades)"
+  },
+  {
+    "fuente": "NYT ARTES",
+    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml",
+    "area": "ARTES PLÁSTICAS",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 60 entradas, última Fri, 11 Dec 2026 22:06:44. Retirada 12 dic 2026, no borrar registro.",
+    "pais": "Internacional",
+    "idioma": "en",
+    "motivo": "Retirada fase 5: artes amplio con cine/TV/teatro/celebridades"
+  },
+  {
+    "fuente": "OPEN CULTURE",
+    "url": "https://www.openculture.com/feed",
+    "area": "CULTURA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 15 entradas, última Fri, 11 Dec 2026 09:00:40. Retirada 12 dic 2026, no borrar registro.",
+    "pais": "Internacional",
+    "idioma": "en",
+    "motivo": "Retirada fase 5: cultura-entretenimiento"
+  },
+  {
+    "fuente": "PARIS REVIEW BLOG",
+    "url": "https://www.theparisreview.org/blog/feed/",
+    "area": "CULTURA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 13:00:25. Retirada 12 dic 2026, no borrar registro.",
+    "pais": "Internacional",
+    "idioma": "en",
+    "motivo": "Retirada fase 5: literatura comercial"
+  },
+  {
+    "fuente": "THE MARGINALIAN",
+    "url": "https://www.themarginalian.org/feed/",
+    "area": "CULTURA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 20 entradas, última Fri, 11 Dec 2026 02:02:06. Retirada 12 dic 2026, no borrar registro.",
+    "pais": "Internacional",
+    "idioma": "en",
+    "motivo": "Retirada fase 5: cultura/literatura general"
+  },
+  {
+    "fuente": "THE MILLIONS",
+    "url": "https://themillions.com/feed",
+    "area": "CULTURA",
+    "region": "EEUU",
+    "notas": "Última entrada oct 2026. Verificado 12 dic 2026: 10 entradas, última Thu, 08 Oct 2026 18:02:19. Retirada 12 dic 2026, no borrar registro.",
+    "pais": "Internacional",
+    "idioma": "en",
+    "motivo": "Retirada fase 5: literatura comercial"
+  },
+  {
+    "fuente": "LETRAS LIBRES",
+    "url": "https://letraslibres.com/feed/",
+    "area": "CULTURA",
+    "pais": "México",
+    "idioma": "es",
+    "motivo": "Retirada fase 5: revista cultural/literaria general",
+    "notas": "Retirada 12 dic 2026, no borrar registro."
   }
 ]

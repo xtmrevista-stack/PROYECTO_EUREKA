@@ -55,7 +55,7 @@
 <div id="cargando" style="display:none">Cargando 3 noticias más…</div>
 <div id="fin" style="display:none">— Fin del archivo —</div>
 <div id="sentinela"></div>
-<footer>591 fuentes específicas de ciencia, tecnología y humanidades que funcionan, de 2084 registradas, de todos los países e idiomas (Meta, Anthropic y OpenAI entre las empresas de IA; universidades de América a Oceanía, Nature, Science, MIT, UNAM, Harvard, Yale, Cambridge, etc.). Sin noticias generales. Las notas enlazan siempre a su fuente original. Los resúmenes son de la fuente, traducidos al español; si una nota no se puede traducir, no se muestra. El botón Guardar en PDF en español guarda la tarjeta traducida, no el artículo completo de la fuente.</footer>
+<footer>582 fuentes específicas de ciencia, tecnología y humanidades que funcionan, de 2111 registradas, de todos los países e idiomas (Meta, Anthropic y OpenAI entre las empresas de IA; universidades de América a Oceanía, Nature, Science, MIT, UNAM, Harvard, Yale, Cambridge, etc.). Sin noticias generales ni cultura de entretenimiento; arte solo de museos, exposiciones, artistas plásticos y subastas. Las notas enlazan siempre a su fuente original. Los resúmenes son de la fuente, traducidos al español; si una nota no se puede traducir, no se muestra. El botón Guardar en PDF en español guarda la tarjeta traducida, no el artículo completo de la fuente.</footer>
 
 <script>
 let db = [];
@@ -205,7 +205,7 @@ async function iniciar(){
   db = await r.json(); db.forEach((n,i)=>n._id=i);
   // lo más reciente primero
   db.sort((a,b) => String(b.fecha||'').localeCompare(String(a.fecha||'')));
-  const AREAS_ESPERADAS = ['ANTROPOLOGÍA','ARQUITECTURA','ARTES PLÁSTICAS','BIOLOGÍA','BIOTECNOLOGÍA','CIENCIA','CIENCIAS SOCIALES','CLIMA','COMUNICACIÓN','CULTURA','ENERGÍA','ESPACIO','ESTÉTICA','FILOSOFÍA','FÍSICA','INTELIGENCIA ARTIFICIAL','MATEMÁTICAS','NEUROCIENCIA','PSICOANÁLISIS','PSICOLOGÍA','QUÍMICA','SALUD','SOCIOLOGÍA','TECNOLOGÍA'];
+  const AREAS_ESPERADAS = ['ANTROPOLOGÍA','ARQUITECTURA','ARTES PLÁSTICAS','BIOLOGÍA','BIOTECNOLOGÍA','CIENCIA','CIENCIAS SOCIALES','CLIMA','COMUNICACIÓN','ENERGÍA','ESPACIO','ESTÉTICA','FILOSOFÍA','FÍSICA','INTELIGENCIA ARTIFICIAL','MATEMÁTICAS','NEUROCIENCIA','PSICOANÁLISIS','PSICOLOGÍA','QUÍMICA','SALUD','SOCIOLOGÍA','TECNOLOGÍA'];
   const areas = [...new Set([...AREAS_ESPERADAS, ...db.map(n => n.area).filter(Boolean)])].sort();
   const sel = document.getElementById('filtro-area');
   areas.forEach(a => { const o = document.createElement('option'); o.value = a; o.textContent = a; sel.appendChild(o); });

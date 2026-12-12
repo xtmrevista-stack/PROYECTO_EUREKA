@@ -692,7 +692,7 @@
   {
     "fuente": "JSTOR DAILY",
     "url": "https://daily.jstor.org/feed/",
-    "area": "CULTURA",
+    "area": "CIENCIAS SOCIALES",
     "pais": "EEUU",
     "idioma": "en"
   },
@@ -2075,7 +2075,7 @@
   {
     "fuente": "BBC EDUCACIÓN",
     "url": "https://feeds.bbci.co.uk/news/education/rss.xml",
-    "area": "CULTURA",
+    "area": "CIENCIAS SOCIALES",
     "region": "Europa",
     "notas": "Verificado 12 dic 2026: 23 entradas, última Thu, 10 Dec 2026 08:18:07.",
     "pais": "Internacional",
@@ -2215,15 +2215,6 @@
     "fuente": "EL PAÍS TECNOLOGÍA",
     "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada",
     "area": "TECNOLOGÍA",
-    "pais": "Internacional",
-    "idioma": "en"
-  },
-  {
-    "fuente": "ELECTRIC LIT",
-    "url": "https://electricliterature.com/feed/",
-    "area": "CULTURA",
-    "region": "EEUU",
-    "notas": "Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 15:48:34.",
     "pais": "Internacional",
     "idioma": "en"
   },
@@ -2377,24 +2368,6 @@
     "idioma": "en"
   },
   {
-    "fuente": "GUARDIAN LIBROS",
-    "url": "https://www.theguardian.com/books/rss",
-    "area": "CULTURA",
-    "region": "Europa",
-    "notas": "Verificado 12 dic 2026: 27 entradas, última Fri, 11 Dec 2026 10:00:02.",
-    "pais": "Internacional",
-    "idioma": "en"
-  },
-  {
-    "fuente": "GUERNICA",
-    "url": "https://www.guernicamag.com/feed/",
-    "area": "CULTURA",
-    "region": "EEUU",
-    "notas": "Verificado 12 dic 2026: 20 entradas, última Sat, 12 Dec 2026 00:17:20.",
-    "pais": "Internacional",
-    "idioma": "en"
-  },
-  {
     "fuente": "GUGGENHEIM",
     "url": "https://www.guggenheim.org/feed",
     "area": "ARTES PLÁSTICAS",
@@ -2496,27 +2469,9 @@
     "idioma": "en"
   },
   {
-    "fuente": "LITERARY HUB",
-    "url": "https://lithub.com/feed/",
-    "area": "CULTURA",
-    "region": "EEUU",
-    "notas": "Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 18:57:54.",
-    "pais": "Internacional",
-    "idioma": "en"
-  },
-  {
     "fuente": "LIVE SCIENCE",
     "url": "https://www.livescience.com/feeds/all",
     "area": "CIENCIA",
-    "pais": "Internacional",
-    "idioma": "en"
-  },
-  {
-    "fuente": "LONDON REVIEW",
-    "url": "https://www.lrb.co.uk/feeds/rss",
-    "area": "CULTURA",
-    "region": "Europa",
-    "notas": "Última entrada 27 nov 2026. Verificado 12 dic 2026: 22 entradas, última Fri, 27 Nov 2026 00:00:00.",
     "pais": "Internacional",
     "idioma": "en"
   },
@@ -2696,15 +2651,6 @@
     "idioma": "en"
   },
   {
-    "fuente": "NEW YORKER CULTURA",
-    "url": "https://www.newyorker.com/feed/culture",
-    "area": "CULTURA",
-    "region": "EEUU",
-    "notas": "Verificado 12 dic 2026: 41 entradas, última Thu, 10 Dec 2026 11:00:00.",
-    "pais": "Internacional",
-    "idioma": "en"
-  },
-  {
     "fuente": "NIEMAN LAB",
     "url": "https://www.niemanlab.org/feed/",
     "area": "COMUNICACIÓN",
@@ -2735,15 +2681,6 @@
     "idioma": "en"
   },
   {
-    "fuente": "NYT ARTES",
-    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml",
-    "area": "ARTES PLÁSTICAS",
-    "region": "EEUU",
-    "notas": "Verificado 12 dic 2026: 60 entradas, última Fri, 11 Dec 2026 22:06:44.",
-    "pais": "Internacional",
-    "idioma": "en"
-  },
-  {
     "fuente": "NYT CIENCIA",
     "url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
     "area": "CIENCIA",
@@ -2762,27 +2699,9 @@
     "idioma": "en"
   },
   {
-    "fuente": "OPEN CULTURE",
-    "url": "https://www.openculture.com/feed",
-    "area": "CULTURA",
-    "region": "EEUU",
-    "notas": "Verificado 12 dic 2026: 15 entradas, última Fri, 11 Dec 2026 09:00:40.",
-    "pais": "Internacional",
-    "idioma": "en"
-  },
-  {
     "fuente": "OPENAI NEWS",
     "url": "https://openai.com/news/rss.xml",
     "area": "INTELIGENCIA ARTIFICIAL",
-    "pais": "Internacional",
-    "idioma": "en"
-  },
-  {
-    "fuente": "PARIS REVIEW BLOG",
-    "url": "https://www.theparisreview.org/blog/feed/",
-    "area": "CULTURA",
-    "region": "EEUU",
-    "notas": "Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 13:00:25.",
     "pais": "Internacional",
     "idioma": "en"
   },
@@ -2881,7 +2800,7 @@
   {
     "fuente": "PUBLIC DOMAIN REVIEW",
     "url": "https://publicdomainreview.org/feed/",
-    "area": "CULTURA",
+    "area": "ESTÉTICA",
     "region": "Europa",
     "notas": "Verificado 12 dic 2026: 100 entradas, última Wed, 09 Dec 2026 15:31:00.",
     "pais": "Internacional",
@@ -3048,7 +2967,7 @@
   {
     "fuente": "SMITHSONIAN CULTURA",
     "url": "https://www.smithsonianmag.com/rss/arts-culture/",
-    "area": "CULTURA",
+    "area": "ARTES PLÁSTICAS",
     "region": "EEUU",
     "notas": "Verificado 12 dic 2026: 10 entradas, última Wed, 09 Dec 2026 18:22:12.",
     "pais": "Internacional",
@@ -3057,7 +2976,7 @@
   {
     "fuente": "SMITHSONIAN HISTORIA",
     "url": "https://www.smithsonianmag.com/rss/history/",
-    "area": "CULTURA",
+    "area": "ANTROPOLOGÍA",
     "region": "EEUU",
     "notas": "Verificado 12 dic 2026: 21 entradas, última Mon, 07 Dec 2026 12:15:00.",
     "pais": "Internacional",
@@ -3148,24 +3067,6 @@
     "fuente": "THE GUARDIAN TECNOLOGÍA",
     "url": "https://www.theguardian.com/technology/rss",
     "area": "TECNOLOGÍA",
-    "pais": "Internacional",
-    "idioma": "en"
-  },
-  {
-    "fuente": "THE MARGINALIAN",
-    "url": "https://www.themarginalian.org/feed/",
-    "area": "CULTURA",
-    "region": "EEUU",
-    "notas": "Verificado 12 dic 2026: 20 entradas, última Fri, 11 Dec 2026 02:02:06.",
-    "pais": "Internacional",
-    "idioma": "en"
-  },
-  {
-    "fuente": "THE MILLIONS",
-    "url": "https://themillions.com/feed",
-    "area": "CULTURA",
-    "region": "EEUU",
-    "notas": "Última entrada oct 2026. Verificado 12 dic 2026: 10 entradas, última Thu, 08 Oct 2026 18:02:19.",
     "pais": "Internacional",
     "idioma": "en"
   },
@@ -3348,7 +3249,7 @@
   {
     "fuente": "ROYAL IRISH ACADEMY",
     "url": "https://www.ria.ie/feed/",
-    "area": "CULTURA",
+    "area": "CIENCIAS SOCIALES",
     "pais": "Irlanda",
     "idioma": "en"
   },
@@ -3673,14 +3574,7 @@
   {
     "fuente": "INAH [RSS portada]",
     "url": "https://inah.gob.mx/?format=feed&type=rss",
-    "area": "CULTURA",
-    "pais": "México",
-    "idioma": "es"
-  },
-  {
-    "fuente": "LETRAS LIBRES",
-    "url": "https://letraslibres.com/feed/",
-    "area": "CULTURA",
+    "area": "ANTROPOLOGÍA",
     "pais": "México",
     "idioma": "es"
   },
@@ -4318,5 +4212,29 @@
     "area": "CIENCIA",
     "pais": "Turquía",
     "idioma": "en"
+  },
+  {
+    "fuente": "ARTNEWS",
+    "url": "https://www.artnews.com/feed/rss/",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "EEUU",
+    "idioma": "en",
+    "notas": "Verificado 12 dic 2026: 10 entradas, última 11 dic 2026. Arte serio, museos y mercado/subastas."
+  },
+  {
+    "fuente": "ART REVIEW",
+    "url": "https://artreview.com/rss.xml",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "Reino Unido",
+    "idioma": "en",
+    "notas": "Verificado 12 dic 2026: 20 entradas, última 11 dic 2026."
+  },
+  {
+    "fuente": "INVALUABLE SUBASTAS",
+    "url": "https://www.invaluable.com/blog/feed",
+    "area": "ARTES PLÁSTICAS",
+    "pais": "EEUU",
+    "idioma": "en",
+    "notas": "Verificado 12 dic 2026: 10 entradas, última 30 nov 2026. Subastas y mercado del arte."
   }
 ]
