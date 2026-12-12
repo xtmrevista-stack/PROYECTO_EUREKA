@@ -1,0 +1,1067 @@
+[
+  {
+    "fuente": "PHYS.ORG",
+    "url": "https://phys.org/rss-feed/",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "SCIENCEALERT",
+    "url": "https://www.sciencealert.com/feed",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "SCIENCE NEWS SALUD",
+    "url": "https://www.sciencenews.org/feed",
+    "area": "SALUD"
+  },
+  {
+    "fuente": "NATURE",
+    "url": "https://www.nature.com/nature.rss",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "SCIENCE MAGAZINE",
+    "url": "https://www.science.org/rss/news_current.xml",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "NEW SCIENTIST",
+    "url": "https://www.newscientist.com/feed/",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "LIVE SCIENCE",
+    "url": "https://www.livescience.com/feeds/all",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "POPULAR SCIENCE",
+    "url": "https://www.popsci.com/feed/",
+    "area": "TECNOLOGÍA"
+  },
+  {
+    "fuente": "MIT TECHNOLOGY REVIEW",
+    "url": "https://www.technologyreview.com/feed/",
+    "area": "TECNOLOGÍA"
+  },
+  {
+    "fuente": "WIRED SCIENCE",
+    "url": "https://www.wired.com/feed/category/science/latest/rss",
+    "area": "TECNOLOGÍA"
+  },
+  {
+    "fuente": "ARS TECHNICA SCIENCE",
+    "url": "https://feeds.arstechnica.com/arstechnica/science",
+    "area": "TECNOLOGÍA"
+  },
+  {
+    "fuente": "BBC SCIENCE",
+    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "SCIENCEDAILY",
+    "url": "https://www.sciencedaily.com/rss/all.xml",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "SCIENCEDAILY SALUD",
+    "url": "https://www.sciencedaily.com/rss/health_medicine.xml",
+    "area": "SALUD"
+  },
+  {
+    "fuente": "SCIENCEDAILY COMPUTACIÓN",
+    "url": "https://www.sciencedaily.com/rss/computers_math.xml",
+    "area": "TECNOLOGÍA"
+  },
+  {
+    "fuente": "SMITHSONIAN CIENCIA",
+    "url": "https://www.smithsonianmag.com/rss/science-nature/",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "QUANTA MAGAZINE",
+    "url": "https://www.quantamagazine.org/feed/",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "AEON",
+    "url": "https://aeon.co/feed.rss",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "NAUTILUS",
+    "url": "https://nautil.us/feed/",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "NASA",
+    "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+    "area": "ESPACIO"
+  },
+  {
+    "fuente": "NASA IMAGEN DEL DÍA",
+    "url": "https://www.nasa.gov/rss/dyn/lg_image_of_the_day.rss",
+    "area": "ESPACIO"
+  },
+  {
+    "fuente": "ESA",
+    "url": "https://www.esa.int/rssfeed/Our_Activities/Space_Science",
+    "area": "ESPACIO"
+  },
+  {
+    "fuente": "SPACE.COM",
+    "url": "https://www.space.com/feeds/all",
+    "area": "ESPACIO"
+  },
+  {
+    "fuente": "SPACE NEWS",
+    "url": "https://spacenews.com/feed/",
+    "area": "ESPACIO"
+  },
+  {
+    "fuente": "FERMILAB",
+    "url": "https://news.fnal.gov/feed/",
+    "area": "FÍSICA"
+  },
+  {
+    "fuente": "ARXIV FÍSICA CUÁNTICA",
+    "url": "https://arxiv.org/rss/quant-ph",
+    "area": "FÍSICA"
+  },
+  {
+    "fuente": "ARXIV CS AI",
+    "url": "https://arxiv.org/rss/cs.AI",
+    "area": "INTELIGENCIA ARTIFICIAL"
+  },
+  {
+    "fuente": "OPENAI NEWS",
+    "url": "https://openai.com/news/rss.xml",
+    "area": "INTELIGENCIA ARTIFICIAL"
+  },
+  {
+    "fuente": "GOOGLE DEEPMIND",
+    "url": "https://deepmind.google/blog/rss.xml",
+    "area": "INTELIGENCIA ARTIFICIAL"
+  },
+  {
+    "fuente": "TECHCRUNCH AI",
+    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "area": "INTELIGENCIA ARTIFICIAL"
+  },
+  {
+    "fuente": "THE VERGE IA",
+    "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+    "area": "INTELIGENCIA ARTIFICIAL"
+  },
+  {
+    "fuente": "ZDNET IA",
+    "url": "https://www.zdnet.com/news/rss.xml",
+    "area": "TECNOLOGÍA"
+  },
+  {
+    "fuente": "IEEE SPECTRUM",
+    "url": "https://spectrum.ieee.org/rss",
+    "area": "TECNOLOGÍA"
+  },
+  {
+    "fuente": "IEEE SPECTRUM IA",
+    "url": "https://spectrum.ieee.org/rss/topic/artificial-intelligence",
+    "area": "INTELIGENCIA ARTIFICIAL"
+  },
+  {
+    "fuente": "GITHUB BLOG",
+    "url": "https://github.blog/feed/",
+    "area": "TECNOLOGÍA"
+  },
+  {
+    "fuente": "MICROSOFT RESEARCH",
+    "url": "https://www.microsoft.com/en-us/research/feed/",
+    "area": "INTELIGENCIA ARTIFICIAL"
+  },
+  {
+    "fuente": "NVIDIA BLOG",
+    "url": "https://blogs.nvidia.com/feed/",
+    "area": "TECNOLOGÍA"
+  },
+  {
+    "fuente": "MEDICAL XPRESS",
+    "url": "https://medicalxpress.com/rss-feed/",
+    "area": "SALUD"
+  },
+  {
+    "fuente": "NEUROSCIENCE NEWS",
+    "url": "https://neurosciencenews.com/feed/",
+    "area": "NEUROCIENCIA"
+  },
+  {
+    "fuente": "NATURE MEDICINE",
+    "url": "https://www.nature.com/nm.rss",
+    "area": "SALUD"
+  },
+  {
+    "fuente": "NEJM",
+    "url": "https://www.nejm.org/action/showFeed?jc=nejm&type=etoc&feed=rss",
+    "area": "SALUD"
+  },
+  {
+    "fuente": "STAT NEWS",
+    "url": "https://www.statnews.com/feed/",
+    "area": "SALUD"
+  },
+  {
+    "fuente": "KFF HEALTH NEWS",
+    "url": "https://kffhealthnews.org/feed/",
+    "area": "SALUD"
+  },
+  {
+    "fuente": "NATURE BIOTECHNOLOGY",
+    "url": "https://www.nature.com/nbt.rss",
+    "area": "BIOTECNOLOGÍA"
+  },
+  {
+    "fuente": "NATURE GENETICS",
+    "url": "https://www.nature.com/ng.rss",
+    "area": "BIOTECNOLOGÍA"
+  },
+  {
+    "fuente": "GENETIC ENGINEERING NEWS",
+    "url": "https://www.genengnews.com/feed/",
+    "area": "BIOTECNOLOGÍA"
+  },
+  {
+    "fuente": "PLOS BIOLOGY",
+    "url": "https://journals.plos.org/plosbiology/feed/atom",
+    "area": "BIOLOGÍA"
+  },
+  {
+    "fuente": "HARVARD GAZETTE",
+    "url": "https://news.harvard.edu/gazette/feed/",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "HARVARD SCIENCE",
+    "url": "https://news.harvard.edu/gazette/section/science-technology/feed/",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "BERKELEY NEWS",
+    "url": "https://news.berkeley.edu/feed/",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "UNIVERSITY OF MICHIGAN",
+    "url": "https://news.umich.edu/feed/",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "UNIVERSITY OF WASHINGTON",
+    "url": "https://www.washington.edu/news/feed/",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "GEORGIA TECH",
+    "url": "https://news.gatech.edu/rss.xml",
+    "area": "TECNOLOGÍA"
+  },
+  {
+    "fuente": "PURDUE NEWS",
+    "url": "https://www.purdue.edu/newsroom/feed/",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "TEXAS AUSTIN",
+    "url": "https://news.utexas.edu/feed/",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "WISCONSIN MADISON",
+    "url": "https://news.wisc.edu/feed/",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "CONAHCYT",
+    "url": "https://conahcyt.mx/feed/",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "EL PAÍS CIENCIA",
+    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ciencia/portada",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "AMERICAN PSYCHOANALYTIC ASSOC",
+    "url": "https://apsa.org/feed",
+    "area": "PSICOANÁLISIS"
+  },
+  {
+    "fuente": "PSYPOST",
+    "url": "https://www.psypost.org/feed/",
+    "area": "PSICOLOGÍA"
+  },
+  {
+    "fuente": "FRONTIERS PSYCHOLOGY",
+    "url": "https://www.frontiersin.org/journals/psychology/rss",
+    "area": "PSICOLOGÍA"
+  },
+  {
+    "fuente": "LACAN QUOTIDIEN",
+    "url": "http://lacanquotidien.fr/blog/feed/",
+    "area": "PSICOANÁLISIS"
+  },
+  {
+    "fuente": "STANFORD ENCYCLOPEDIA PHIL",
+    "url": "https://plato.stanford.edu/rss/sep.xml",
+    "area": "FILOSOFÍA"
+  },
+  {
+    "fuente": "NATURE CLIMATE",
+    "url": "https://www.nature.com/nclimate.rss",
+    "area": "CLIMA"
+  },
+  {
+    "fuente": "CARBON BRIEF",
+    "url": "https://www.carbonbrief.org/feed/",
+    "area": "CLIMA"
+  },
+  {
+    "fuente": "GRIST",
+    "url": "https://grist.org/feed/",
+    "area": "CLIMA"
+  },
+  {
+    "fuente": "ENERGY.GOV",
+    "url": "https://www.energy.gov/rss.xml",
+    "area": "ENERGÍA"
+  },
+  {
+    "fuente": "QUANTA MATEMÁTICAS",
+    "url": "https://www.quantamagazine.org/mathematics/feed/",
+    "area": "MATEMÁTICAS"
+  },
+  {
+    "fuente": "NATURE ASTRONOMY",
+    "url": "https://www.nature.com/natastron.rss",
+    "area": "ESPACIO"
+  },
+  {
+    "fuente": "NATURE PHYSICS",
+    "url": "https://www.nature.com/nphys.rss",
+    "area": "FÍSICA"
+  },
+  {
+    "fuente": "NATURE CHEMISTRY",
+    "url": "https://www.nature.com/nchem.rss",
+    "area": "QUÍMICA"
+  },
+  {
+    "fuente": "NATURE NEUROSCIENCE",
+    "url": "https://www.nature.com/neuro.rss",
+    "area": "NEUROCIENCIA"
+  },
+  {
+    "fuente": "NATURE ENERGY",
+    "url": "https://www.nature.com/nenergy.rss",
+    "area": "ENERGÍA"
+  },
+  {
+    "fuente": "NATURE MATERIALS",
+    "url": "https://www.nature.com/nmat.rss",
+    "area": "TECNOLOGÍA"
+  },
+  {
+    "fuente": "NATURE COMPUTING",
+    "url": "https://www.nature.com/srep.rss",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "NATURE COMMUNICATIONS",
+    "url": "https://www.nature.com/ncomms.rss",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "NATURE REVIEWS DRUG",
+    "url": "https://www.nature.com/nrd.rss",
+    "area": "SALUD"
+  },
+  {
+    "fuente": "THE GUARDIAN CIENCIA",
+    "url": "https://www.theguardian.com/science/rss",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "THE GUARDIAN TECNOLOGÍA",
+    "url": "https://www.theguardian.com/technology/rss",
+    "area": "TECNOLOGÍA"
+  },
+  {
+    "fuente": "THE GUARDIAN MEDIO AMBIENTE",
+    "url": "https://www.theguardian.com/environment/rss",
+    "area": "CLIMA"
+  },
+  {
+    "fuente": "INDEPENDENT CIENCIA",
+    "url": "https://www.independent.co.uk/news/science/rss",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "SCIENCEDAILY TOP",
+    "url": "https://www.sciencedaily.com/rss/top/science.xml",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "SCIENCEDAILY ESPACIO",
+    "url": "https://www.sciencedaily.com/rss/space_time.xml",
+    "area": "ESPACIO"
+  },
+  {
+    "fuente": "SCIENCEDAILY MATERIA",
+    "url": "https://www.sciencedaily.com/rss/matter_energy.xml",
+    "area": "FÍSICA"
+  },
+  {
+    "fuente": "SCIENCEDAILY ROBÓTICA",
+    "url": "https://www.sciencedaily.com/rss/computers_math/robotics.xml",
+    "area": "TECNOLOGÍA"
+  },
+  {
+    "fuente": "SCIENCEDAILY IA",
+    "url": "https://www.sciencedaily.com/rss/computers_math/artificial_intelligence.xml",
+    "area": "INTELIGENCIA ARTIFICIAL"
+  },
+  {
+    "fuente": "SCIENCEDAILY PLANTAS",
+    "url": "https://www.sciencedaily.com/rss/plants_animals.xml",
+    "area": "BIOLOGÍA"
+  },
+  {
+    "fuente": "SCIENCEDAILY TIERRA",
+    "url": "https://www.sciencedaily.com/rss/earth_climate.xml",
+    "area": "CLIMA"
+  },
+  {
+    "fuente": "SCIENCEDAILY FÓSILES",
+    "url": "https://www.sciencedaily.com/rss/fossils_ruins.xml",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "SCIENCEDAILY MENTE",
+    "url": "https://www.sciencedaily.com/rss/mind_brain.xml",
+    "area": "NEUROCIENCIA"
+  },
+  {
+    "fuente": "ARXIV CS.LG",
+    "url": "https://arxiv.org/rss/cs.LG",
+    "area": "INTELIGENCIA ARTIFICIAL"
+  },
+  {
+    "fuente": "ARXIV CS.CL",
+    "url": "https://arxiv.org/rss/cs.CL",
+    "area": "INTELIGENCIA ARTIFICIAL"
+  },
+  {
+    "fuente": "ARXIV CS.RO",
+    "url": "https://arxiv.org/rss/cs.RO",
+    "area": "TECNOLOGÍA"
+  },
+  {
+    "fuente": "ARXIV Q-BIO",
+    "url": "https://arxiv.org/rss/q-bio",
+    "area": "BIOLOGÍA"
+  },
+  {
+    "fuente": "PLOS ONE",
+    "url": "https://journals.plos.org/plosone/feed/atom",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "PLOS MEDICINE",
+    "url": "https://journals.plos.org/plosmedicine/feed/atom",
+    "area": "SALUD"
+  },
+  {
+    "fuente": "PLOS GENETICS",
+    "url": "https://journals.plos.org/plosgenetics/feed/atom",
+    "area": "BIOTECNOLOGÍA"
+  },
+  {
+    "fuente": "PLOS COMPUTATIONAL BIOLOGY",
+    "url": "https://journals.plos.org/ploscompbiol/feed/atom",
+    "area": "BIOTECNOLOGÍA"
+  },
+  {
+    "fuente": "FRONTIERS NEUROSCIENCE",
+    "url": "https://www.frontiersin.org/journals/neuroscience/rss",
+    "area": "NEUROCIENCIA"
+  },
+  {
+    "fuente": "FRONTIERS AI",
+    "url": "https://www.frontiersin.org/journals/artificial-intelligence/rss",
+    "area": "INTELIGENCIA ARTIFICIAL"
+  },
+  {
+    "fuente": "FRONTIERS ROBOTICS",
+    "url": "https://www.frontiersin.org/journals/robotics-and-ai/rss",
+    "area": "TECNOLOGÍA"
+  },
+  {
+    "fuente": "FRONTIERS MEDICINE",
+    "url": "https://www.frontiersin.org/journals/medicine/rss",
+    "area": "SALUD"
+  },
+  {
+    "fuente": "FRONTIERS PHYSICS",
+    "url": "https://www.frontiersin.org/journals/physics/rss",
+    "area": "FÍSICA"
+  },
+  {
+    "fuente": "FRONTIERS PLANETARY",
+    "url": "https://www.frontiersin.org/journals/astronomy-and-space-sciences/rss",
+    "area": "ESPACIO"
+  },
+  {
+    "fuente": "NASA CIENCIA",
+    "url": "https://www.nasa.gov/rss/dyn/educationnews.rss",
+    "area": "ESPACIO"
+  },
+  {
+    "fuente": "MIT NEWS BLOG",
+    "url": "https://news.mit.edu/rss/topic/all",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "EL PAÍS TECNOLOGÍA",
+    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada",
+    "area": "TECNOLOGÍA"
+  },
+  {
+    "fuente": "BBC TECNOLOGÍA",
+    "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+    "area": "TECNOLOGÍA"
+  },
+  {
+    "fuente": "BBC SALUD",
+    "url": "https://feeds.bbci.co.uk/news/health/rss.xml",
+    "area": "SALUD"
+  },
+  {
+    "fuente": "THE VERGE CIENCIA",
+    "url": "https://www.theverge.com/rss/science/index.xml",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "ENGADGET",
+    "url": "https://www.engadget.com/rss.xml",
+    "area": "TECNOLOGÍA"
+  },
+  {
+    "fuente": "GIZMODO",
+    "url": "https://gizmodo.com/rss",
+    "area": "TECNOLOGÍA"
+  },
+  {
+    "fuente": "HACKADAY",
+    "url": "https://hackaday.com/feed/",
+    "area": "TECNOLOGÍA"
+  },
+  {
+    "fuente": "FUTURISM",
+    "url": "https://futurism.com/feed",
+    "area": "TECNOLOGÍA"
+  },
+  {
+    "fuente": "SINGULARITY HUB",
+    "url": "https://singularityhub.com/feed/",
+    "area": "TECNOLOGÍA"
+  },
+  {
+    "fuente": "WIRED",
+    "url": "https://www.wired.com/feed/rss",
+    "area": "TECNOLOGÍA"
+  },
+  {
+    "fuente": "THE ATLANTIC CIENCIA",
+    "url": "https://www.theatlantic.com/feed/channel/science/",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "VOX CIENCIA",
+    "url": "https://www.vox.com/rss/science/index.xml",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "NPR CIENCIA",
+    "url": "https://feeds.npr.org/1007/rss.xml",
+    "area": "CIENCIA"
+  },
+  {
+    "fuente": "NPR TECNOLOGÍA",
+    "url": "https://feeds.npr.org/1019/rss.xml",
+    "area": "TECNOLOGÍA"
+  },
+  {
+    "fuente": "EMBL",
+    "url": "https://www.embl.org/news/feed/",
+    "area": "BIOLOGÍA"
+  },
+  {
+    "fuente": "FREUD MUSEUM",
+    "url": "https://www.freud.org.uk/feed/",
+    "area": "PSICOANÁLISIS"
+  },
+  {
+    "fuente": "UBA EXACTAS",
+    "url": "https://exactas.uba.ar/feed",
+    "area": "CIENCIA",
+    "region": "Argentina",
+    "notas": "En español. Facultad de Ciencias Exactas y Naturales, UBA. Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 21:08:35."
+  },
+  {
+    "fuente": "U. DE KYOTO",
+    "url": "https://www.kyoto-u.ac.jp/feed",
+    "area": "CIENCIA",
+    "region": "Asia",
+    "notas": "En japonés (la versión en inglés no respondió). Verificado 12 dic 2026: 50 entradas, última Fri, 11 Dec 2026 12:00:00."
+  },
+  {
+    "fuente": "UNICAMP",
+    "url": "https://www.unicamp.br/feed/",
+    "area": "CIENCIA",
+    "region": "Brasil",
+    "notas": "En portugués. Universidade Estadual de Campinas. Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 13:45:19."
+  },
+  {
+    "fuente": "ARCHDAILY CHILE",
+    "url": "https://www.archdaily.cl/feed",
+    "area": "ARQUITECTURA",
+    "region": "Chile",
+    "notas": "En español. ArchDaily Chile; probable mismo contenido que Plataforma Arquitectura. Verificado 12 dic 2026: 24 entradas, última Fri, 11 Dec 2026 19:00:00."
+  },
+  {
+    "fuente": "PLATAFORMA ARQUITECTURA",
+    "url": "https://www.plataformaarquitectura.cl/feed",
+    "area": "ARQUITECTURA",
+    "region": "Chile",
+    "notas": "En español. Plataforma Arquitectura (ArchDaily Chile). Verificado 12 dic 2026: 24 entradas, última Fri, 11 Dec 2026 19:00:00."
+  },
+  {
+    "fuente": "ANTHROPOLOGY NEWS",
+    "url": "https://www.anthropology-news.org/feed",
+    "area": "ANTROPOLOGÍA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 10 entradas, última Tue, 08 Dec 2026 23:49:05."
+  },
+  {
+    "fuente": "SAPIENS ANTROPOLOGÍA",
+    "url": "https://www.sapiens.org/feed/",
+    "area": "ANTROPOLOGÍA",
+    "region": "EEUU",
+    "notas": "Última entrada dic 2025: publicación muy espaciada. Verificado 12 dic 2026: 10 entradas, última Tue, 16 Dec 2025 21:01:30."
+  },
+  {
+    "fuente": "ARCHITECTURAL DIGEST",
+    "url": "https://www.architecturaldigest.com/feed/rss",
+    "area": "ARQUITECTURA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 30 entradas, última Sat, 12 Dec 2026 00:19:47."
+  },
+  {
+    "fuente": "ARCHITIZER",
+    "url": "https://architizer.com/blog/feed/",
+    "area": "ARQUITECTURA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 16:01:11."
+  },
+  {
+    "fuente": "ARTFORUM",
+    "url": "https://www.artforum.com/feed",
+    "area": "ARTES PLÁSTICAS",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 12 entradas, última Fri, 11 Dec 2026 21:50:43."
+  },
+  {
+    "fuente": "ARTNET NEWS",
+    "url": "https://news.artnet.com/feed",
+    "area": "ARTES PLÁSTICAS",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 23:42:13."
+  },
+  {
+    "fuente": "COLOSSAL",
+    "url": "https://www.thisiscolossal.com/feed/",
+    "area": "ARTES PLÁSTICAS",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 16:13:43."
+  },
+  {
+    "fuente": "GUGGENHEIM",
+    "url": "https://www.guggenheim.org/feed",
+    "area": "ARTES PLÁSTICAS",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 23:24:27."
+  },
+  {
+    "fuente": "HYPERALLERGIC",
+    "url": "https://hyperallergic.com/rss",
+    "area": "ARTES PLÁSTICAS",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 15 entradas, última Fri, 11 Dec 2026 21:43:40."
+  },
+  {
+    "fuente": "NYT ARTES",
+    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml",
+    "area": "ARTES PLÁSTICAS",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 60 entradas, última Fri, 11 Dec 2026 22:06:44."
+  },
+  {
+    "fuente": "BIG THINK",
+    "url": "https://bigthink.com/feed/",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 15:30:00."
+  },
+  {
+    "fuente": "KNOWABLE MAGAZINE",
+    "url": "https://knowablemagazine.org/rss",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 20 entradas, última Wed, 09 Dec 2026 00:00:09."
+  },
+  {
+    "fuente": "NYT CIENCIA",
+    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 29 entradas, última Fri, 11 Dec 2026 20:00:47."
+  },
+  {
+    "fuente": "STANFORD DAILY",
+    "url": "https://stanforddaily.com/feed",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Diario estudiantil de Stanford, no el canal oficial (Stanford News sigue bloqueado desde esta VM). Verificado 12 dic 2026: 40 entradas, última Fri, 11 Dec 2026 09:03:53."
+  },
+  {
+    "fuente": "UNDARK",
+    "url": "https://undark.org/feed/",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Última entrada 27 nov 2026. Verificado 12 dic 2026: 10 entradas, última Fri, 27 Nov 2026 08:00:12."
+  },
+  {
+    "fuente": "YALE NEWS",
+    "url": "https://news.yale.edu/news-rss",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Feed real de YaleNews; /feed y /rss.xml daban 404. Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 15:41:44."
+  },
+  {
+    "fuente": "JACOBIN",
+    "url": "https://jacobin.com/feed",
+    "area": "CIENCIAS SOCIALES",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 20 entradas, última 2026-12-11T21:05:51.97897."
+  },
+  {
+    "fuente": "AMERICAN PRESS INSTITUTE",
+    "url": "https://www.americanpressinstitute.org/feed/",
+    "area": "COMUNICACIÓN",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 10 entradas, última Mon, 07 Dec 2026 12:01:17."
+  },
+  {
+    "fuente": "COLUMBIA JOURNALISM REVIEW",
+    "url": "https://www.cjr.org/feed",
+    "area": "COMUNICACIÓN",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 11:00:00."
+  },
+  {
+    "fuente": "NIEMAN LAB",
+    "url": "https://www.niemanlab.org/feed/",
+    "area": "COMUNICACIÓN",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 30 entradas, última Fri, 11 Dec 2026 19:26:20."
+  },
+  {
+    "fuente": "POYNTER",
+    "url": "https://www.poynter.org/feed/",
+    "area": "COMUNICACIÓN",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 12:30:19."
+  },
+  {
+    "fuente": "ELECTRIC LIT",
+    "url": "https://electricliterature.com/feed/",
+    "area": "CULTURA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 15:48:34."
+  },
+  {
+    "fuente": "GUERNICA",
+    "url": "https://www.guernicamag.com/feed/",
+    "area": "CULTURA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 20 entradas, última Sat, 12 Dec 2026 00:17:20."
+  },
+  {
+    "fuente": "LITERARY HUB",
+    "url": "https://lithub.com/feed/",
+    "area": "CULTURA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 18:57:54."
+  },
+  {
+    "fuente": "NEW YORKER CULTURA",
+    "url": "https://www.newyorker.com/feed/culture",
+    "area": "CULTURA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 41 entradas, última Thu, 10 Dec 2026 11:00:00."
+  },
+  {
+    "fuente": "OPEN CULTURE",
+    "url": "https://www.openculture.com/feed",
+    "area": "CULTURA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 15 entradas, última Fri, 11 Dec 2026 09:00:40."
+  },
+  {
+    "fuente": "PARIS REVIEW BLOG",
+    "url": "https://www.theparisreview.org/blog/feed/",
+    "area": "CULTURA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 13:00:25."
+  },
+  {
+    "fuente": "SMITHSONIAN CULTURA",
+    "url": "https://www.smithsonianmag.com/rss/arts-culture/",
+    "area": "CULTURA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 10 entradas, última Wed, 09 Dec 2026 18:22:12."
+  },
+  {
+    "fuente": "SMITHSONIAN HISTORIA",
+    "url": "https://www.smithsonianmag.com/rss/history/",
+    "area": "CULTURA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 21 entradas, última Mon, 07 Dec 2026 12:15:00."
+  },
+  {
+    "fuente": "THE MARGINALIAN",
+    "url": "https://www.themarginalian.org/feed/",
+    "area": "CULTURA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 20 entradas, última Fri, 11 Dec 2026 02:02:06."
+  },
+  {
+    "fuente": "THE MILLIONS",
+    "url": "https://themillions.com/feed",
+    "area": "CULTURA",
+    "region": "EEUU",
+    "notas": "Última entrada oct 2026. Verificado 12 dic 2026: 10 entradas, última Thu, 08 Oct 2026 18:02:19."
+  },
+  {
+    "fuente": "APA FILOSOFÍA BLOG",
+    "url": "https://blog.apaonline.org/feed/",
+    "area": "FILOSOFÍA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 5 entradas, última Thu, 10 Dec 2026 20:00:00."
+  },
+  {
+    "fuente": "DAILY NOUS",
+    "url": "https://dailynous.com/feed/",
+    "area": "FILOSOFÍA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 22:41:53."
+  },
+  {
+    "fuente": "THE SOCIETY PAGES",
+    "url": "https://thesocietypages.org/feed/",
+    "area": "SOCIOLOGÍA",
+    "region": "EEUU",
+    "notas": "Última entrada abr 2025: casi inactivo. Verificado 12 dic 2026: 4 entradas, última Tue, 01 Apr 2025 12:35:00."
+  },
+  {
+    "fuente": "NYT TECNOLOGÍA",
+    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml",
+    "area": "TECNOLOGÍA",
+    "region": "EEUU",
+    "notas": "Verificado 12 dic 2026: 28 entradas, última Thu, 10 Dec 2026 22:39:27."
+  },
+  {
+    "fuente": "DESIGNBOOM",
+    "url": "https://www.designboom.com/feed/",
+    "area": "ARQUITECTURA",
+    "region": "Europa",
+    "notas": "Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 21:35:50."
+  },
+  {
+    "fuente": "DEZEEN",
+    "url": "https://www.dezeen.com/feed/",
+    "area": "ARQUITECTURA",
+    "region": "Europa",
+    "notas": "Verificado 12 dic 2026: 50 entradas, última Fri, 11 Dec 2026 20:41:40."
+  },
+  {
+    "fuente": "GUARDIAN ARTE Y DISEÑO",
+    "url": "https://www.theguardian.com/artanddesign/rss",
+    "area": "ARTES PLÁSTICAS",
+    "region": "Europa",
+    "notas": "Verificado 12 dic 2026: 23 entradas, última Fri, 11 Dec 2026 18:11:51."
+  },
+  {
+    "fuente": "THE ART NEWSPAPER",
+    "url": "https://www.theartnewspaper.com/rss.xml",
+    "area": "ARTES PLÁSTICAS",
+    "region": "Europa",
+    "notas": "Verificado 12 dic 2026: 61 entradas, última Fri, 11 Dec 2026 18:13:04."
+  },
+  {
+    "fuente": "CAMBRIDGE NEWS",
+    "url": "https://www.cam.ac.uk/news/feed",
+    "area": "CIENCIA",
+    "region": "Europa",
+    "notas": "Funciona /news/feed; /news/rss y /rss/news fallaban. Verificado 12 dic 2026: 15 entradas, última Fri, 11 Dec 2026 14:41:53."
+  },
+  {
+    "fuente": "JOURNALISM.CO.UK",
+    "url": "https://www.journalism.co.uk/rss",
+    "area": "COMUNICACIÓN",
+    "region": "Europa",
+    "notas": "Verificado 12 dic 2026: 15 entradas, última Fri, 11 Dec 2026 16:52:23."
+  },
+  {
+    "fuente": "BBC CULTURA",
+    "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+    "area": "CULTURA",
+    "region": "Europa",
+    "notas": "Verificado 12 dic 2026: 29 entradas, última Fri, 11 Dec 2026 14:55:06."
+  },
+  {
+    "fuente": "BBC EDUCACIÓN",
+    "url": "https://feeds.bbci.co.uk/news/education/rss.xml",
+    "area": "CULTURA",
+    "region": "Europa",
+    "notas": "Verificado 12 dic 2026: 23 entradas, última Thu, 10 Dec 2026 08:18:07."
+  },
+  {
+    "fuente": "GUARDIAN LIBROS",
+    "url": "https://www.theguardian.com/books/rss",
+    "area": "CULTURA",
+    "region": "Europa",
+    "notas": "Verificado 12 dic 2026: 27 entradas, última Fri, 11 Dec 2026 10:00:02."
+  },
+  {
+    "fuente": "LONDON REVIEW",
+    "url": "https://www.lrb.co.uk/feeds/rss",
+    "area": "CULTURA",
+    "region": "Europa",
+    "notas": "Última entrada 27 nov 2026. Verificado 12 dic 2026: 22 entradas, última Fri, 27 Nov 2026 00:00:00."
+  },
+  {
+    "fuente": "PUBLIC DOMAIN REVIEW",
+    "url": "https://publicdomainreview.org/feed/",
+    "area": "CULTURA",
+    "region": "Europa",
+    "notas": "Verificado 12 dic 2026: 100 entradas, última Wed, 09 Dec 2026 15:31:00."
+  },
+  {
+    "fuente": "PHILOSOPHY BITES",
+    "url": "https://philosophybites.libsyn.com/rss",
+    "area": "FILOSOFÍA",
+    "region": "Europa",
+    "notas": "Podcast de filosofía; archivo completo en el feed. Verificado 12 dic 2026: 414 entradas, última Tue, 24 Nov 2026 18:47:00."
+  },
+  {
+    "fuente": "PHILOSOPHY NOW",
+    "url": "https://philosophynow.org/rss",
+    "area": "FILOSOFÍA",
+    "region": "Europa",
+    "notas": "Verificado 12 dic 2026: 30 entradas, última Tue, 08 Dec 2026 00:00:00."
+  },
+  {
+    "fuente": "THE PHILOSOPHERS' MAGAZINE",
+    "url": "https://philosophersmag.com/feed",
+    "area": "FILOSOFÍA",
+    "region": "Europa",
+    "notas": "Última entrada oct 2026: publicación espaciada. Verificado 12 dic 2026: 10 entradas, última Sat, 24 Oct 2026 21:45:11."
+  },
+  {
+    "fuente": "EFPP (PSICOTERAPIA PSICOANALÍTICA)",
+    "url": "https://www.efpp.org/feed",
+    "area": "PSICOANÁLISIS",
+    "region": "Europa",
+    "notas": "European Federation for Psychoanalytic Psychotherapy. Verificado 12 dic 2026: 10 entradas, última Mon, 23 Nov 2026 09:19:02."
+  },
+  {
+    "fuente": "ARCHDAILY",
+    "url": "https://www.archdaily.com/feed",
+    "area": "ARQUITECTURA",
+    "region": "Internacional",
+    "notas": "Verificado 12 dic 2026: 24 entradas, última Fri, 11 Dec 2026 17:00:00."
+  },
+  {
+    "fuente": "3 QUARKS DAILY",
+    "url": "https://3quarksdaily.com/feed",
+    "area": "FILOSOFÍA",
+    "region": "Internacional",
+    "notas": "Verificado 12 dic 2026: 20 entradas, última Fri, 11 Dec 2026 19:45:00."
+  },
+  {
+    "fuente": "INT. PSYCHOANALYSIS NET",
+    "url": "https://www.internationalpsychoanalysis.net/feed",
+    "area": "PSICOANÁLISIS",
+    "region": "Internacional",
+    "notas": "Noticias y eventos de psicoanálisis internacional. Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 21:25:53."
+  },
+  {
+    "fuente": "WHO NEWS (OMS)",
+    "url": "https://www.who.int/rss-feeds/news-english.xml",
+    "area": "SALUD",
+    "region": "Internacional",
+    "notas": "OMS. Antes fallaba la URL vieja de who.int; esta funciona. Última entrada oct 2026. Verificado 12 dic 2026: 83 entradas, última Sat, 10 Oct 2026 07:49:45."
+  },
+  {
+    "fuente": "ARCHDAILY MÉXICO",
+    "url": "https://www.archdaily.mx/feed",
+    "area": "ARQUITECTURA",
+    "region": "México",
+    "notas": "En español. ArchDaily México. Verificado 12 dic 2026: 24 entradas, última Fri, 11 Dec 2026 17:00:00."
+  },
+  {
+    "fuente": "UAM BOLETINES",
+    "url": "https://boletines.uam.mx/feed/",
+    "area": "CIENCIA",
+    "region": "México",
+    "notas": "En español. Boletines de la UAM (WordPress). Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 17:38:56."
+  },
+  {
+    "fuente": "UAM COMUNICACIÓN",
+    "url": "https://comunicacion.uam.mx/feed/",
+    "area": "CIENCIA",
+    "region": "México",
+    "notas": "En español. Última entrada mar 2025: casi inactivo; preferir UAM BOLETINES. Verificado 12 dic 2026: 3 entradas, última Mon, 31 Mar 2025 21:50:49."
+  },
+  {
+    "fuente": "UNAM CIENCIA",
+    "url": "https://ciencia.unam.mx/rss",
+    "area": "CIENCIA",
+    "region": "México",
+    "notas": "En español. Antes fallaba con /feed/; funciona con /rss. Verificado 12 dic 2026: 6 entradas, última Fri, 11 Dec 2026 00:00:00."
+  },
+  {
+    "fuente": "COLMEX REPOSITORIO",
+    "url": "https://repositorio.colmex.mx/catalog.rss",
+    "area": "CIENCIAS SOCIALES",
+    "region": "México",
+    "notas": "En español. Producción académica del repositorio COLMEX; entradas sin fecha, el generador puede descartarlas por el filtro de fechas. COLMEX no tiene RSS de noticias encontrado. Verificado 12 dic 2026: 10 entradas, última sin fecha."
+  },
+  {
+    "fuente": "PUCP PUNTOEDU",
+    "url": "https://puntoedu.pucp.edu.pe/feed/",
+    "area": "CIENCIA",
+    "region": "Perú",
+    "notas": "En español. PuntoEdu, PUCP Perú. Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 19:11:38."
+  }
+]

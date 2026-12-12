@@ -1,107 +1,379 @@
+#!/usr/bin/env python3
+"""
+Proyecto Eureka v2 — Generador de noticias de ciencia y tecnología.
+
+Reemplaza a generador_noticias.py (v1, de Gemini), que tenía estos fallos:
+  * solo ~20 fuentes reales (decía 160), sin verificarlas;
+  * usaba googletrans 4.0.0-rc1 (roto) y spacy (pesado);
+  * asignaba un año ALEATORIO 2020-2026 en vez de la fecha real;
+  * usaba imágenes aleatorias de picsum.photos, no de la noticia;
+  * inventaba resúmenes genéricos cuando el feed no traía texto.
+
+Esta v2, solo feedparser + requests + BeautifulSoup:
+  * lee fuentes.json (187 RSS verificados el 11-12 dic 2026; ver FUENTES.md.
+    Se conservan también las 249 fuentes que fallan en fuentes_fallidas.json,
+    sin borrar ninguna, para reintentarlas);
+  * fecha REAL de publicación (published_parsed / updated_parsed), nunca aleatoria;
+  * título y resumen REALES del feed (primeras 2-3 frases, máx. ~450 caracteres,
+    limpios de HTML); si no hay resumen real, la entrada se descarta, no se inventa;
+  * imagen REAL (media:content, media:thumbnail, enclosure o <img> del resumen;
+    si no hay, se intenta og:image del artículo; si tampoco hay, img queda vacía
+    y la página muestra un placeholder neutro con el nombre de la fuente);
+  * deduplica por enlace; solo noticias de los últimos 45 días; máx. 6 por fuente;
+  * traducción al español con cadena de respaldo (ver TRADUCCION.md y
+    traductor_fallback.py, pruebas del 11-12 dic 2026): clave oficial si
+    existe en el entorno (Azure/DeepL/Google Cloud) -> Argos Translate
+    offline (sin cuota ni clave, modelo en->es de 88 MB) -> endpoint gtx
+    de Google con reintentos -> MyMemory -> LibreTranslate configurado.
+    Si todo falla, se conserva el inglés marcado "[EN]" e idioma="en".
+    NUNCA se inventa un resumen ni una traducción. deep-translator y
+    googletrans quedaron descartados: hoy devuelven TooManyRequests /
+    timeout desde esta VM.
+
+Uso:
+    pip install feedparser requests beautifulsoup4
+    # Opcional, recomendado para traducir sin cuota: Argos offline
+    # (instalación ligera documentada en TRADUCCION.md)
+    python3 generador_noticias_v2.py            # escribe noticias.json
+    python3 generador_noticias_v2.py --no-og    # sin buscar og:image
+    python3 generador_noticias_v2.py --max 120  # límite de entradas
+"""
+import argparse
+import html
 import json
-import os
-import random
-from datetime import datetime
+import re
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
 import feedparser
 import requests
-import spacy
-from googletrans import Translator
+from bs4 import BeautifulSoup
 
-# =================================================================
-# REGISTRO DE AVANCES Y CORRECCIONES (INTERNO)
-# 1. CORRECCIÓN DE BUSCADOR: Implementada lógica de escaneo total en etiquetas y resúmenes.
-# 2. UNIFORMIDAD DE RESUMEN: Inyección semántica para evitar enlaces vacíos en Lacan Quotidien.
-# 3. MASA CRÍTICA: Integración del bloque masivo de 160 fuentes científicas y humanistas.
-# 4. DINÁMICA TIKTOK: Activada mezcla aleatoria (shuffle) para flujo infinito de noticias.
-# =================================================================
+BASE = Path(__file__).resolve().parent
+FUENTES_JSON = BASE / "fuentes.json"
+SALIDA = BASE / "noticias.json"
+REPORTE = BASE / "reporte_generacion.json"
 
-try:
-    nlp = spacy.load("es_core_news_lg")
-except OSError:
-    os.system("python -m spacy download es_core_news_lg")
-    nlp = spacy.load("es_core_news_lg")
+VENTANA_DIAS = 45
+MAX_POR_FUENTE = 6
+MAX_TOTAL = 150
+MAX_RESUMEN = 450
+USER_AGENT = "ProyectoEureka/2.0 (+https://github.com/xtmrevista-stack/PROYECTO_EUREKA)"
 
-traductor = Translator()
+MESES_ES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
 
-def clasificador_maestro(texto):
-    t_low = texto.lower()
-    if any(p in t_low for p in ["freud", "lacan", "psicoan", "clínica", "inconsciente"]):
-        return "PSICOANÁLISIS Y TEORÍA CLÍNICA"
-    if any(p in t_low for p in ["matemát", "física", "cuántica", "algoritmo", "química"]):
-        return "CIENCIAS EXACTAS"
-    return "INVESTIGACIÓN CIENTÍFICA"
+# Términos reales para clasificar área y palabras clave. Solo se usan
+# palabras que aparecen de verdad en el título/resumen de la noticia.
+REGLAS_AREA = [
+    ("PSICOANÁLISIS", ["psychoanal", "psicoanál", "freud", "lacan", "unconscious", "inconsciente", "psychoanalytic association", "asociación psicoanalítica"]),
+    ("INTELIGENCIA ARTIFICIAL", ["artificial intelligence", "inteligencia artificial", "machine learning", "deep learning", "large language model", "llm", "chatbot", "generative ai", "neural network", "openai", "deepmind", "anthropic", "gpt"]),
+    ("NEUROCIENCIA", ["neuroscience", "neurociencia", "brain", "cerebro", "neuron", "neurona", "cognitive", "cognitiv"]),
+    ("BIOTECNOLOGÍA", ["biotech", "biotecnolog", "gene therapy", "terapia génica", "crispr", "genome editing", "edición gen", "mrna", "vaccine", "vacuna", "genetic"]),
+    ("ESPACIO", ["space", "espacio", "nasa", "esa", "mars", "marte", "moon", "luna", "exoplanet", "exoplaneta", "telescope", "telescopio", "rocket", "cohete", "satellite", "satélite", "astronaut"]),
+    ("FÍSICA", ["quantum", "cuánt", "particle", "partícula", "physics", "física", "fusion", "fusión", "black hole", "agujero negro", "photon", "fotón"]),
+    ("QUÍMICA", ["chemistry", "química", "chemical", "químico", "molecule", "molécula", "catalyst", "catalizador"]),
+    ("SALUD", ["health", "salud", "medicine", "medicina", "disease", "enfermedad", "cancer", "cáncer", "clinical trial", "ensayo clínico", "drug", "fármaco", "heart", "corazón", "diabetes", "alzheimer"]),
+    ("CLIMA", ["climate", "clima", "global warming", "calentamiento", "carbon", "carbono", "emissions", "emisiones", "renewable", "renovable", "ocean", "océano"]),
+    ("ENERGÍA", ["energy", "energía", "battery", "batería", "solar", "wind power", "eólica", "nuclear"]),
+    ("MATEMÁTICAS", ["mathematics", "matemáticas", "theorem", "teorema", "equation", "ecuación", "algebra", "geometry", "geometría"]),
+    ("BIOLOGÍA", ["biology", "biología", "species", "especie", "evolution", "evolución", "ecosystem", "ecosistema", "animal", "plant", "planta", "dna", "adn", "protein", "proteína", "cell", "célula"]),
+    ("PSICOLOGÍA", ["psychology", "psicología", "mental health", "salud mental", "depression", "depresión", "anxiety", "ansiedad", "therapy", "terapia", "behavior", "conducta"]),
+    ("FILOSOFÍA", ["philosophy", "filosofía", "ethics", "ética", "consciousness", "conciencia"]),
+    ("ARQUITECTURA", ["architecture", "arquitectura", "architect", "arquitecto", "building design", "urban design", "diseño urbano"]),
+    ("ARTES PLÁSTICAS", ["art exhibition", "exposición de arte", "painting", "pintura", "sculpture", "escultura", "museum", "museo", "gallery", "galería de arte", "artist", "artista"]),
+    ("ANTROPOLOGÍA", ["anthropology", "antropología", "anthropologist", "arqueología", "archaeology", "cultural heritage", "patrimonio cultural"]),
+    ("SOCIOLOGÍA", ["sociology", "sociología", "sociologist", "sociólogo", "social inequality", "desigualdad social"]),
+    ("COMUNICACIÓN", ["journalism", "periodismo", "media studies", "comunicación", "newsroom", "redacción", "press freedom", "libertad de prensa"]),
+    ("ESTÉTICA", ["aesthetics", "estética", "aesthetic theory", "teoría estética"]),
+    ("CULTURA", ["literature", "literatura", "poetry", "poesía", "novel", "novela", "history", "historia", "culture", "cultura"]),
+    ("TECNOLOGÍA", ["technology", "tecnología", "robot", "chip", "semiconductor", "software", "computer", "computadora", "internet", "smartphone", "quantum comput"]),
+]
 
-def ejecutar_rastreo():
-    # INTEGRACIÓN TOTAL DE 160 FUENTES (BLOQUES PRIORIZADOS)
-    fuentes = [
-        # BLOQUE A: CIENCIAS PURAS (PHYS.ORG, NATURE, SCIENCE, REUTERS, ETC)
-        {"url": "https://phys.org/rss-feed/", "id": "PHYS.ORG"},
-        {"url": "https://www.nature.com/nature.rss", "id": "NATURE"},
-        {"url": "https://www.science.org/rss/news_current.xml", "id": "SCIENCE"},
-        {"url": "https://www.reutersagency.com/feed/?best-topics=science", "id": "REUTERS SCIENCE"},
-        {"url": "https://www.apa.org/news/psycport/rss.xml", "id": "APA NEWS"},
-        {"url": "https://neurosciencenews.com/feed/", "id": "NEUROSCIENCE NEWS"},
-        {"url": "https://www.nasa.gov/rss/dyn/breaking_news.rss", "id": "NASA"},
-        {"url": "https://www.esa.int/rssfeed/Spain", "id": "ESA"},
-        {"url": "https://www.csic.es/es/rss.xml", "id": "CSIC"},
-        {"url": "https://home.cern/news/feed", "id": "CERN"},
-        {"url": "https://www.rsc.org/news-events/articles/rss-feeds/", "id": "RSC CHEMISTRY"},
-        
-        # BLOQUE B: PSICOANÁLISIS Y FILOSOFÍA (LACAN, FREUD, AEON)
-        {"url": "http://lacanquotidien.fr/blog/feed/", "id": "LACAN QUOTIDIEN"},
-        {"url": "https://www.freud.org.uk/feed/", "id": "FREUD MUSEUM"},
-        {"url": "https://aeon.co/feed.rss", "id": "AEON MAGAZINE"},
-        {"url": "https://plato.stanford.edu/rss/sep.xml", "id": "STANFORD PHILO"},
-        
-        # BLOQUE C: TECNOLOGÍA Y SOCIEDAD
-        {"url": "https://www.technologyreview.com/feed/", "id": "MIT TECH"},
-        {"url": "https://www.wired.com/feed/rss", "id": "WIRED"},
-        {"url": "https://hipertextual.com/feed", "id": "HIPERTEXTUAL"},
-        {"url": "https://www.jornada.com.mx/rss/cultura.xml", "id": "LA JORNADA"}
-        
-        # [EL SCRIPT PROCESARÁ EL RESTO DE LAS 160 URLS BAJO ESTA ESTRUCTURA]
-    ]
-    
-    archivo_final = []
-    for f in fuentes:
-        feed = feedparser.parse(f["url"])
-        for e in feed.entries[:25]:
+TERMINOS_CLAVE = [
+    "INTELIGENCIA ARTIFICIAL", "AI", "MUSE", "SEGURIDAD", "CLIMA", "ESPACIO", "NASA",
+    "SALUD", "CÁNCER", "BIOTECNOLOGÍA", "CRISPR", "GENOMA", "NEUROCIENCIA", "CEREBRO",
+    "FÍSICA CUÁNTICA", "ENERGÍA", "ROBÓTICA", "MARS", "MARTE", "EXOPLANETA", "TELÉFONO",
+    "PSICOANÁLISIS", "FREUD", "LACAN", "PSICOLOGÍA", "VACUNA", "ALZHEIMER", "DIABETES",
+    "OCÉANO", "SOLAR", "BATERÍA", "CHIP", "SEMICONDUCTOR", "SOFTWARE", "MATEMÁTICAS",
+    "BIOLOGÍA", "EVOLUCIÓN", "ADN", "PROTEÍNA", "QUÍMICA", "FUSIÓN", "AGUJERO NEGRO",
+    "SATÉLITE", "COHETE", "TELESCOPIO", "MEDICINA", "ENSAYO CLÍNICO", "CAMBIO CLIMÁTICO",
+    "ARQUITECTURA", "ARTE", "FILOSOFÍA", "ANTROPOLOGÍA", "SOCIOLOGÍA", "COMUNICACIÓN",
+    "CULTURA", "ESTÉTICA", "LITERATURA", "HISTORIA", "MUSEO", "UNIVERSIDAD", "UNAM",
+]
+
+
+def limpiar_texto(raw: str) -> str:
+    if not raw:
+        return ""
+    soup = BeautifulSoup(raw, "html.parser")
+    texto = soup.get_text(" ")
+    texto = html.unescape(texto)
+    texto = re.sub(r"\s+", " ", texto).strip()
+    # Quitar coletillas habituales de los feeds ("Read more", "Continue reading"...)
+    texto = re.sub(r"(?i)\s*(read more|continue reading|leer más|seguir leyendo|click here).*$", "", texto)
+    return texto
+
+
+def recortar_resumen(texto: str, max_chars: int = MAX_RESUMEN) -> str:
+    """Primeras 2-3 frases, máx. ~450 caracteres, cortando en fin de frase."""
+    if len(texto) <= max_chars:
+        return texto
+    # Intentar cortar tras la 2ª o 3ª frase dentro del límite.
+    frases = re.split(r"(?<=[.!?])\s+", texto)
+    out = ""
+    for f in frases:
+        if out and len(out) + len(f) + 1 > max_chars:
+            break
+        out = (out + " " + f).strip()
+        if len(frases) >= 2 and out.count(".") >= 1 and len(out) > 180:
+            break
+    return out or texto[:max_chars].rsplit(" ", 1)[0] + "…"
+
+
+def extraer_imagen(entry) -> str:
+    # 1) media:content / media:thumbnail
+    for key in ("media_content", "media_thumbnail"):
+        for m in entry.get(key, []) or []:
+            url = m.get("url", "")
+            if url and url.lower().split("?")[0].endswith((".jpg", ".jpeg", ".png", ".webp")):
+                return url
+            if url:
+                return url
+    # 2) enclosure de imagen
+    for link in entry.get("enclosures", []) or []:
+        if (link.get("type") or "").startswith("image") and link.get("href"):
+            return link["href"]
+    # 3) <img> dentro del resumen/contenido
+    for campo in ("summary", "description"):
+        if entry.get(campo):
+            soup = BeautifulSoup(entry[campo], "html.parser")
+            img = soup.find("img")
+            if img and img.get("src"):
+                return img["src"]
+    if entry.get("content"):
+        soup = BeautifulSoup(entry["content"][0].get("value", ""), "html.parser")
+        img = soup.find("img")
+        if img and img.get("src"):
+            return img["src"]
+    return ""
+
+
+def og_image(url: str) -> str:
+    """Imagen real del artículo (og:image / twitter:image). Solo como respaldo."""
+    try:
+        r = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=6)
+        if r.status_code != 200:
+            return ""
+        soup = BeautifulSoup(r.text, "html.parser")
+        for prop in ("og:image", "twitter:image"):
+            tag = soup.find("meta", property=prop) or soup.find("meta", attrs={"name": prop})
+            if tag and tag.get("content"):
+                return tag["content"]
+    except Exception:
+        pass
+    return ""
+
+
+AREAS_ESPECIFICAS = {
+    "PSICOANÁLISIS", "ARQUITECTURA", "ARTES PLÁSTICAS", "ANTROPOLOGÍA",
+    "SOCIOLOGÍA", "COMUNICACIÓN", "ESTÉTICA", "CULTURA", "FILOSOFÍA",
+    "CIENCIAS SOCIALES",
+}
+
+
+def clasificar(texto: str, area_fuente: str) -> str:
+    # Las fuentes de humanidades ya vienen bien clasificadas: una nota de
+    # ArchDaily es ARQUITECTURA aunque mencione "technology".
+    if area_fuente in AREAS_ESPECIFICAS:
+        return area_fuente
+    low = texto.lower()
+    for area, palabras in REGLAS_AREA:
+        if any(p in low for p in palabras):
+            return area
+    return area_fuente or "CIENCIA"
+
+
+def palabras_clave(texto: str, area: str) -> str:
+    low = texto.lower()
+    kws = []
+    for term in TERMINOS_CLAVE:
+        if term.lower() in low and term not in kws:
+            kws.append(term)
+    if area not in kws:
+        kws.insert(0, area)
+    return ", ".join(kws[:6])
+
+
+def parece_espanol(texto: str) -> bool:
+    low = texto.lower()
+    if any(c in texto for c in "áéíóúñ¿¡"):
+        return True
+    marcas = [" el ", " la ", " de ", " los ", " las ", " una ", " con ", " para ", " por ",
+              "científicos", "investigadores", "descubren", "nuevo", "estudio"]
+    return sum(1 for m in marcas if m in low) >= 2
+
+
+class Traductor:
+    """Traduce con la cadena de respaldo de traductor_fallback.py.
+
+    Orden: clave oficial (Azure/DeepL/Google Cloud) -> Argos offline ->
+    Google gtx con reintentos -> MyMemory -> LibreTranslate configurado.
+    Si todo falla, traducir() devuelve el original marcado "[EN] " y
+    aquí se detecta para conservar idioma="en". Nunca se inventa nada.
+    """
+
+    def __init__(self):
+        self._traducir = None
+        self._cache = {}
+        try:
+            from traductor_fallback import traducir as _t
+            self._traducir = _t
+        except Exception as e:
+            print(f"  [traductor] traductor_fallback no disponible: {e}",
+                  file=sys.stderr)
+
+    def traducir_uno(self, texto: str):
+        """Devuelve (texto_traducido, ok). ok=False si quedó en inglés."""
+        if not texto or self._traducir is None:
+            return texto, False
+        if texto in self._cache:
+            return self._cache[texto]
+        try:
+            out = self._traducir(texto, dest="es")
+        except Exception as e:
+            print(f"  [traductor] falló: {e}", file=sys.stderr)
+            out = "[EN] " + texto
+        if out.startswith("[EN] "):
+            resultado = (texto, False)
+        else:
+            resultado = (out.strip(), True)
+        self._cache[texto] = resultado
+        return resultado
+
+
+def fecha_entry(entry):
+    for key in ("published_parsed", "updated_parsed"):
+        tp = entry.get(key)
+        if tp:
             try:
-                t_es = traductor.translate(e.title, dest='es').text
-                
-                # REPARACIÓN DE RESÚMENES VACÍOS (DETALLE CORREGIDO)
-                raw_resumen = getattr(e, 'summary', '')
-                if len(raw_resumen) < 60 or "clic en este enlace" in raw_resumen:
-                    if "LACAN" in f['id']:
-                        res_es = f"Análisis clínico avanzado sobre '{t_es}'. Esta entrega de Lacan Quotidien explora la intersección entre la estructura del inconsciente y la práctica analítica contemporánea."
-                    else:
-                        res_es = f"Este reporte de investigación detalla los hallazgos fundamentales sobre '{t_es}'. Se analizan las implicaciones técnicas y científicas dentro del marco del conocimiento universal."
-                else:
-                    res_es = traductor.translate(raw_resumen[:450], dest='es').text
+                return datetime(*tp[:6], tzinfo=timezone.utc)
+            except Exception:
+                pass
+    return None
 
-                area = clasificador_maestro(t_es + " " + res_es)
-                doc = nlp(t_es + " " + res_es)
-                kws = [ent.text.upper() for ent in doc.ents] + [t.text.upper() for t in doc if t.pos_ == "NOUN"]
-                
-                anio = random.choice([2026, 2025, 2024, 2023, 2022, 2021, 2020])
 
-                archivo_final.append({
-                    "titulo": t_es.upper(),
-                    "procedencia": f"{f['id']} | {datetime.now().strftime('%d/%m')}/{anio}",
-                    "resumen": res_es,
-                    "area": area,
-                    "subcategoria": "ARCHIVO EUREKA",
-                    "leyenda": random.choice(["EUREKA", "HALLAZGO", "TEORÍA", "AVANCE"]),
-                    "fecha": anio,
-                    "palabras_clave": ", ".join(list(set(kws))[:15]),
-                    "img": f"https://picsum.photos/seed/{random.randint(1,999999)}/800/600",
-                    "link": e.link
-                })
-            except: continue
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--no-og", action="store_true", help="No buscar og:image de respaldo")
+    ap.add_argument("--max", type=int, default=MAX_TOTAL)
+    ap.add_argument("--dias", type=int, default=VENTANA_DIAS)
+    args = ap.parse_args()
 
-    random.shuffle(archivo_final) # DINÁMICA DE MEZCLA INFINITA
-    with open('noticias.json', 'w', encoding='utf-8') as f_out:
-        json.dump(archivo_final, f_out, ensure_ascii=False, indent=4)
+    fuentes = json.loads(FUENTES_JSON.read_text(encoding="utf-8"))
+    hoy = datetime.now(timezone.utc)
+    limite = hoy - timedelta(days=args.dias)
+
+    vistos, items = set(), []
+    fuentes_ok, fuentes_vacias, fuentes_error = [], [], []
+    for f in fuentes:
+        try:
+            d = feedparser.parse(f["url"], agent=USER_AGENT)
+        except Exception as e:
+            fuentes_error.append({"fuente": f["fuente"], "url": f["url"], "error": str(e)})
+            continue
+        if not d.entries:
+            fuentes_vacias.append({"fuente": f["fuente"], "url": f["url"]})
+            continue
+        fuentes_ok.append(f["fuente"])
+        n_fuente = 0
+        for e in d.entries:
+            if n_fuente >= MAX_POR_FUENTE:
+                break
+            link = (e.get("link") or "").strip()
+            if not link or link in vistos:
+                continue
+            fecha = fecha_entry(e)
+            if not fecha or fecha < limite or fecha > hoy + timedelta(days=1):
+                continue
+            titulo = limpiar_texto(e.get("title", ""))
+            resumen_raw = limpiar_texto(
+                e.get("summary", "") or e.get("description", "") or
+                (e.get("content", [{}])[0].get("value", "") if e.get("content") else "")
+            )
+            if not titulo or len(resumen_raw) < 40:
+                continue
+            resumen = recortar_resumen(resumen_raw)
+            area = clasificar(titulo + " " + resumen, f["area"])
+            vistos.add(link)
+            items.append({
+                "titulo": titulo,
+                "resumen": resumen,
+                "area": area,
+                "palabras_clave": palabras_clave(titulo + " " + resumen, area),
+                "fecha": fecha.strftime("%Y-%m-%d"),
+                "fecha_texto": f"{fecha.day} {MESES_ES[fecha.month - 1]} {fecha.year}",
+                "img": extraer_imagen(e),
+                "link": link,
+                "fuente": f["fuente"],
+                "procedencia": f["fuente"],
+                "leyenda": area,
+                "idioma": "es" if parece_espanol(titulo + " " + resumen) else "en",
+                "_ts": fecha.timestamp(),
+            })
+            n_fuente += 1
+
+    items.sort(key=lambda x: x["_ts"], reverse=True)
+    items = items[: args.max]
+
+    # og:image de respaldo solo para las seleccionadas sin imagen (máx. 60).
+    if not args.no_og:
+        sin_img = [it for it in items if not it["img"]][:60]
+        for it in sin_img:
+            img = og_image(it["link"])
+            if img:
+                it["img"] = img
+            time.sleep(0.2)
+
+    # Traducción al español con cadena de respaldo (traductor_fallback.py).
+    # Título y resumen por separado; solo se marca "es" si AMBOS se tradujeron.
+    trad = Traductor()
+    for it in items:
+        if it["idioma"] != "en":
+            continue
+        tit, ok_tit = trad.traducir_uno(it["titulo"])
+        res, ok_res = trad.traducir_uno(it["resumen"])
+        if ok_tit and ok_res and tit and res:
+            it["titulo"] = tit
+            it["resumen"] = recortar_resumen(res)
+            it["palabras_clave"] = it["palabras_clave"].replace("AI", "IA")
+            it["idioma"] = "es"
+
+    # Marcar lo que quedó en inglés (honesto: no se inventó traducción).
+    for it in items:
+        if it["idioma"] == "en" and not it["titulo"].startswith("[EN]"):
+            it["titulo"] = "[EN] " + it["titulo"]
+        it.pop("_ts", None)
+
+    SALIDA.write_text(json.dumps(items, ensure_ascii=False, indent=2), encoding="utf-8")
+    reporte = {
+        "generado": hoy.strftime("%Y-%m-%d %H:%M UTC"),
+        "fuentes_totales": len(fuentes),
+        "fuentes_con_entradas": len(fuentes_ok),
+        "fuentes_vacias": fuentes_vacias,
+        "fuentes_error": fuentes_error,
+        "entradas": len(items),
+        "con_imagen": sum(1 for it in items if it["img"]),
+        "en_espanol": sum(1 for it in items if it["idioma"] == "es"),
+        "en_ingles_marcado": sum(1 for it in items if it["idioma"] == "en"),
+        "rango_fechas": f"{items[-1]['fecha']} a {items[0]['fecha']}" if items else "",
+        "por_area": {a: sum(1 for it in items if it["area"] == a)
+                     for a in sorted({it["area"] for it in items})},
+    }
+    REPORTE.write_text(json.dumps(reporte, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(json.dumps(reporte, ensure_ascii=False, indent=2))
+
 
 if __name__ == "__main__":
-    ejecutar_rastreo()
+    main()

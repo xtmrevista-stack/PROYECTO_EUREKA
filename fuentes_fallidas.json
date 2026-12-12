@@ -1,0 +1,1770 @@
+[
+  {
+    "fuente": "SCIENTIFIC AMERICAN",
+    "url": "https://www.scientificamerican.com/feed/",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "REUTERS SCIENCE",
+    "url": "https://www.reutersagency.com/feed/?best-topics=science",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "EUREKALERT",
+    "url": "https://www.eurekalert.org/rss",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "THE CONVERSATION CIENCIA",
+    "url": "https://theconversation.com/global/articles/feed",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "IFLSCIENCE",
+    "url": "https://www.iflscience.com/rss.xml",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "DISCOVER MAGAZINE",
+    "url": "https://www.discovermagazine.com/feed",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "NATIONAL GEOGRAPHIC CIENCIA",
+    "url": "https://www.nationalgeographic.com/science/rss",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "CERN",
+    "url": "https://home.cern/news/feed",
+    "area": "FÍSICA",
+    "motivo": "HTTPSConnectionPool(host='home.cern', port=443): Read timed out. (read timeout=20)"
+  },
+  {
+    "fuente": "AMERICAN PHYSICAL SOCIETY",
+    "url": "https://physics.aps.org/rss",
+    "area": "FÍSICA",
+    "motivo": "(\"Connection broken: InvalidChunkLength(got length b'', 0 bytes read)\", InvalidChunkLength(got length b'', 0 bytes read))"
+  },
+  {
+    "fuente": "ARXIV ASTROFÍSICA",
+    "url": "https://arxiv.org/rss/astro-ph",
+    "area": "FÍSICA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "GOOGLE AI BLOG",
+    "url": "https://ai.googleblog.com/feeds/posts/default",
+    "area": "INTELIGENCIA ARTIFICIAL",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "ANTHROPIC NEWS",
+    "url": "https://www.anthropic.com/news/rss",
+    "area": "INTELIGENCIA ARTIFICIAL",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "VENTUREBEAT AI",
+    "url": "https://venturebeat.com/category/ai/feed/",
+    "area": "INTELIGENCIA ARTIFICIAL",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "ACM NEWS",
+    "url": "https://www.acm.org/rss/news",
+    "area": "TECNOLOGÍA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "IBM RESEARCH",
+    "url": "https://research.ibm.com/blog/feed",
+    "area": "TECNOLOGÍA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "MEDICAL NEWS TODAY",
+    "url": "https://www.medicalnewstoday.com/rss",
+    "area": "SALUD",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "THE LANCET",
+    "url": "https://www.thelancet.com/rssfeed/lancet_current_issue.xml",
+    "area": "SALUD",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "NIH NEWS",
+    "url": "https://www.nih.gov/news-events/news-releases/rss.xml",
+    "area": "SALUD",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "WHO NEWS",
+    "url": "https://www.who.int/feeds/entity/mediacentre/news/en/rss.xml",
+    "area": "SALUD",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "BIOTECHNOLOGY NEWS",
+    "url": "https://www.biotech-now.org/feed",
+    "area": "BIOTECNOLOGÍA",
+    "motivo": "HTTPSConnectionPool(host='www.biotech-now.org', port=443): Max retries exceeded with url: /feed (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  {
+    "fuente": "CELL PRESS",
+    "url": "https://www.cell.com/cell/rss",
+    "area": "BIOTECNOLOGÍA",
+    "motivo": "IncompleteRead(702 bytes read)"
+  },
+  {
+    "fuente": "SCIENCE BIOLOGÍA",
+    "url": "https://www.science.org/rss/biology.xml",
+    "area": "BIOLOGÍA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "MIT NEWS",
+    "url": "https://news.mit.edu/rss",
+    "area": "INTELIGENCIA ARTIFICIAL",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "MIT NEWS IA",
+    "url": "https://news.mit.edu/rss/topic/artificial-intelligence",
+    "area": "INTELIGENCIA ARTIFICIAL",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "CALTECH",
+    "url": "https://www.caltech.edu/rss/news",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "YALE NEWS",
+    "url": "https://news.yale.edu/feed",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "YALE MEDICINE",
+    "url": "https://medicine.yale.edu/news/rss/",
+    "area": "SALUD",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "STANFORD NEWS",
+    "url": "https://news.stanford.edu/rss",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "STANFORD MEDICINE",
+    "url": "https://med.stanford.edu/news/all-news.rss",
+    "area": "SALUD",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "PRINCETON NEWS",
+    "url": "https://www.princeton.edu/news/feed",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "COLUMBIA NEWS",
+    "url": "https://news.columbia.edu/rss",
+    "area": "CIENCIA",
+    "motivo": "(\"Connection broken: InvalidChunkLength(got length b'', 0 bytes read)\", InvalidChunkLength(got length b'', 0 bytes read))"
+  },
+  {
+    "fuente": "CORNELL CHRONICLE",
+    "url": "https://news.cornell.edu/rss",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "U CHICAGO NEWS",
+    "url": "https://news.uchicago.edu/rss",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "JOHNS HOPKINS HUB",
+    "url": "https://hub.jhu.edu/feed/",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "DUKE TODAY",
+    "url": "https://today.duke.edu/rss",
+    "area": "CIENCIA",
+    "motivo": "HTTPSConnectionPool(host='today.duke.edu', port=443): Max retries exceeded with url: /rss (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  {
+    "fuente": "UCLA NEWSROOM",
+    "url": "https://newsroom.ucla.edu/feed",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "UCSF NEWS",
+    "url": "https://www.ucsf.edu/news/feed",
+    "area": "SALUD",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "CARNEGIE MELLON",
+    "url": "https://www.cmu.edu/news/rss.xml",
+    "area": "TECNOLOGÍA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "OXFORD NEWS",
+    "url": "https://www.ox.ac.uk/news/rss.xml",
+    "area": "CIENCIA",
+    "motivo": "(\"Connection broken: InvalidChunkLength(got length b'', 0 bytes read)\", InvalidChunkLength(got length b'', 0 bytes read))"
+  },
+  {
+    "fuente": "CAMBRIDGE NEWS",
+    "url": "https://www.cam.ac.uk/news/rss",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "IMPERIAL COLLEGE",
+    "url": "https://www.imperial.ac.uk/news/rss/",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "UCL NEWS",
+    "url": "https://www.ucl.ac.uk/news/rss.xml",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "KINGS COLLEGE LONDON",
+    "url": "https://www.kcl.ac.uk/newassets/news/rss.xml",
+    "area": "CIENCIA",
+    "motivo": "Remote end closed connection without response"
+  },
+  {
+    "fuente": "ETH ZURICH",
+    "url": "https://ethz.ch/en/news-and-events/eth-news/rss",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "MAX PLANCK",
+    "url": "https://www.mpg.de/rss",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "SORBONNE",
+    "url": "https://www.sorbonne-universite.fr/en/news/rss.xml",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "LEIDEN UNIVERSITY",
+    "url": "https://www.universiteitleiden.nl/en/news/rss",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "DELFT TU",
+    "url": "https://www.tudelft.nl/en/rss",
+    "area": "TECNOLOGÍA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "KAROLINSKA",
+    "url": "https://news.ki.se/rss",
+    "area": "SALUD",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "UNAM GACETA",
+    "url": "https://www.gaceta.unam.mx/feed/",
+    "area": "CIENCIA",
+    "motivo": "HTTPSConnectionPool(host='www.gaceta.unam.mx', port=443): Max retries exceeded with url: /feed/ (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  {
+    "fuente": "UNAM CIENCIA",
+    "url": "https://ciencia.unam.mx/feed/",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "UNAM DGDC",
+    "url": "https://www.dgdc.unam.mx/feed/",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "CINVESTAV",
+    "url": "https://www.cinvestav.mx/feed",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "IPN",
+    "url": "https://www.ipn.mx/feed/",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "TEC DE MONTERREY",
+    "url": "https://tec.mx/es/noticias/rss",
+    "area": "TECNOLOGÍA",
+    "motivo": "HTTPSConnectionPool(host='conecta.tec.mx', port=443): Read timed out. (read timeout=20)"
+  },
+  {
+    "fuente": "LA JORNADA CIENCIA",
+    "url": "https://www.jornada.com.mx/rss/ciencia.xml",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "AGENCIA EFE CIENCIA",
+    "url": "https://efe.com/rss/ciencia",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "AGENCIA SINC",
+    "url": "https://www.agenciasinc.es/rss",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "AMERICAN PSYCHOLOGICAL ASSOC",
+    "url": "https://www.apa.org/news/psycport/rss.xml",
+    "area": "PSICOLOGÍA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "PSYCHOLOGY TODAY",
+    "url": "https://www.psychologytoday.com/intl/rss",
+    "area": "PSICOLOGÍA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "PSYCHOLOGY TODAY BLOG",
+    "url": "https://www.psychologytoday.com/us/blog/feed",
+    "area": "PSICOLOGÍA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "VERYWELL MIND",
+    "url": "https://www.verywellmind.com/rss",
+    "area": "PSICOLOGÍA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "IEA NEWS",
+    "url": "https://www.iea.org/rss/news.xml",
+    "area": "ENERGÍA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "RSC CHEMISTRY",
+    "url": "https://www.rsc.org/news-events/articles/rss-feeds/",
+    "area": "QUÍMICA",
+    "motivo": "HTTPSConnectionPool(host='www.rsc.org', port=443): Max retries exceeded with url: /news-events/articles/rss-feeds/ (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+  },
+  {
+    "fuente": "AMERICAN CHEMICAL SOCIETY",
+    "url": "https://cen.acs.org/rss.xml",
+    "area": "QUÍMICA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "AMS NEWS",
+    "url": "https://www.ams.org/rss/news.xml",
+    "area": "MATEMÁTICAS",
+    "motivo": "(\"Connection broken: InvalidChunkLength(got length b'', 0 bytes read)\", InvalidChunkLength(got length b'', 0 bytes read))"
+  },
+  {
+    "fuente": "MATHEMATICAL ASSOCIATION",
+    "url": "https://www.maa.org/feed",
+    "area": "MATEMÁTICAS",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "NATURE HUMAN BEHAVIOUR",
+    "url": "https://www.nature.com/s41562.rss",
+    "area": "PSICOLOGÍA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "NATURE MACHINE INTELLIGENCE",
+    "url": "https://www.nature.com/s42256.rss",
+    "area": "INTELIGENCIA ARTIFICIAL",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "NATURE SUSTAINABILITY",
+    "url": "https://www.nature.com/s41893.rss",
+    "area": "CLIMA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "NATURE ECOLOGY",
+    "url": "https://www.nature.com/s41559.rss",
+    "area": "BIOLOGÍA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "PHYS.ORG ESPACIO",
+    "url": "https://phys.org/rss-feed/space-news/",
+    "area": "ESPACIO",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "PHYS.ORG TECNOLOGÍA",
+    "url": "https://phys.org/rss-feed/technology/",
+    "area": "TECNOLOGÍA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "PHYS.ORG FÍSICA",
+    "url": "https://phys.org/rss-feed/physics-news/",
+    "area": "FÍSICA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "PHYS.ORG QUÍMICA",
+    "url": "https://phys.org/rss-feed/chemistry/",
+    "area": "QUÍMICA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "PHYS.ORG BIOLOGÍA",
+    "url": "https://phys.org/rss-feed/biology-news/",
+    "area": "BIOLOGÍA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "PHYS.ORG TIERRA",
+    "url": "https://phys.org/rss-feed/earth-news/",
+    "area": "CLIMA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "PHYS.ORG NANOTEC",
+    "url": "https://phys.org/rss-feed/nanotech/",
+    "area": "TECNOLOGÍA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "ARXIV ASTRO EP",
+    "url": "https://arxiv.org/rss/astro-ph.EP",
+    "area": "ESPACIO",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "ARXIV ASTRO CO",
+    "url": "https://arxiv.org/rss/astro-ph.CO",
+    "area": "FÍSICA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "ARXIV COND-MAT",
+    "url": "https://arxiv.org/rss/cond-mat",
+    "area": "FÍSICA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "ARXIV HEP-TH",
+    "url": "https://arxiv.org/rss/hep-th",
+    "area": "FÍSICA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "ARXIV MATH",
+    "url": "https://arxiv.org/rss/math",
+    "area": "MATEMÁTICAS",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "NASA TECNOLOGÍA",
+    "url": "https://www.nasa.gov/rss/dyn/technology.rss",
+    "area": "TECNOLOGÍA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "NASA EARTH",
+    "url": "https://www.nasa.gov/rss/dyn/earth.rss",
+    "area": "CLIMA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "ESA NOTICIAS",
+    "url": "https://www.esa.int/rssfeed/Our_Activities",
+    "area": "ESPACIO",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "YALE NEWS RSS",
+    "url": "https://news.yale.edu/rss.xml",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "CAMBRIDGE RSS",
+    "url": "https://www.cam.ac.uk/rss/news",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "OXFORD RSS2",
+    "url": "https://www.ox.ac.uk/news-and-events/rss",
+    "area": "CIENCIA",
+    "motivo": "IncompleteRead(783 bytes read)"
+  },
+  {
+    "fuente": "CALTECH RSS2",
+    "url": "https://www.caltech.edu/rss/news.xml",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "STANFORD RSS2",
+    "url": "https://news.stanford.edu/rss.xml",
+    "area": "CIENCIA",
+    "motivo": "IncompleteRead(2933 bytes read)"
+  },
+  {
+    "fuente": "UNAM NOTICIAS",
+    "url": "https://www.unam.mx/feed",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "EL PAÍS SALUD",
+    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/salud/portada",
+    "area": "SALUD",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "REUTERS TECNOLOGÍA",
+    "url": "https://www.reuters.com/rssFeed/technologyNews",
+    "area": "TECNOLOGÍA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "AP TECNOLOGÍA",
+    "url": "https://apnews.com/hub/technology?output=1",
+    "area": "TECNOLOGÍA",
+    "motivo": "IncompleteRead(496 bytes read)"
+  },
+  {
+    "fuente": "WIRED IA",
+    "url": "https://www.wired.com/feed/category/artificial-intelligence/latest/rss",
+    "area": "INTELIGENCIA ARTIFICIAL",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "EXTREME TECH",
+    "url": "https://www.extremetech.com/feed",
+    "area": "TECNOLOGÍA",
+    "motivo": "IncompleteRead(2947 bytes read)"
+  },
+  {
+    "fuente": "NEW ATLAS",
+    "url": "https://newatlas.com/feed/",
+    "area": "TECNOLOGÍA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "NEXT BIG FUTURE",
+    "url": "https://www.nextbigfuture.com/feed",
+    "area": "TECNOLOGÍA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "SCIENTIFIC AMERICAN 2",
+    "url": "https://www.scientificamerican.com/sciam/rss/",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "EUREKALERT 2",
+    "url": "https://www.eurekalert.org/rss/",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "CERN 2",
+    "url": "https://home.cern/rss",
+    "area": "FÍSICA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "AP CIENCIA",
+    "url": "https://apnews.com/hub/science/rss",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "REUTERS TOP",
+    "url": "https://www.reuters.com/rssFeed/topNews",
+    "area": "CIENCIA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "YALE MEDICINE 2",
+    "url": "https://medicine.yale.edu/news/rss",
+    "area": "SALUD",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "HARVARD MEDICAL",
+    "url": "https://hms.harvard.edu/news/feed",
+    "area": "SALUD",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "MAYO CLINIC",
+    "url": "https://newsnetwork.mayoclinic.org/feed/",
+    "area": "SALUD",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "CLEVELAND CLINIC",
+    "url": "https://newsroom.clevelandclinic.org/feed/",
+    "area": "SALUD",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "SANGER INSTITUTE",
+    "url": "https://www.sanger.ac.uk/news/feed/",
+    "area": "BIOTECNOLOGÍA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "BROAD INSTITUTE",
+    "url": "https://www.broadinstitute.org/rss/news",
+    "area": "BIOTECNOLOGÍA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "WHITEHEAD INSTITUTE",
+    "url": "https://wi.mit.edu/news/feed",
+    "area": "BIOLOGÍA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "SCRIPPS RESEARCH",
+    "url": "https://www.scripps.edu/news/feed/",
+    "area": "BIOLOGÍA",
+    "motivo": "sin entradas / feed vacío o no accesible"
+  },
+  {
+    "fuente": "CONICET",
+    "url": "https://www.conicet.gov.ar/feed/",
+    "area": "CIENCIA",
+    "region": "Argentina",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://conicet.gov.ar/feed/, https://www.conicet.gov.ar/feed/, https://www.conicet.gov.ar/noticias/feed, https://www.conicet.gov.ar/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 410"
+  },
+  {
+    "fuente": "UBA",
+    "url": "https://uba.ar/feed",
+    "area": "CIENCIA",
+    "region": "Argentina",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (3 URL(s)): https://uba.ar/feed, https://www.uba.ar/feed/, https://www.uba.ar/noticias/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 200, feed vacío (0 entradas)"
+  },
+  {
+    "fuente": "IISC BANGALORE",
+    "url": "https://www.iisc.ac.in/feed",
+    "area": "CIENCIA",
+    "region": "Asia",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.iisc.ac.in/feed, https://www.iisc.ac.in/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTPSConnectionPool(host='www.iisc.ac.in', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "fuente": "KAIST",
+    "url": "https://www.kaist.ac.kr/en/feed",
+    "area": "CIENCIA",
+    "region": "Asia",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.kaist.ac.kr/en/feed, https://www.kaist.ac.kr/en/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "NUS SINGAPUR",
+    "url": "https://www.nus.edu.sg/feed",
+    "area": "CIENCIA",
+    "region": "Asia",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://news.nus.edu.sg/feed, https://news.nus.edu.sg/rss, https://www.nus.edu.sg/feed, https://www.nus.edu.sg/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "TSINGHUA",
+    "url": "https://www.tsinghua.edu.cn/en/feed",
+    "area": "CIENCIA",
+    "region": "Asia",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.tsinghua.edu.cn/en/feed, https://www.tsinghua.edu.cn/en/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "U. DE KYOTO (versión en inglés)",
+    "url": "https://www.kyoto-u.ac.jp/en/rss",
+    "area": "CIENCIA",
+    "region": "Asia",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.kyoto-u.ac.jp/en/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "U. DE PEKÍN",
+    "url": "https://english.pku.edu.cn/feed",
+    "area": "CIENCIA",
+    "region": "Asia",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://english.pku.edu.cn/feed, https://english.pku.edu.cn/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "U. DE TOKIO",
+    "url": "https://www.u-tokyo.ac.jp/focus/en/feed",
+    "area": "CIENCIA",
+    "region": "Asia",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://www.u-tokyo.ac.jp/en/feed, https://www.u-tokyo.ac.jp/feed, https://www.u-tokyo.ac.jp/focus/en/feed, https://www.u-tokyo.ac.jp/focus/en/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "U. NACIONAL DE SEÚL",
+    "url": "https://www.snu.ac.kr/feed",
+    "area": "CIENCIA",
+    "region": "Asia",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://en.snu.ac.kr/feed, https://en.snu.ac.kr/rss, https://www.snu.ac.kr/feed, https://www.snu.ac.kr/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "JAXA",
+    "url": "https://global.jaxa.jp/rss",
+    "area": "ESPACIO",
+    "region": "Asia",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (3 URL(s)): https://global.jaxa.jp/feed, https://global.jaxa.jp/rss, https://global.jaxa.jp/rss.xml. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "USP / JORNAL DA USP",
+    "url": "https://www5.usp.br/rss",
+    "area": "CIENCIA",
+    "region": "Brasil",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://jornal.usp.br/feed/, https://jornal.usp.br/rss, https://www5.usp.br/feed/, https://www5.usp.br/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTPSConnectionPool(host='www5.usp.br', port=443): Max retries exceeded with url: /rss (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))"
+  },
+  {
+    "fuente": "MCGILL",
+    "url": "https://www.mcgill.ca/newsroom/feed",
+    "area": "CIENCIA",
+    "region": "Canadá",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://www.mcgill.ca/feed, https://www.mcgill.ca/newsroom/feed, https://www.mcgill.ca/newsroom/rss, https://www.mcgill.ca/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "U. TORONTO",
+    "url": "https://www.utoronto.ca/feed",
+    "area": "CIENCIA",
+    "region": "Canadá",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://www.utoronto.ca/feed, https://www.utoronto.ca/news/feed, https://www.utoronto.ca/news/rss, https://www.utoronto.ca/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "UBC",
+    "url": "https://www.ubc.ca/feed",
+    "area": "CIENCIA",
+    "region": "Canadá",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://news.ubc.ca/feed, https://news.ubc.ca/rss, https://www.ubc.ca/feed, https://www.ubc.ca/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "PUC CHILE",
+    "url": "https://www.uc.cl/feed/",
+    "area": "CIENCIA",
+    "region": "Chile",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://www.uc.cl/feed/, https://www.uc.cl/noticias/feed, https://www.uc.cl/noticias/rss, https://www.uc.cl/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "U. DE CHILE",
+    "url": "https://www.uchile.cl/feed/",
+    "area": "CIENCIA",
+    "region": "Chile",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://uchile.cl/feed, https://www.uchile.cl/feed/, https://www.uchile.cl/noticias/feed, https://www.uchile.cl/noticias/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "U. DE LOS ANDES",
+    "url": "https://www.uniandes.edu.co/es/noticias/feed",
+    "area": "CIENCIA",
+    "region": "Colombia",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://uniandes.edu.co/feed/, https://uniandes.edu.co/noticias/feed, https://www.uniandes.edu.co/es/noticias/feed, https://www.uniandes.edu.co/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "U. NACIONAL DE COLOMBIA",
+    "url": "https://unal.edu.co/feed/",
+    "area": "CIENCIA",
+    "region": "Colombia",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (5 URL(s)): https://agenciadenoticias.unal.edu.co/feed, https://agenciadenoticias.unal.edu.co/rss, https://unal.edu.co/feed/, https://unal.edu.co/noticias/feed, https://www.unal.edu.co/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "AMERICAN ANTHROPOLOGICAL ASSOC",
+    "url": "https://americananthro.org/feed",
+    "area": "ANTROPOLOGÍA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://americananthro.org/feed, https://www.americananthro.org/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "ANTHRODENDUM",
+    "url": "https://anthrodendum.org/feed/",
+    "area": "ANTROPOLOGÍA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://anthrodendum.org/feed/. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 200, feed vacío (0 entradas)"
+  },
+  {
+    "fuente": "CULTURAL ANTHROPOLOGY",
+    "url": "https://www.culanth.org/feed",
+    "area": "ANTROPOLOGÍA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.culanth.org/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "SAVAGE MINDS",
+    "url": "https://savageminds.org/feed/",
+    "area": "ANTROPOLOGÍA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://savageminds.org/feed/. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "WENNER-GREN",
+    "url": "https://www.wennergren.org/feed",
+    "area": "ANTROPOLOGÍA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.wennergren.org/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 200, feed vacío (0 entradas)"
+  },
+  {
+    "fuente": "ARCHINECT",
+    "url": "https://archinect.com/news/rss",
+    "area": "ARQUITECTURA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://archinect.com/news/rss, https://archinect.com/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "DWELL",
+    "url": "https://www.dwell.com/feed",
+    "area": "ARQUITECTURA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.dwell.com/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "(\"Connection broken: InvalidChunkLength(got length b'', 0 bytes read)\", InvalidChunkLength(got length b'', 0 bytes read))"
+  },
+  {
+    "fuente": "METROPOLIS",
+    "url": "https://metropolismag.com/feed/",
+    "area": "ARQUITECTURA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://metropolismag.com/feed/. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 200, feed vacío (0 entradas)"
+  },
+  {
+    "fuente": "E-FLUX",
+    "url": "https://www.e-flux.com/feed",
+    "area": "ARTES PLÁSTICAS",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.e-flux.com/announcements/feed, https://www.e-flux.com/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "MOMA",
+    "url": "https://www.moma.org/calendar/feed",
+    "area": "ARTES PLÁSTICAS",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://www.moma.org/calendar/feed, https://www.moma.org/feed, https://www.moma.org/magazine/feed, https://www.moma.org/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "CALTECH",
+    "url": "https://www.caltech.edu/rss",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (3 URL(s)): https://www.caltech.edu/news/feed, https://www.caltech.edu/news/rss, https://www.caltech.edu/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "CARNEGIE MELLON",
+    "url": "https://www.cmu.edu/news/feed",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.cmu.edu/news/feed, https://www.cmu.edu/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "COLUMBIA NEWS",
+    "url": "https://news.columbia.edu/rss.xml",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://news.columbia.edu/feed, https://news.columbia.edu/rss.xml. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "CORNELL CHRONICLE",
+    "url": "https://news.cornell.edu/feed",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://news.cornell.edu/feed, https://news.cornell.edu/rss.xml. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "DISCOVER MAGAZINE",
+    "url": "https://www.discovermagazine.com/rss",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.discovermagazine.com/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 200, feed vacío (0 entradas)"
+  },
+  {
+    "fuente": "DUKE TODAY",
+    "url": "https://today.duke.edu/feed",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://today.duke.edu/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "EUREKALERT",
+    "url": "https://www.eurekalert.org/rss.xml",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (3 URL(s)): https://www.eurekalert.org/rss.xml, https://www.eurekalert.org/rss/all.xml, https://www.eurekalert.org/rss/technology.xml. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "HARVARD SEAS",
+    "url": "https://seas.harvard.edu/feed",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://seas.harvard.edu/feed, https://seas.harvard.edu/news/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "IFLSCIENCE",
+    "url": "https://www.iflscience.com/rss",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.iflscience.com/feed, https://www.iflscience.com/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "JOHNS HOPKINS HUB",
+    "url": "https://hub.jhu.edu/rss",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://hub.jhu.edu/rss, https://www.jhu.edu/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "NATIONAL GEOGRAPHIC",
+    "url": "https://www.nationalgeographic.com/rss",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.nationalgeographic.com/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTPConnectionPool(host='hatch-egress-proxy', port=3128): Read timed out. (read timeout=15)"
+  },
+  {
+    "fuente": "NEW YORKER CIENCIA",
+    "url": "https://www.newyorker.com/feed/science",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.newyorker.com/feed/science. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "PRINCETON NEWS",
+    "url": "https://www.princeton.edu/news/rss",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.princeton.edu/news/rss, https://www.princeton.edu/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "SCIENTIFIC AMERICAN",
+    "url": "https://www.scientificamerican.com/rss",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://rss.sciam.com/ScientificAmerican-Global, https://www.scientificamerican.com/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTPSConnectionPool(host='www.scientificamerican.com', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "fuente": "STANFORD NEWS",
+    "url": "https://news.stanford.edu/feed",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://news.stanford.edu/feed, https://news.stanford.edu/rss/index.xml. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "THE CONVERSATION",
+    "url": "https://theconversation.com/us/articles/feed",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://theconversation.com/articles/feed, https://theconversation.com/es/articles/feed, https://theconversation.com/uk/articles/feed, https://theconversation.com/us/articles/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "THE SCIENTIST",
+    "url": "https://www.the-scientist.com/feed",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.the-scientist.com/feed, https://www.the-scientist.com/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "U. CHICAGO NEWS",
+    "url": "https://news.uchicago.edu/feed",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://news.uchicago.edu/feed, https://news.uchicago.edu/rss.xml. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "UCLA NEWSROOM",
+    "url": "https://www.ucla.edu/feed",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://newsroom.ucla.edu/rss, https://www.ucla.edu/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "YALE CIENCIA Y SALUD",
+    "url": "https://news.yale.edu/topics/science-health/rss",
+    "area": "CIENCIA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://news.yale.edu/topics/science-health/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 200, feed vacío (0 entradas)"
+  },
+  {
+    "fuente": "BOSTON REVIEW",
+    "url": "https://www.bostonreview.net/feed/",
+    "area": "CULTURA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.bostonreview.net/feed/. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "N+1",
+    "url": "https://www.nplusonemag.com/feed/",
+    "area": "CULTURA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.nplusonemag.com/feed/. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTPSConnectionPool(host='www.nplusonemag.com', port=443): Max retries exceeded with url: /feed/ (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection wi"
+  },
+  {
+    "fuente": "NY REVIEW OF BOOKS",
+    "url": "https://www.nybooks.com/feed/",
+    "area": "CULTURA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.nybooks.com/feed/. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 200, feed vacío (0 entradas)"
+  },
+  {
+    "fuente": "THE BAFFLER",
+    "url": "https://thebaffler.com/feed",
+    "area": "CULTURA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://thebaffler.com/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "HUBBLE",
+    "url": "https://hubblesite.org/rss",
+    "area": "ESPACIO",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://hubblesite.org/contents/rss, https://hubblesite.org/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 200, feed vacío (0 entradas)"
+  },
+  {
+    "fuente": "NASA SCIENCE",
+    "url": "https://science.nasa.gov/rss",
+    "area": "ESPACIO",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://science.nasa.gov/feed, https://science.nasa.gov/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 200, feed vacío (0 entradas)"
+  },
+  {
+    "fuente": "AESTHETICS FOR BIRDS",
+    "url": "https://www.aestheticsforbirds.com/feed",
+    "area": "ESTÉTICA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.aestheticsforbirds.com/feed, https://www.aestheticsforbirds.com/feed/. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTPSConnectionPool(host='www.aestheticsforbirds.com', port=443): Max retries exceeded with url: /feed (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connect"
+  },
+  {
+    "fuente": "AESTHETICS ONLINE",
+    "url": "https://aesthetics-online.org/feed",
+    "area": "ESTÉTICA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://aesthetics-online.org/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "(\"Connection broken: InvalidChunkLength(got length b'', 0 bytes read)\", InvalidChunkLength(got length b'', 0 bytes read))"
+  },
+  {
+    "fuente": "LEITER REPORTS",
+    "url": "https://leiterreports.typepad.com/blog/rss.xml",
+    "area": "FILOSOFÍA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://leiterreports.typepad.com/blog/rss.xml. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "PARTIALLY EXAMINED LIFE",
+    "url": "https://www.partiallyexaminedlife.com/feed",
+    "area": "FILOSOFÍA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.partiallyexaminedlife.com/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTPSConnectionPool(host='www.partiallyexaminedlife.com', port=443): Max retries exceeded with url: /feed (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed conn"
+  },
+  {
+    "fuente": "PHILOSOPHY TALK",
+    "url": "https://www.philosophytalk.org/feed",
+    "area": "FILOSOFÍA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.philosophytalk.org/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 200, feed vacío (0 entradas)"
+  },
+  {
+    "fuente": "SYMMETRY MAGAZINE",
+    "url": "https://www.symmetrymagazine.org/feed",
+    "area": "FÍSICA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.symmetrymagazine.org/feed, https://www.symmetrymagazine.org/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "LACAN.COM",
+    "url": "https://www.lacan.com/feed",
+    "area": "PSICOANÁLISIS",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.lacan.com/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "PSYCHOANALYTIC.ORG",
+    "url": "https://www.psychoanalytic.org/feed",
+    "area": "PSICOANÁLISIS",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.psychoanalytic.org/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTPSConnectionPool(host='www.psychoanalytic.org', port=443): Max retries exceeded with url: /feed (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection "
+  },
+  {
+    "fuente": "AMERICAN PSYCHOLOGICAL ASSOC",
+    "url": "https://www.apa.org/rss",
+    "area": "PSICOLOGÍA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://www.apa.org/monitor/rss, https://www.apa.org/news/press/rss, https://www.apa.org/news/rss, https://www.apa.org/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 200, feed vacío (0 entradas)"
+  },
+  {
+    "fuente": "NIMH",
+    "url": "https://www.nimh.nih.gov/feed",
+    "area": "PSICOLOGÍA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.nimh.nih.gov/feed, https://www.nimh.nih.gov/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "PSYCH CENTRAL",
+    "url": "https://psychcentral.com/feed",
+    "area": "PSICOLOGÍA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://psychcentral.com/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "PSYCHOLOGY TODAY",
+    "url": "https://www.psychologytoday.com/us/rss",
+    "area": "PSICOLOGÍA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.psychologytoday.com/rss, https://www.psychologytoday.com/us/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "SAMHSA",
+    "url": "https://www.samhsa.gov/feed",
+    "area": "PSICOLOGÍA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.samhsa.gov/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "NIH NEWS",
+    "url": "https://www.nih.gov/rss",
+    "area": "SALUD",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.nih.gov/feed, https://www.nih.gov/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "AMERICAN SOCIOLOGICAL ASSOC",
+    "url": "https://www.asanet.org/feed",
+    "area": "SOCIOLOGÍA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://asanet.org/feed, https://www.asanet.org/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 200, feed vacío (0 entradas)"
+  },
+  {
+    "fuente": "CONTEXTS SOCIOLOGÍA",
+    "url": "https://contexts.org/feed/",
+    "area": "SOCIOLOGÍA",
+    "region": "EEUU",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://contexts.org/feed/. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 200, feed vacío (0 entradas)"
+  },
+  {
+    "fuente": "DOMUS",
+    "url": "https://www.domusweb.it/feed",
+    "area": "ARQUITECTURA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.domusweb.it/en/rss, https://www.domusweb.it/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTPSConnectionPool(host='www.domusweb.it', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "fuente": "WALLPAPER",
+    "url": "https://www.wallpaper.com/feed/rss",
+    "area": "ARQUITECTURA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.wallpaper.com/feed/rss, https://www.wallpaper.com/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTPConnectionPool(host='hatch-egress-proxy', port=3128): Read timed out. (read timeout=15)"
+  },
+  {
+    "fuente": "ARTREVIEW",
+    "url": "https://artreview.com/feed",
+    "area": "ARTES PLÁSTICAS",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://artreview.com/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "FRIEZE",
+    "url": "https://www.frieze.com/feed",
+    "area": "ARTES PLÁSTICAS",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.frieze.com/feed, https://www.frieze.com/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "IT'S NICE THAT",
+    "url": "https://www.itsnicethat.com/feed",
+    "area": "ARTES PLÁSTICAS",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.itsnicethat.com/feed, https://www.itsnicethat.com/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "MUSEO DEL PRADO",
+    "url": "https://www.museodelprado.es/feed",
+    "area": "ARTES PLÁSTICAS",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (3 URL(s)): https://www.museodelprado.es/actualidad/noticias/rss, https://www.museodelprado.es/feed, https://www.museodelprado.es/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "TATE",
+    "url": "https://www.tate.org.uk/rss",
+    "area": "ARTES PLÁSTICAS",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://www.tate.org.uk/feed, https://www.tate.org.uk/rss, https://www.tate.org.uk/rss.xml, https://www.tate.org.uk/whats-on/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "AGENCIA SINC",
+    "url": "https://www.agenciasinc.es/feed",
+    "area": "CIENCIA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.agenciasinc.es/feed, https://www.agenciasinc.es/rss.xml. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "EPFL",
+    "url": "https://actu.epfl.ch/feed",
+    "area": "CIENCIA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://actu.epfl.ch/feed, https://actu.epfl.ch/rss, https://www.epfl.ch/en/feed, https://www.epfl.ch/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "ETH ZURICH",
+    "url": "https://ethz.ch/en/news-and-events/eth-news/feed",
+    "area": "CIENCIA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://ethz.ch/en/news-and-events/eth-news/feed, https://ethz.ch/en/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "IMPERIAL COLLEGE",
+    "url": "https://www.imperial.ac.uk/news/feed",
+    "area": "CIENCIA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.imperial.ac.uk/news/feed, https://www.imperial.ac.uk/news/rss.xml. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "KINGS COLLEGE LONDON",
+    "url": "https://www.kcl.ac.uk/news/rss",
+    "area": "CIENCIA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.kcl.ac.uk/news/feed, https://www.kcl.ac.uk/news/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "LEIDEN UNIVERSITY",
+    "url": "https://www.universiteitleiden.nl/en/feed",
+    "area": "CIENCIA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.universiteitleiden.nl/en/feed, https://www.universiteitleiden.nl/en/news/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "MAX PLANCK",
+    "url": "https://www.mpg.de/feed",
+    "area": "CIENCIA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.mpg.de/feed, https://www.mpg.de/rss.xml. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "OXFORD",
+    "url": "https://www.ox.ac.uk/news/RSS",
+    "area": "CIENCIA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://www.medsci.ox.ac.uk/news/RSS, https://www.mpls.ox.ac.uk/news/RSS, https://www.ndm.ox.ac.uk/news/RSS, https://www.ox.ac.uk/news/RSS. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "SORBONNE",
+    "url": "https://www.sorbonne-universite.fr/feed",
+    "area": "CIENCIA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.sorbonne-universite.fr/feed, https://www.sorbonne-universite.fr/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "THE ECONOMIST",
+    "url": "https://www.economist.com/science-and-technology/rss.xml",
+    "area": "CIENCIA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.economist.com/culture/rss.xml, https://www.economist.com/science-and-technology/rss.xml. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "TUM MÚNICH",
+    "url": "https://www.tum.de/en/news-and-events/all-news/rss",
+    "area": "CIENCIA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://www.tum.de/en/feed, https://www.tum.de/en/news-and-events/all-news/rss, https://www.tum.de/en/news-and-events/rss, https://www.tum.de/en/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "UCL",
+    "url": "https://www.ucl.ac.uk/news/feed",
+    "area": "CIENCIA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.ucl.ac.uk/news/feed, https://www.ucl.ac.uk/news/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTPSConnectionPool(host='www.ucl.ac.uk', port=443): Max retries exceeded with url: /news/feed (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection with"
+  },
+  {
+    "fuente": "LSE BLOGS",
+    "url": "https://blogs.lse.ac.uk/feed",
+    "area": "CIENCIAS SOCIALES",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (3 URL(s)): https://blogs.lse.ac.uk/feed, https://blogs.lse.ac.uk/feed/, https://blogs.lse.ac.uk/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 202, feed vacío (0 entradas)"
+  },
+  {
+    "fuente": "REUTERS INSTITUTE",
+    "url": "https://reutersinstitute.politics.ox.ac.uk/feed",
+    "area": "COMUNICACIÓN",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://reutersinstitute.politics.ox.ac.uk/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "NEW STATESMAN",
+    "url": "https://www.newstatesman.com/feed",
+    "area": "CULTURA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.newstatesman.com/feed, https://www.newstatesman.com/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "PROSPECT",
+    "url": "https://www.prospectmagazine.co.uk/feed",
+    "area": "CULTURA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.prospectmagazine.co.uk/feed, https://www.prospectmagazine.co.uk/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "THE GUARDIAN CULTURA",
+    "url": "https://www.theguardian.com/culture/rss",
+    "area": "CULTURA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.theguardian.com/culture/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTPSConnectionPool(host='www.theguardian.com', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "fuente": "TLS",
+    "url": "https://www.the-tls.co.uk/feed/",
+    "area": "CULTURA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.the-tls.co.uk/feed/, https://www.the-tls.co.uk/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "ESO",
+    "url": "https://www.eso.org/public/rss/",
+    "area": "ESPACIO",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://www.eso.org/public/feed, https://www.eso.org/public/rss/, https://www.eso.org/public/rss/news, https://www.eso.org/public/rss/news/. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "BRITISH AESTHETICS",
+    "url": "https://www.british-aesthetics.org/feed",
+    "area": "ESTÉTICA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://british-aesthetics.org/feed, https://www.british-aesthetics.org/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 503"
+  },
+  {
+    "fuente": "OXFORD PHILOSOPHY",
+    "url": "https://www.philosophy.ox.ac.uk/feed",
+    "area": "FILOSOFÍA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.philosophy.ox.ac.uk/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "CERN",
+    "url": "https://home.cern/news/rss",
+    "area": "FÍSICA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://home.cern/feed, https://home.cern/news/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTPSConnectionPool(host='home.cern', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "fuente": "ALI LACAN",
+    "url": "https://www.ali-lacan.fr/feed",
+    "area": "PSICOANÁLISIS",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.ali-lacan.fr/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTPSConnectionPool(host='www.ali-lacan.fr', port=443): Max retries exceeded with url: /feed (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection withou"
+  },
+  {
+    "fuente": "ANNA FREUD CENTRE",
+    "url": "https://www.annafreud.org/feed",
+    "area": "PSICOANÁLISIS",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.annafreud.org/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "BRITISH PSYCHOANALYTIC COUNCIL",
+    "url": "https://www.bpc.org.uk/feed",
+    "area": "PSICOANÁLISIS",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.bpc.org.uk/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "FREUD MUSEUM VIENA",
+    "url": "https://www.freud-museum.at/feed",
+    "area": "PSICOANÁLISIS",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.freud-museum.at/en/feed, https://www.freud-museum.at/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "LA CAUSE DU DÉSIR",
+    "url": "https://www.causedudesir.fr/feed",
+    "area": "PSICOANÁLISIS",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.causedudesir.fr/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTPSConnectionPool(host='www.causedudesir.fr', port=443): Max retries exceeded with url: /feed (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection wit"
+  },
+  {
+    "fuente": "NLS PSICOANÁLISIS",
+    "url": "https://www.amp-nls.org/feed",
+    "area": "PSICOANÁLISIS",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.amp-nls.org/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTPSConnectionPool(host='www.amp-nls.org', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "fuente": "ORNICAR",
+    "url": "https://www.ornicar.fr/feed",
+    "area": "PSICOANÁLISIS",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.ornicar.fr/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTPSConnectionPool(host='www.ornicar.fr', port=443): Max retries exceeded with url: /feed (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without "
+  },
+  {
+    "fuente": "PSYCHOANALYSIS UK",
+    "url": "https://www.psychoanalysis.org.uk/feed",
+    "area": "PSICOANÁLISIS",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.psychoanalysis.org.uk/feed, https://www.psychoanalysis.org.uk/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTPSConnectionPool(host='psychoanalysis.org.uk', port=443): Max retries exceeded with url: /feed (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection w"
+  },
+  {
+    "fuente": "TAVISTOCK",
+    "url": "https://tavistockandportman.nhs.uk/feed",
+    "area": "PSICOANÁLISIS",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://tavistockandportman.nhs.uk/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 200, feed vacío (0 entradas)"
+  },
+  {
+    "fuente": "ÉCOLE DE LA CAUSE FREUDIENNE",
+    "url": "https://www.causefreudienne.org/feed",
+    "area": "PSICOANÁLISIS",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://causefreudienne.org/feed, https://www.causefreudienne.net/feed, https://www.causefreudienne.org/feed, https://www.causefreudienne.org/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 500"
+  },
+  {
+    "fuente": "ÉCOLE LACANIENNE",
+    "url": "https://www.ecole-lacanienne.net/feed",
+    "area": "PSICOANÁLISIS",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.ecole-lacanienne.net/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 200, feed vacío (0 entradas)"
+  },
+  {
+    "fuente": "BRITISH PSYCHOLOGICAL SOCIETY",
+    "url": "https://www.bps.org.uk/feed",
+    "area": "PSICOLOGÍA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (6 URL(s)): https://digest.bps.org.uk/feed/, https://www.bps.org.uk/feed, https://www.bps.org.uk/news/feed, https://www.bps.org.uk/psychologist/feed, https://www.bps.org.uk/research-digest/feed, https://www.bps.org.uk/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "MENTAL HEALTH FOUNDATION",
+    "url": "https://www.mentalhealth.org.uk/feed",
+    "area": "PSICOLOGÍA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.mentalhealth.org.uk/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "MIND UK",
+    "url": "https://www.mind.org.uk/feed",
+    "area": "PSICOLOGÍA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.mind.org.uk/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "KAROLINSKA",
+    "url": "https://news.ki.se/feed",
+    "area": "SALUD",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://ki.se/en/rss, https://news.ki.se/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "BRITISH SOCIOLOGICAL ASSOC",
+    "url": "https://www.britsoc.co.uk/feed",
+    "area": "SOCIOLOGÍA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.britsoc.co.uk/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "EUROPEAN SOCIOLOGY",
+    "url": "https://www.europeansociology.org/feed",
+    "area": "SOCIOLOGÍA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.europeansociology.org/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 200, feed vacío (0 entradas)"
+  },
+  {
+    "fuente": "SOCIOLOGICAL IMAGINATION",
+    "url": "https://sociologicalimagination.org/feed",
+    "area": "SOCIOLOGÍA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://sociologicalimagination.org/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "(\"Connection broken: InvalidChunkLength(got length b'', 0 bytes read)\", InvalidChunkLength(got length b'', 0 bytes read))"
+  },
+  {
+    "fuente": "DELFT TU",
+    "url": "https://www.tudelft.nl/feed",
+    "area": "TECNOLOGÍA",
+    "region": "Europa",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.tudelft.nl/feed, https://www.tudelft.nl/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "AMP WAPOL",
+    "url": "https://www.wapol.org/feed",
+    "area": "PSICOANÁLISIS",
+    "region": "Internacional",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.wapol.org/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 200, feed vacío (0 entradas)"
+  },
+  {
+    "fuente": "INT. PSYCHOANALYTICAL ASSOC",
+    "url": "https://www.ipa.world/feed",
+    "area": "PSICOANÁLISIS",
+    "region": "Internacional",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://www.ipa.world/en/feed, https://www.ipa.world/feed, https://www.ipa.world/news/feed, https://www.ipa.world/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 200, feed vacío (0 entradas)"
+  },
+  {
+    "fuente": "PSYCHOANALYSIS TODAY",
+    "url": "https://www.psychoanalysis.today/feed",
+    "area": "PSICOANÁLISIS",
+    "region": "Internacional",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.psychoanalysis.today/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTPSConnectionPool(host='www.psychoanalysis.today', port=443): Max retries exceeded with url: /feed (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connectio"
+  },
+  {
+    "fuente": "CINVESTAV",
+    "url": "https://www.cinvestav.mx/rss",
+    "area": "CIENCIA",
+    "region": "México",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.cinvestav.mx/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "COLMEX",
+    "url": "https://www.colmex.mx/feed",
+    "area": "CIENCIA",
+    "region": "México",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (3 URL(s)): https://colmex.mx/feed, https://www.colmex.mx/feed, https://www.colmex.mx/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "IPN",
+    "url": "https://www.ipn.mx/rss",
+    "area": "CIENCIA",
+    "region": "México",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.ipn.mx/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "LA JORNADA",
+    "url": "https://www.jornada.com.mx/rss",
+    "area": "CIENCIA",
+    "region": "México",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.jornada.com.mx/feed, https://www.jornada.com.mx/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "UAM",
+    "url": "https://www.uam.mx/feed/",
+    "area": "CIENCIA",
+    "region": "México",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.uam.mx/feed/, https://www.uam.mx/rss.xml. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "UNAM",
+    "url": "https://www.unam.mx/rss",
+    "area": "CIENCIA",
+    "region": "México",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.unam.mx/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "UNAM DGDC",
+    "url": "https://www.dgdc.unam.mx/rss",
+    "area": "CIENCIA",
+    "region": "México",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.dgdc.unam.mx/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "UNAM GACETA",
+    "url": "https://www.gaceta.unam.mx/rss",
+    "area": "CIENCIA",
+    "region": "México",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.gaceta.unam.mx/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTPSConnectionPool(host='www.gaceta.unam.mx', port=443): Max retries exceeded with url: /rss (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection witho"
+  },
+  {
+    "fuente": "TEC DE MONTERREY",
+    "url": "https://conecta.tec.mx/feed",
+    "area": "TECNOLOGÍA",
+    "region": "México",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (3 URL(s)): https://conecta.tec.mx/feed, https://conecta.tec.mx/rss, https://tec.mx/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "ANU",
+    "url": "https://www.anu.edu.au/news/feed",
+    "area": "CIENCIA",
+    "region": "Oceanía",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://www.anu.edu.au/feed, https://www.anu.edu.au/news/feed, https://www.anu.edu.au/news/rss, https://www.anu.edu.au/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "U. DE AUCKLAND",
+    "url": "https://www.auckland.ac.nz/en/news/feed",
+    "area": "CIENCIA",
+    "region": "Oceanía",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://www.auckland.ac.nz/en/feed, https://www.auckland.ac.nz/en/news/feed, https://www.auckland.ac.nz/en/news/rss, https://www.auckland.ac.nz/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTPSConnectionPool(host='www.auckland.ac.nz', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "fuente": "U. DE MELBOURNE",
+    "url": "https://pursuit.unimelb.edu.au/feed",
+    "area": "CIENCIA",
+    "region": "Oceanía",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (5 URL(s)): https://news.unimelb.edu.au/feed, https://news.unimelb.edu.au/rss, https://pursuit.unimelb.edu.au/feed, https://pursuit.unimelb.edu.au/rss, https://www.unimelb.edu.au/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 403"
+  },
+  {
+    "fuente": "U. DE SÍDNEY",
+    "url": "https://www.sydney.edu.au/news-opinion/news/feed",
+    "area": "CIENCIA",
+    "region": "Oceanía",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://www.sydney.edu.au/feed, https://www.sydney.edu.au/news-opinion/news/feed, https://www.sydney.edu.au/news-opinion/rss, https://www.sydney.edu.au/news/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  },
+  {
+    "fuente": "PUCP",
+    "url": "https://www.pucp.edu.pe/feed/",
+    "area": "CIENCIA",
+    "region": "Perú",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (1 URL(s)): https://www.pucp.edu.pe/feed/. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 200, feed vacío (0 entradas)"
+  },
+  {
+    "fuente": "U. CIUDAD DEL CABO",
+    "url": "https://www.uct.ac.za/feed",
+    "area": "CIENCIA",
+    "region": "África",
+    "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://www.news.uct.ac.za/feed, https://www.news.uct.ac.za/rss, https://www.uct.ac.za/feed, https://www.uct.ac.za/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+    "motivo": "HTTP 404"
+  }
+]
