@@ -29,9 +29,13 @@
   .fuente .fecha { color: #666; }
   .leer { display: block; text-align: center; padding: 13px; background: #111; color: #fff; font-weight: 900; text-decoration: none; text-transform: uppercase; letter-spacing: .1em; }
   .leer:hover { background: #FF1744; }
-  .guardar-pdf { display:block; width:100%; text-align:center; padding:13px; background:#FFD600; color:#111; font-weight:900; border:0; border-top:3px solid #111; cursor:pointer; text-transform:uppercase; letter-spacing:.08em; font-size:14px; }
-  .guardar-pdf:hover { background:#00E676; }
-  @media print { header,.controles,.meta,#cargando,#fin,footer,.leer,.guardar-pdf{display:none!important} #galeria{grid-template-columns:1fr} .card{box-shadow:none;break-inside:avoid} }
+  .almacenar { display:flex; align-items:center; justify-content:center; gap:10px; width:100%; padding:13px; background:#FFD600; color:#111; border-top:3px solid #111; text-transform:uppercase; letter-spacing:.08em; font-size:14px; box-sizing:border-box; }
+  .almacenar strong { font-weight:900; }
+  .almacenar button { background:none; border:0; cursor:pointer; font-weight:900; font-size:14px; letter-spacing:.08em; padding:2px 4px; }
+  .almacenar .btn-pdf { color:#D50000; }
+  .almacenar .btn-word { color:#0D47A1; }
+  .almacenar button:hover { text-decoration:underline; }
+  @media print { header,.controles,.meta,#cargando,#fin,footer,.leer,.almacenar{display:none!important} #galeria{grid-template-columns:1fr} .card{box-shadow:none;break-inside:avoid} }
   .area-tag { display: inline-block; margin: 10px 16px 0; padding: 3px 8px; background: #00E676; border: 2px solid #111; font-size: 11px; font-weight: 900; text-transform: uppercase; }
   #cargando, #fin { text-align: center; padding: 24px; font-weight: 900; text-transform: uppercase; color: #666; }
   #vacio { text-align: center; padding: 40px 20px; font-weight: 700; }
@@ -102,7 +106,7 @@ function tarjeta(n){
     <p class="resumen">${escapeHtml(n.resumen)}</p>
     <div class="fuente"><span>${escapeHtml(n.fuente || n.procedencia || '')}</span><span class="fecha">${escapeHtml(n.fecha_texto || n.fecha || '')}</span></div>
     <a class="leer" href="${escapeHtml(n.link)}" target="_blank" rel="noopener">Leer en la fuente ↗</a>
-    <button class="guardar-pdf" type="button" onclick="guardarPDF(${n._id})">Guardar noticia completa en PDF</button>
+    <div class="almacenar"><strong>ALMACENAR NOTICIA:</strong> <button class="btn-pdf" type="button" onclick="guardarPDF(${n._id})">[PDF]</button> <button class="btn-word" type="button" onclick="guardarWord(${n._id})">[WORD]</button></div>
   </article>`;
 }
 
@@ -241,7 +245,57 @@ async function iniciar(){
   };
 }
 iniciar();
+async function guardarWord(id){
+  const n = db[id]; if(!n) return;
+  const completo = !!(n.texto_completo_disponible && n.texto_completo_es);
+  const texto = completo ? n.texto_completo_es : (n.resumen_largo || n.resumen || '');
+  const parrafos = String(texto).split(/\n\s*\n/).map(s => s.trim()).filter(Boolean);
+  const nota = completo
+    ? (n.texto_completo_truncado ? 'Nota: la noticia original es muy larga y este documento trae el texto hasta el límite de Eureka; el resto está en el enlace original.' : '')
+    : 'Nota: la fuente no permitió bajar el texto completo de esta noticia (muro de pago o bloqueo), así que este documento trae el resumen de Eureka. La noticia completa está en el enlace original.';
+  try{
+    if(!window.docx) throw new Error('sin docx');
+    const { Document, Packer, Paragraph, TextRun, HeadingLevel, AlignmentType, Footer, PageNumber, ImageRun } = window.docx;
+    const hijos = [
+      new Paragraph({children:[new TextRun({text: completo ? 'EUREKA — Noticia completa en español' : 'EUREKA — Resumen en español (texto completo no disponible)', bold:true})]}),
+      new Paragraph({children:[new TextRun({text:'Palabras Clave: ' + (n.palabras_clave || n.area || '')})]}),
+      new Paragraph({text: n.titulo || '', heading: HeadingLevel.HEADING_1}),
+    ];
+    if(n.autor) hijos.push(new Paragraph({children:[new TextRun({text:'Autor: ' + n.autor})]}));
+    if(n.img){
+      try{
+        const r = await fetch(n.img, {mode:'cors'});
+        if(r.ok){
+          const buf = await r.arrayBuffer();
+          hijos.push(new Paragraph({children:[new ImageRun({data: buf, transformation:{width:600, height:340}})]}));
+        }
+      }catch(e){}
+    }
+    for(const par of parrafos) hijos.push(new Paragraph({children:[new TextRun({text: par})], spacing:{after:160}}));
+    if(nota) hijos.push(new Paragraph({children:[new TextRun({text: nota, italics:true})]}));
+    hijos.push(new Paragraph({children:[new TextRun({text:'Fuente: ' + (n.fuente || n.procedencia || '') + (n.pais ? ' · ' + n.pais : ''), bold:true})]}));
+    hijos.push(new Paragraph({children:[new TextRun({text:'Fecha: ' + (n.fecha_texto || n.fecha || '')})]}));
+    hijos.push(new Paragraph({children:[new TextRun({text:'Enlace original: ' + (n.link || '')})]}));
+    const doc = new Document({sections:[{
+      footers:{default: new Footer({children:[new Paragraph({alignment: AlignmentType.CENTER, children:[
+        new TextRun({text:'Página '}), new TextRun({children:[PageNumber.CURRENT]}),
+        new TextRun({text:' de '}), new TextRun({children:[PageNumber.TOTAL_PAGES]})
+      ]})]})},
+      children: hijos
+    }]});
+    const blob = await Packer.toBlob(doc);
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = nombreArchivo(n).replace(/\.pdf$/, '.docx');
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(()=>URL.revokeObjectURL(a.href), 4000);
+  }catch(e){
+    alert('No se pudo generar el Word. Prueba con el PDF o recarga la página.');
+  }
+}
+
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/docx@8.5.0/build/index.umd.min.js"></script>
 </body>
 </html>
