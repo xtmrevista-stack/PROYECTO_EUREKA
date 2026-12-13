@@ -55,7 +55,7 @@
 <div id="cargando" style="display:none">Cargando 3 noticias más…</div>
 <div id="fin" style="display:none">— Fin del archivo —</div>
 <div id="sentinela"></div>
-<footer>582 fuentes específicas de ciencia, tecnología y humanidades que funcionan, de 2111 registradas, de todos los países e idiomas (Meta, Anthropic y OpenAI entre las empresas de IA; universidades de América a Oceanía, Nature, Science, MIT, UNAM, Harvard, Yale, Cambridge, etc.). Sin noticias generales ni cultura de entretenimiento; arte solo de museos, exposiciones, artistas plásticos y subastas. Las notas enlazan siempre a su fuente original. Los resúmenes son de la fuente, traducidos al español; si una nota no se puede traducir, no se muestra. El botón Guardar en PDF en español guarda la tarjeta traducida, no el artículo completo de la fuente.</footer>
+<footer>691 fuentes gratuitas específicas de ciencia, tecnología y humanidades que funcionan, de 2287 registradas, de todos los países e idiomas (Meta, Anthropic y OpenAI entre las empresas de IA; universidades de América a Oceanía, phys.org, ScienceAlert, Popular Mechanics, MIT, UNAM, Harvard, Yale, Cambridge, etc.; sin fuentes que pidan dinero). Sin noticias generales ni cultura de entretenimiento; arte solo de museos, exposiciones, artistas plásticos y subastas. Las notas enlazan siempre a su fuente original. Los resúmenes son de la fuente, traducidos al español; si una nota no se puede traducir, no se muestra. El botón Guardar noticia completa en PDF guarda la noticia completa traducida al español cuando la fuente permite bajarla; si la fuente no lo permite (muro de pago o bloqueo), guarda el resumen con una nota que lo dice.</footer>
 
 <script>
 let db = [];
@@ -102,7 +102,7 @@ function tarjeta(n){
     <p class="resumen">${escapeHtml(n.resumen)}</p>
     <div class="fuente"><span>${escapeHtml(n.fuente || n.procedencia || '')}</span><span class="fecha">${escapeHtml(n.fecha_texto || n.fecha || '')}</span></div>
     <a class="leer" href="${escapeHtml(n.link)}" target="_blank" rel="noopener">Leer en la fuente ↗</a>
-    <button class="guardar-pdf" type="button" onclick="guardarPDF(${n._id})">Guardar en PDF en español</button>
+    <button class="guardar-pdf" type="button" onclick="guardarPDF(${n._id})">Guardar noticia completa en PDF</button>
   </article>`;
 }
 
@@ -151,7 +151,13 @@ function nombreArchivo(n){
 }
 async function guardarPDF(id){
   const n = db[id]; if(!n) return;
-  const texto = n.resumen_largo || n.resumen || '';
+  // Fase 7: PDF con la noticia COMPLETA traducida, no solo el resumen.
+  const completo = !!(n.texto_completo_disponible && n.texto_completo_es);
+  const texto = completo ? n.texto_completo_es : (n.resumen_largo || n.resumen || '');
+  const parrafos = String(texto).split(/\n\s*\n/).map(s => s.trim()).filter(Boolean);
+  const nota = completo
+    ? (n.texto_completo_truncado ? 'Nota: la noticia original es muy larga y este PDF trae el texto hasta el límite de Eureka; el resto está en el enlace original.' : '')
+    : 'Nota: la fuente no permitió bajar el texto completo de esta noticia (muro de pago o bloqueo), así que este PDF trae el resumen de Eureka. La noticia completa está en el enlace original.';
   try{
     if(!window.jspdf || !window.jspdf.jsPDF) throw new Error('sin jsPDF');
     const { jsPDF } = window.jspdf;
@@ -164,9 +170,11 @@ async function guardarPDF(id){
         doc.text(linea, x, y); y += dy;
       }
     };
-    escribir('EUREKA — Noticia en español', 11, 'bold', 8);
+    escribir(completo ? 'EUREKA — Noticia completa en español' : 'EUREKA — Resumen en español (texto completo no disponible)', 11, 'bold', 8);
     escribir('Palabras Clave: ' + (n.palabras_clave || n.area || ''), 11, 'normal', 6); y += 2;
-    escribir(n.titulo || '', 18, 'bold', 9); y += 3;
+    escribir(n.titulo || '', 18, 'bold', 9); y += 2;
+    if(n.autor){ escribir('Autor: ' + n.autor, 11, 'normal', 6); }
+    y += 1;
     if(n.img){
       const data = await imagenDataURL(n.img);
       if(data){
@@ -177,7 +185,9 @@ async function guardarPDF(id){
         }catch(e){}
       }
     }
-    escribir(texto, 12, 'normal', 7); y += 4;
+    for(const par of parrafos){ escribir(par, 12, 'normal', 7); y += 3; }
+    if(nota){ y += 2; escribir(nota, 11, 'normal', 6); }
+    y += 4;
     escribir('Fuente: ' + (n.fuente || n.procedencia || '') + (n.pais ? ' · ' + n.pais : ''), 11, 'bold', 6);
     escribir('Fecha: ' + (n.fecha_texto || n.fecha || ''), 11, 'normal', 6);
     escribir('Enlace original: ' + (n.link || ''), 10, 'normal', 6);
@@ -190,8 +200,10 @@ async function guardarPDF(id){
       <style>body{font-family:Arial,sans-serif;max-width:760px;margin:32px auto;padding:0 20px;color:#111}h1{font-size:26px}img{width:100%}p{line-height:1.6}</style></head><body>
       <p><strong>Palabras Clave:</strong> ${escapeHtml(n.palabras_clave||n.area||'')}</p>
       <h1>${escapeHtml(n.titulo)}</h1>
+      ${n.autor ? `<p>Autor: ${escapeHtml(n.autor)}</p>` : ''}
       ${n.img ? `<img src="${escapeHtml(n.img)}" alt="">` : ''}
-      <p>${escapeHtml(texto)}</p>
+      ${parrafos.map(par => `<p>${escapeHtml(par)}</p>`).join('')}
+      ${nota ? `<p><em>${escapeHtml(nota)}</em></p>` : ''}
       <p><strong>Fuente:</strong> ${escapeHtml(n.fuente||'')} · ${escapeHtml(n.fecha_texto||n.fecha||'')}</p>
       <p>Enlace original: ${escapeHtml(n.link||'')}</p>
       <script>window.onload=()=>setTimeout(()=>window.print(),400)<\/script>

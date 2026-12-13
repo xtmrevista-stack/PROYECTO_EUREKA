@@ -358,3 +358,8 @@ New repository secret).
 **Google Cloud (500.000/mes):** crear proyecto en console.cloud.google.com,
 activar Cloud Translation API y facturación, crear clave API y guardarla
 como secreto `GOOGLE_TRANSLATE_API_KEY`.
+
+## Fase 7: traducción del texto completo
+
+El generador entra a la página original de cada una de las 150 noticias, extrae el artículo completo (trafilatura, respaldo readability-lxml y BeautifulSoup) y lo traduce por bloques de párrafos (≤1.500 caracteres por bloque, misma cadena gtx → NLLB pivote → Argos). Tope: 12.000 caracteres por noticia (si es más larga se marca truncada). Presupuesto de tiempo de la fase de texto completo: 40 minutos por defecto (`EUREKA_TC_DEADLINE_MIN`); pasado ese plazo las restantes quedan solo con resumen y motivo `tiempo`, para no colgar la corrida diaria. Si la fuente bloquea o pide dinero, `texto_completo_disponible=false` y el PDF lleva el resumen con nota honesta. Dependencias nuevas en el workflow: `trafilatura readability-lxml`.
+

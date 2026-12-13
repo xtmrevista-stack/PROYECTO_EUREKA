@@ -53,6 +53,7 @@ import collections
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import html
 import json
+import os
 import re
 import sys
 import time
@@ -72,7 +73,21 @@ VENTANA_DIAS = 45
 MAX_POR_FUENTE = 3
 MAX_TOTAL = 150
 MAX_RESUMEN = 450
+# Fase 7: texto completo del artículo para el PDF. Tope por noticia para
+# que la traducción diaria siga siendo viable en GitHub Actions
+# (~12.000 caracteres ≈ 1.800-2.000 palabras; la mayoría de notas de
+# ciencia trae 400-1.000). Si el artículo es más largo se corta en un
+# límite de párrafo y se marca texto_completo_truncado=true.
+MAX_TEXTO_COMPLETO_CHARS = 12000
+MIN_PALABRAS_COMPLETO = 120
+# Presupuesto de tiempo para extraer+traducir textos completos; pasado
+# ese plazo las noticias restantes quedan solo con resumen (motivo
+# "tiempo") en vez de colgar la corrida diaria.
+TC_DEADLINE_MIN = float(os.environ.get("EUREKA_TC_DEADLINE_MIN", "40"))
 USER_AGENT = "ProyectoEureka/2.0 (+https://github.com/xtmrevista-stack/PROYECTO_EUREKA)"
+UA_NAVEGADOR = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+                "(KHTML, like Gecko) Chrome/120.0 Safari/537.36 "
+                "ProyectoEureka/2.0")
 
 MESES_ES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
 
@@ -169,6 +184,170 @@ def extraer_imagen(entry) -> str:
         if img and img.get("src"):
             return img["src"]
     return ""
+
+
+# ---------------------------------------------------------------- fase 7
+# Texto completo: entrar a la página original y extraer el artículo.
+# Probado 12 dic 2026 en 20 fuentes reales: trafilatura >= readability
+# en palabras útiles en la mayoría (phys.org/ScienceAlert/universidades/
+# museos/empresas IA); readability y un respaldo BeautifulSoup cubren
+# casos donde trafilatura devuelve poco. Muro de pago / bloqueo: si lo
+# extraído es corto o es un teaser, texto_completo_disponible=false y
+# NO se inventa el resto; el PDF lleva el resumen con nota honesta.
+_BOILERPLATE = [
+    "subscribe", "suscríbete", "suscribete", "sign up", "cookie",
+    "advertisement", "publicidad", "read more", "leer más", "leer mas",
+    "continue reading", "seguir leyendo", "all rights reserved",
+    "todos los derechos reservados", "share this", "compartir en",
+    "follow us", "síguenos", "siguenos", "newsletter", "boletín",
+    "already a subscriber", "ya eres suscriptor", "log in", "iniciar sesión",
+    "create an account", "crear una cuenta", "terms of use",
+    "privacy policy", "política de privacidad",
+]
+_PAYWALL = [
+    "subscribe to continue", "subscribe to read", "suscríbete para seguir",
+    "suscribete para seguir", "this article is for subscribers",
+    "artículo exclusivo para suscriptores", "contenido exclusivo para suscriptores",
+    "to continue reading", "para seguir leyendo", "register to continue",
+    "regístrate para seguir", "registrate para seguir",
+]
+
+
+def _parrafos_limpios(parrafos):
+    out, vistos = [], set()
+    for par in parrafos or []:
+        par = re.sub(r"\s+", " ", html.unescape(str(par or ""))).strip()
+        if len(par) < 40:
+            continue
+        low = par.lower()
+        if any(b in low for b in _BOILERPLATE) and len(par) < 220:
+            continue
+        if low in vistos:
+            continue
+        vistos.add(low)
+        out.append(par)
+    return out
+
+
+def _palabras(parrafos):
+    return sum(len(p.split()) for p in parrafos)
+
+
+def extraer_texto_completo(url):
+    """Entra a la URL original. Devuelve dict con parrafos/autor/fecha/
+    imagenes/metodo/motivo/http_status. Nunca inventa texto."""
+    res = {"parrafos": [], "autor": "", "fecha_articulo": "",
+           "imagenes": [], "metodo": "", "motivo": "", "http_status": None}
+    try:
+        r = requests.get(url, headers={"User-Agent": UA_NAVEGADOR},
+                         timeout=15, stream=True)
+        res["http_status"] = r.status_code
+        if r.status_code != 200:
+            res["motivo"] = f"http_{r.status_code}"
+            return res
+        ctype = (r.headers.get("content-type") or "").lower()
+        if ctype and "html" not in ctype and "xml" not in ctype:
+            res["motivo"] = "no_html"
+            return res
+        crudo = b""
+        for trozo in r.iter_content(chunk_size=65536):
+            crudo += trozo
+            if len(crudo) > 3_000_000:
+                break
+        pagina = crudo.decode(r.encoding or "utf-8", errors="replace")
+    except Exception as e:
+        res["motivo"] = f"error_red:{type(e).__name__}"
+        return res
+
+    low = pagina.lower()
+    es_paywall = any(p in low for p in _PAYWALL)
+
+    # 1) trafilatura (XML para conservar párrafos e imágenes)
+    try:
+        import trafilatura
+        xml = trafilatura.extract(pagina, output_format="xml",
+                                  include_comments=False,
+                                  include_tables=False) or ""
+        if xml:
+            soup_x = BeautifulSoup(xml, "xml")
+            pars = _parrafos_limpios([p.get_text(" ") for p in soup_x.find_all("p")])
+            imgs = [g.get("src") for g in soup_x.find_all("graphic") if g.get("src")]
+            if _palabras(pars) >= MIN_PALABRAS_COMPLETO:
+                res.update(parrafos=pars, imagenes=imgs[:6], metodo="trafilatura")
+        meta = trafilatura.extract_metadata(pagina)
+        if meta is not None:
+            res["autor"] = (getattr(meta, "author", "") or "").strip()
+            res["fecha_articulo"] = (getattr(meta, "date", "") or "").strip()
+            if getattr(meta, "image", None) and meta.image not in res["imagenes"]:
+                res["imagenes"].insert(0, meta.image)
+    except Exception:
+        pass
+
+    # 2) readability-lxml si trafilatura dio poco
+    if not res["parrafos"]:
+        try:
+            from readability import Document
+            doc = Document(pagina)
+            soup_r = BeautifulSoup(doc.summary(), "html.parser")
+            pars = _parrafos_limpios([p.get_text(" ") for p in soup_r.find_all("p")])
+            imgs = [i.get("src") for i in soup_r.find_all("img") if i.get("src")]
+            if _palabras(pars) >= MIN_PALABRAS_COMPLETO:
+                res.update(parrafos=pars, imagenes=imgs[:6], metodo="readability")
+        except Exception:
+            pass
+
+    # 3) respaldo BeautifulSoup: <article>/<main> párrafos
+    if not res["parrafos"]:
+        try:
+            soup = BeautifulSoup(pagina, "html.parser")
+            for tag in soup(["script", "style", "nav", "footer", "header",
+                             "aside", "form", "noscript"]):
+                tag.decompose()
+            raiz = soup.find("article") or soup.find("main") or soup.body
+            if raiz is not None:
+                pars = _parrafos_limpios([p.get_text(" ") for p in raiz.find_all("p")])
+                imgs = [i.get("src") for i in raiz.find_all("img") if i.get("src")]
+                if _palabras(pars) >= MIN_PALABRAS_COMPLETO:
+                    res.update(parrafos=pars, imagenes=imgs[:6], metodo="beautifulsoup")
+        except Exception:
+            pass
+
+    if not res["parrafos"]:
+        res["motivo"] = "paywall" if es_paywall else "texto_corto_o_bloqueo"
+    return res
+
+
+def traducir_parrafos(trad, parrafos, origen, max_chars=MAX_TEXTO_COMPLETO_CHARS):
+    """Traduce párrafos agrupados en bloques <=1.500 caracteres (menos
+    peticiones a gtx que párrafo a párrafo). Devuelve
+    (texto_es, truncado) o (None, truncado) si alguna parte no se
+    pudo traducir: nunca se entrega texto a medias sin traducir."""
+    elegidos, total, truncado = [], 0, False
+    for par in parrafos:
+        if total + len(par) + 2 > max_chars:
+            truncado = True
+            break
+        elegidos.append(par)
+        total += len(par) + 2
+    if origen == "es":
+        return "\n\n".join(elegidos), truncado
+    bloques, actual = [], ""
+    for par in elegidos:
+        if actual and len(actual) + len(par) + 2 > 1500:
+            bloques.append(actual)
+            actual = par
+        else:
+            actual = (actual + "\n\n" + par) if actual else par
+    if actual:
+        bloques.append(actual)
+    salida = []
+    for bloque in bloques:
+        texto, ok, _ = trad.traducir_uno(bloque, idioma_origen=origen)
+        if not ok or not texto:
+            return None, truncado
+        salida.append(texto.strip())
+    return "\n\n".join(salida), truncado
+
 
 
 def og_image(url: str) -> str:
@@ -365,6 +544,10 @@ def main():
     ap.add_argument("--no-og", action="store_true", help="No buscar og:image de respaldo")
     ap.add_argument("--max", type=int, default=MAX_TOTAL)
     ap.add_argument("--dias", type=int, default=VENTANA_DIAS)
+    ap.add_argument("--sin-texto-completo", action="store_true",
+                    help="No extraer el texto completo (solo resumen)")
+    ap.add_argument("--max-texto-chars", type=int,
+                    default=MAX_TEXTO_COMPLETO_CHARS)
     args = ap.parse_args()
 
     fuentes = json.loads(FUENTES_JSON.read_text(encoding="utf-8"))
@@ -504,6 +687,71 @@ def main():
     # "[DA]"/"[HR]"/"[ID]" ni se inventa traducción) y se recorta a --max.
     descartadas_sin_traducir = [it for it in items if it["idioma"] != "es"]
     items = [it for it in items if it["idioma"] == "es"][:args.max]
+
+    # Fase 7: texto completo de la noticia para el PDF. Se extrae en
+    # paralelo solo de las 150 finales (no de las candidatas) y se
+    # traduce en serie con la misma cadena (gtx -> NLLB -> Argos),
+    # con tope de caracteres y presupuesto de tiempo.
+    tc_inicio = time.time()
+    tc_motivos = collections.Counter()
+    if args.sin_texto_completo:
+        for it in items:
+            it.update(texto_completo_es="", texto_completo_disponible=False,
+                      texto_completo_palabras=0, texto_completo_truncado=False,
+                      autor="", imagenes_articulo=[],
+                      extraccion={"metodo": "", "motivo": "desactivado",
+                                  "http_status": None, "palabras_original": 0})
+            tc_motivos["desactivado"] += 1
+    else:
+        with ThreadPoolExecutor(max_workers=12) as ex:
+            futuros = {ex.submit(extraer_texto_completo, it["link"]): it
+                       for it in items}
+            for fut in as_completed(futuros):
+                it = futuros[fut]
+                try:
+                    it["_extraccion"] = fut.result()
+                except Exception as e:
+                    it["_extraccion"] = {"parrafos": [], "autor": "",
+                        "fecha_articulo": "", "imagenes": [], "metodo": "",
+                        "motivo": f"error:{type(e).__name__}",
+                        "http_status": None}
+        for n, it in enumerate(items, 1):
+            ext = it.pop("_extraccion")
+            palabras_orig = _palabras(ext["parrafos"])
+            it["autor"] = ext.get("autor", "")
+            it["imagenes_articulo"] = ext.get("imagenes", [])[:6]
+            it["extraccion"] = {"metodo": ext.get("metodo", ""),
+                                "motivo": ext.get("motivo", ""),
+                                "http_status": ext.get("http_status"),
+                                "palabras_original": palabras_orig,
+                                "fecha_articulo": ext.get("fecha_articulo", "")}
+            it["texto_completo_es"] = ""
+            it["texto_completo_disponible"] = False
+            it["texto_completo_palabras"] = 0
+            it["texto_completo_truncado"] = False
+            if not ext["parrafos"]:
+                tc_motivos[it["extraccion"]["motivo"] or "sin_texto"] += 1
+                continue
+            if time.time() - tc_inicio > TC_DEADLINE_MIN * 60:
+                it["extraccion"]["motivo"] = "tiempo"
+                tc_motivos["tiempo"] += 1
+                continue
+            texto_es, truncado = traducir_parrafos(
+                trad, ext["parrafos"], it["idioma_original"],
+                max_chars=args.max_texto_chars)
+            if texto_es:
+                it["texto_completo_es"] = texto_es
+                it["texto_completo_disponible"] = True
+                it["texto_completo_palabras"] = len(texto_es.split())
+                it["texto_completo_truncado"] = truncado
+                tc_motivos["ok"] += 1
+            else:
+                it["extraccion"]["motivo"] = "traduccion_fallida"
+                tc_motivos["traduccion_fallida"] += 1
+            if n % 25 == 0:
+                print(f"  [texto completo] {n}/{len(items)} "
+                      f"({time.time() - tc_inicio:.0f}s)", file=sys.stderr)
+    tc_segundos = round(time.time() - tc_inicio, 1)
     for it in items:
         it.pop("_ts", None)
         it.pop("_idioma_fuente", None)
@@ -527,6 +775,14 @@ def main():
         "rango_fechas": f"{items[-1]['fecha']} a {items[0]['fecha']}" if items else "",
         "por_area": {a: sum(1 for it in items if it["area"] == a)
                      for a in sorted({it["area"] for it in items})},
+        "con_texto_completo": sum(1 for it in items if it.get("texto_completo_disponible")),
+        "solo_resumen": sum(1 for it in items if not it.get("texto_completo_disponible")),
+        "texto_completo_motivos": dict(tc_motivos),
+        "texto_completo_palabras_promedio": round(
+            sum(it.get("texto_completo_palabras", 0) for it in items)
+            / max(1, sum(1 for it in items if it.get("texto_completo_disponible")))),
+        "texto_completo_truncadas": sum(1 for it in items if it.get("texto_completo_truncado")),
+        "texto_completo_segundos": tc_segundos,
     }
     REPORTE.write_text(json.dumps(reporte, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps(reporte, ensure_ascii=False, indent=2))
