@@ -191,6 +191,13 @@ async function guardarPDF(id){
     escribir('Fuente: ' + (n.fuente || n.procedencia || '') + (n.pais ? ' · ' + n.pais : ''), 11, 'bold', 6);
     escribir('Fecha: ' + (n.fecha_texto || n.fecha || ''), 11, 'normal', 6);
     escribir('Enlace original: ' + (n.link || ''), 10, 'normal', 6);
+    // Números de página al pie de cada hoja: Página X de Y
+    const totalPaginas = doc.getNumberOfPages();
+    for(let p = 1; p <= totalPaginas; p++){
+      doc.setPage(p);
+      doc.setFont('helvetica', 'normal'); doc.setFontSize(10);
+      doc.text('Página ' + p + ' de ' + totalPaginas, 105, 290, {align: 'center'});
+    }
     doc.save(nombreArchivo(n));
   }catch(e){
     // Respaldo sin CDN: ventana limpia de impresión -> Guardar como PDF
