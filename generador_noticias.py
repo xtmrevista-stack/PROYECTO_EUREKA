@@ -632,8 +632,19 @@ def main():
     # Selección equilibrada: ronda por (idioma de fuente, país, área) para
     # mezclar países e idiomas, no solo lo más nuevo en inglés. Fase 4:
     # ya no hay fuentes de noticias generales en fuentes.json.
+    # Renovación cada 8 horas: las noticias de la edición anterior pasan
+    # al final de su grupo, para que cada corrida traiga noticias nuevas
+    # y solo repita si no hay suficientes nuevas.
+    enlaces_anteriores = set()
+    try:
+        if SALIDA.exists():
+            for _n in json.loads(SALIDA.read_text(encoding="utf-8")):
+                if _n.get("link"):
+                    enlaces_anteriores.add(_n["link"])
+    except Exception:
+        enlaces_anteriores = set()
     def _prioridad(it):
-        return 0
+        return 1 if it.get("link") in enlaces_anteriores else 0
     grupos = collections.defaultdict(list)
     for it in items:
         grupos[(it.get("_idioma_fuente") or "und", it.get("pais"), it["area"])].append(it)
