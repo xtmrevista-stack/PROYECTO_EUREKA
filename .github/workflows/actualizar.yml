@@ -1,14 +1,14 @@
-# Proyecto Eureka v2 — Actualización diaria de noticias
-# Reemplaza al workflow v1 (cada 6 h, con googletrans + spacy, parado desde
-# el 26 may 2026). Corre una vez al día a las 07:00 hora de México
-# (13:00 UTC en horario estándar CST, UTC-6; en horario de verano CDT,
-# UTC-5, son las 12:00 UTC — la diferencia de una hora es aceptable para
-# un resumen diario) y regenera noticias.json solo si cambió.
+# Proyecto Eureka — Actualización cada 8 horas
+# 07:00, 15:00 y 23:00 hora de México. Cada corrida trae noticias
+# nuevas, mezcladas por área, país e idioma, sin repetir la edición
+# anterior salvo que no haya suficientes nuevas.
 name: Actualización diaria Eureka
 
 on:
   schedule:
     - cron: '0 13 * * *'   # 07:00 America/Mexico_City (CST)
+    - cron: '0 21 * * *'   # 15:00 America/Mexico_City (CST)
+    - cron: '0 5 * * *'    # 23:00 America/Mexico_City (CST)
   workflow_dispatch:       # también se puede lanzar a mano
 
 permissions:
