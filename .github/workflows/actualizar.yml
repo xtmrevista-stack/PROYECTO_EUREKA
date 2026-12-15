@@ -1,18 +1,21 @@
-# Proyecto Eureka — Actualización cada 8 horas
-# 07:00, 15:00 y 23:00 hora de México. Cada corrida trae noticias
-# nuevas, mezcladas por área, país e idioma, sin repetir la edición
-# anterior salvo que no haya suficientes nuevas.
+# Proyecto Eureka — Renovación cada 8 horas, a prueba de retrasos
+# GitHub intenta cada hora a y 17 minutos. Si las noticias tienen
+# menos de 6 horas, sale en segundos sin hacer nada. Si ya pasaron
+# más de 6 horas, genera edición nueva. Así la página cambia cada
+# 8 horas aunque GitHub retrase o se salte una corrida.
 name: Actualización diaria Eureka
 
 on:
   schedule:
-    - cron: '0 13 * * *'   # 07:00 America/Mexico_City (CST)
-    - cron: '0 21 * * *'   # 15:00 America/Mexico_City (CST)
-    - cron: '0 5 * * *'    # 23:00 America/Mexico_City (CST)
-  workflow_dispatch:       # también se puede lanzar a mano
+    - cron: '17 * * * *'   # cada hora, a y 17 minutos
+  workflow_dispatch:        # también se puede lanzar a mano
 
 permissions:
   contents: write
+
+concurrency:
+  group: eureka-actualizar
+  cancel-in-progress: false
 
 jobs:
   actualizar:
@@ -20,13 +23,37 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Revisar si ya toca renovar
+        id: chequeo
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "seguir=true" >> "$GITHUB_OUTPUT"
+            echo "Corrida a mano: se genera edición nueva."
+            exit 0
+          fi
+          ULTIMO=$(git log -1 --format=%ct -- noticias.json)
+          AHORA=$(date +%s)
+          EDAD=$((AHORA - ULTIMO))
+          echo "Edad de las noticias: $EDAD segundos"
+          if [ "$EDAD" -lt 21600 ]; then
+            echo "seguir=false" >> "$GITHUB_OUTPUT"
+            echo "Todavía no toca. Salgo sin hacer nada."
+          else
+            echo "seguir=true" >> "$GITHUB_OUTPUT"
+            echo "Ya toca renovar."
+          fi
       - name: Configurar Python
+        if: steps.chequeo.outputs.seguir == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Instalar dependencias ligeras
+        if: steps.chequeo.outputs.seguir == 'true'
         run: pip install feedparser requests beautifulsoup4 trafilatura readability-lxml
       - uses: actions/cache@v4
+        if: steps.chequeo.outputs.seguir == 'true'
         with:
           path: |
             ~/.cache/pip
@@ -35,6 +62,7 @@ jobs:
             ~/.cache/huggingface
           key: argos-nllb-v2
       - name: Instalar Argos Translate (traducción offline, sin cuota ni clave)
+        if: steps.chequeo.outputs.seguir == 'true'
         run: |
           pip install --no-deps argostranslate ctranslate2 sentencepiece minisbd onnxruntime filelock numpy
           pip install huggingface_hub
@@ -50,6 +78,7 @@ jobs:
               package.install_from_path(pkg.download())
           EOF
       - name: Descargar NLLB-200 distilled 600M CT2 int8 (offline, ~620 MB, queda en caché)
+        if: steps.chequeo.outputs.seguir == 'true'
         run: |
           python3 - <<'EOF'
           from huggingface_hub import hf_hub_download, snapshot_download
@@ -57,6 +86,7 @@ jobs:
           hf_hub_download("facebook/nllb-200-distilled-600M", "sentencepiece.bpe.model")
           EOF
       - name: Generar noticias
+        if: steps.chequeo.outputs.seguir == 'true'
         env:
           AZURE_TRANSLATOR_KEY: ${{ secrets.AZURE_TRANSLATOR_KEY }}
           AZURE_TRANSLATOR_REGION: ${{ secrets.AZURE_TRANSLATOR_REGION }}
@@ -64,6 +94,7 @@ jobs:
           GOOGLE_TRANSLATE_API_KEY: ${{ secrets.GOOGLE_TRANSLATE_API_KEY }}
         run: python3 generador_noticias_v2.py --max 150
       - name: Publicar cambios solo si hay noticias nuevas
+        if: steps.chequeo.outputs.seguir == 'true'
         run: |
           git config user.name "Eureka-Bot"
           git config user.email "bot@eureka.com"
