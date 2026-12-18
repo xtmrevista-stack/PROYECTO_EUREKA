@@ -717,7 +717,17 @@ def main():
         resto = sorted((it for it in items if it["link"] not in ya),
                        key=lambda x: (_nivel(x), _prioridad(x), -x["_ts"]))
         seleccion.extend(resto[:total_candidatas - len(seleccion)])
-    items = seleccion
+    # Mezclar los niveles en proporcion a su cuota, para que el recorte
+    # final a 150 conserve 60/25/10/5 y no deje fuera sociales y artes.
+    por_nivel = collections.defaultdict(list)
+    for it in seleccion:
+        por_nivel[_nivel(it)].append(it)
+    mezcladas = []
+    while any(por_nivel.values()):
+        for nivel in (1, 1, 1, 1, 1, 1, 2, 2, 3, 4):
+            if por_nivel[nivel]:
+                mezcladas.append(por_nivel[nivel].pop(0))
+    items = mezcladas
 
     # og:image de respaldo solo para las seleccionadas sin imagen (máx. 60).
     if not args.no_og:
