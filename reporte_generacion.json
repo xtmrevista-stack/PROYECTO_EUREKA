@@ -1,13 +1,18 @@
 {
-  "generado": "2026-12-18 00:34 UTC",
+  "generado": "2026-12-18 13:51 UTC",
   "fuentes_totales": 691,
-  "fuentes_con_entradas": 656,
-  "fuentes_vacias": [],
+  "fuentes_con_entradas": 657,
+  "fuentes_vacias": [
+    {
+      "fuente": "WEIGHTS AND BIASES BLOG",
+      "url": "https://wandb.ai/fully-connected/rss.xml"
+    }
+  ],
   "fuentes_error": [
     {
       "fuente": "UNIVERSITAET LEIPZIG",
       "url": "https://www.uni-leipzig.de/feed/",
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "error": "404 Client Error: Not Found for url: https://www.uni-leipzig.de/feed"
     },
     {
       "fuente": "ANID CHILE",
@@ -30,11 +35,6 @@
       "error": "403 Client Error: Forbidden for url: https://www.tri.global/rss.xml"
     },
     {
-      "fuente": "HELSINGIN YLIOPISTO",
-      "url": "https://www.helsinki.fi/fi/rss.xml",
-      "error": "404 Client Error: Not Found for url: https://www.helsinki.fi/fi/rss.xml"
-    },
-    {
       "fuente": "CLIMATE HOME NEWS",
       "url": "https://www.climatechangenews.com/feed/",
       "error": "403 Client Error: Forbidden for url: https://www.climatechangenews.com/feed/"
@@ -45,9 +45,14 @@
       "error": "403 Client Error: Forbidden for url: https://www.mdpi.com/rss"
     },
     {
-      "fuente": "TELEX TUDOMANY",
-      "url": "https://telex.hu/rss/tudomany",
-      "error": "403 Client Error: Forbidden for url: https://telex.hu/rss/tudomany"
+      "fuente": "HELSINGIN YLIOPISTO",
+      "url": "https://www.helsinki.fi/fi/rss.xml",
+      "error": "404 Client Error: Not Found for url: https://www.helsinki.fi/fi/rss.xml"
+    },
+    {
+      "fuente": "APA FILOSOFÍA BLOG",
+      "url": "https://blog.apaonline.org/feed/",
+      "error": "429 Client Error: Too Many Requests for url: https://blog.apaonline.org/feed/"
     },
     {
       "fuente": "ARXIV CS.LG",
@@ -55,29 +60,14 @@
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/cs.LG"
     },
     {
+      "fuente": "ARXIV FÍSICA CUÁNTICA",
+      "url": "https://arxiv.org/rss/quant-ph",
+      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/quant-ph"
+    },
+    {
       "fuente": "ARXIV Q-BIO",
       "url": "https://arxiv.org/rss/q-bio",
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/q-bio"
-    },
-    {
-      "fuente": "PIB INDIA CIENCIA",
-      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
-      "error": "403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"
-    },
-    {
-      "fuente": "CBC HEALTH",
-      "url": "https://www.cbc.ca/cmlink/rss-health",
-      "error": "HTTPSConnectionPool(host='www.cbc.ca', port=443): Read timed out. (read timeout=12)"
-    },
-    {
-      "fuente": "UFSC",
-      "url": "https://noticias.ufsc.br/feed/",
-      "error": "HTTPSConnectionPool(host='noticias.ufsc.br', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='noticias.ufsc.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-    },
-    {
-      "fuente": "CBC TECHNOLOGY",
-      "url": "https://www.cbc.ca/cmlink/rss-technology",
-      "error": "HTTPSConnectionPool(host='www.cbc.ca', port=443): Read timed out. (read timeout=12)"
     },
     {
       "fuente": "COLUMBIA JOURNALISM REVIEW",
@@ -85,14 +75,29 @@
       "error": "403 Client Error: Forbidden for url: https://www.cjr.org/feed"
     },
     {
-      "fuente": "U. HAWAII",
-      "url": "https://www.hawaii.edu/news/feed/",
-      "error": "HTTPSConnectionPool(host='www.hawaii.edu', port=443): Max retries exceeded with url: /news/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hawaii.edu', port=443) at 0x7f1b24517500>, 'Connection to www.hawaii.edu timed out. (connect timeout=12)'))"
+      "fuente": "PIB INDIA CIENCIA",
+      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+      "error": "403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"
     },
     {
-      "fuente": "CSIC",
-      "url": "https://www.csic.es/es/rss.xml",
-      "error": "HTTPSConnectionPool(host='www.csic.es', port=443): Max retries exceeded with url: /es/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.csic.es', port=443) at 0x7f1b2439ba70>, 'Connection to www.csic.es timed out. (connect timeout=12)'))"
+      "fuente": "CSIRO BLOG ECOS",
+      "url": "https://ecos.csiro.au/feed/",
+      "error": "HTTPSConnectionPool(host='ecos.csiro.au', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "fuente": "CBC TECHNOLOGY",
+      "url": "https://www.cbc.ca/cmlink/rss-technology",
+      "error": "HTTPSConnectionPool(host='www.cbc.ca', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "fuente": "SOFIA UNIVERSITY",
+      "url": "https://www.uni-sofia.bg/index.php/bul/rss/feed/my_feed",
+      "error": "HTTPSConnectionPool(host='www.uni-sofia.bg', port=443): Max retries exceeded with url: /index.php/bul/rss/feed/my_feed (Caused by NewConnectionError(\"HTTPSConnection(host='www.uni-sofia.bg', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+    },
+    {
+      "fuente": "CBC HEALTH",
+      "url": "https://www.cbc.ca/cmlink/rss-health",
+      "error": "HTTPSConnectionPool(host='www.cbc.ca', port=443): Read timed out. (read timeout=12)"
     },
     {
       "fuente": "ROYAL IRISH ACADEMY",
@@ -100,14 +105,9 @@
       "error": "403 Client Error: Forbidden for url: https://www.ria.ie/feed/"
     },
     {
-      "fuente": "BIORXIV",
-      "url": "https://connect.biorxiv.org/biorxiv_xml.php?subject=all",
-      "error": "HTTPSConnectionPool(host='connect.biorxiv.org', port=443): Read timed out. (read timeout=12)"
-    },
-    {
-      "fuente": "CNR ITALIA",
-      "url": "https://www.cnr.it/news/rss",
-      "error": "HTTPSConnectionPool(host='www.cnr.it', port=443): Max retries exceeded with url: /news/rss (Caused by SSLError(SSLError(1, '[SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)')))"
+      "fuente": "CSIC",
+      "url": "https://www.csic.es/es/rss.xml",
+      "error": "HTTPSConnectionPool(host='www.csic.es', port=443): Max retries exceeded with url: /es/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.csic.es', port=443) at 0x76713bbffb90>, 'Connection to www.csic.es timed out. (connect timeout=12)'))"
     },
     {
       "fuente": "NEC PRESS",
@@ -115,19 +115,14 @@
       "error": "403 Client Error: Forbidden for url: https://www.nec.com/en/press/rss.xml"
     },
     {
-      "fuente": "UNIVERSITY OF ICELAND",
-      "url": "https://www.hi.is/rss.xml",
-      "error": "500 Server Error: 500 Service unavailable (with message) for url: https://hi.is/rss.xml"
-    },
-    {
       "fuente": "CIMAT",
       "url": "https://www.cimat.mx/feed/",
       "error": "403 Client Error: Forbidden for url: https://www.cimat.mx/feed/"
     },
     {
-      "fuente": "PURDUE NEWS",
-      "url": "https://www.purdue.edu/newsroom/feed/",
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "fuente": "UNIVERSITY OF ICELAND",
+      "url": "https://www.hi.is/rss.xml",
+      "error": "500 Server Error: 500 Service unavailable (with message) for url: https://hi.is/rss.xml"
     },
     {
       "fuente": "UNIVERSIDADE DE LISBOA",
@@ -135,24 +130,19 @@
       "error": "500 Server Error: 500 Service unavailable (with message) for url: https://www.ulisboa.pt/rss.xml"
     },
     {
-      "fuente": "TECH XPLORE",
-      "url": "https://techxplore.com/rss-feed/",
-      "error": "HTTPSConnectionPool(host='techxplore.com', port=443): Max retries exceeded with url: /rss-feed/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))"
-    },
-    {
       "fuente": "U. ESTATAL DE NOVOSIBIRSK RSS",
       "url": "https://nsu.ru/n/media/news/rss/",
       "error": "403 Client Error: Forbidden for url: https://nsu.ru/n/media/news/rss/"
     },
     {
-      "fuente": "U. ORLEANS",
-      "url": "https://www.univ-orleans.fr/rss.xml",
-      "error": "HTTPSConnectionPool(host='www.univ-orleans.fr', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
+      "fuente": "NKUA ATHENS",
+      "url": "https://www.uoa.gr/?type=9821",
+      "error": "HTTPSConnectionPool(host='www.uoa.gr', port=443): Read timed out. (read timeout=12)"
     },
     {
-      "fuente": "UNIVERSITÉ DE BOURGOGNE",
-      "url": "https://www.ube.fr/feed/",
-      "error": "403 Client Error: Forbidden for url: https://www.ube.fr/feed/"
+      "fuente": "DARTMOUTH COLLEGE",
+      "url": "https://home.dartmouth.edu/rss.xml",
+      "error": "403 Client Error: Forbidden for url: https://home.dartmouth.edu/rss.xml"
     },
     {
       "fuente": "ATENEO DE MANILA UNIVERSITY NEWS RSS",
@@ -165,84 +155,85 @@
       "error": "403 Client Error: Forbidden for url: https://www.srmist.edu.in/feed/"
     },
     {
-      "fuente": "NARESUAN UNIVERSITY NEWS RSS",
-      "url": "https://www.nu.ac.th/?feed=rss2",
-      "error": "HTTPSConnectionPool(host='www.nu.ac.th', port=443): Max retries exceeded with url: /?feed=rss2 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
+      "fuente": "UNAM INSTITUTO DE QUIMICA",
+      "url": "https://iquimica.unam.mx/feed",
+      "error": "HTTPSConnectionPool(host='iquimica.unam.mx', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='iquimica.unam.mx', port=443) at 0x767128464500>, 'Connection to iquimica.unam.mx timed out. (connect timeout=12)'))"
     },
     {
-      "fuente": "UNIVERSITY OF SRI JAYEWARDENEPURA NEWS RSS",
-      "url": "https://www.sjp.ac.lk/feed/",
-      "error": "500 Server Error: Internal Server Error for url: https://www.sjp.ac.lk/feed/"
+      "fuente": "AHMADU BELLO U.",
+      "url": "https://abu.edu.ng/feed/",
+      "error": "HTTPSConnectionPool(host='abu.edu.ng', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='abu.edu.ng', port=443) at 0x7671286ab350>, 'Connection to abu.edu.ng timed out. (connect timeout=12)'))"
     },
     {
-      "fuente": "UNIVERSIDADE DO ESTADO DO RIO DE JANEIRO",
-      "url": "https://www.uerj.br/feed/?post_type=noticia",
-      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      "fuente": "UNIVERSITÄT KLAGENFURT",
+      "url": "https://www.aau.at/feed/",
+      "error": "HTTPSConnectionPool(host='www.aau.at', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.aau.at', port=443) at 0x7670f843a390>, 'Connection to www.aau.at timed out. (connect timeout=12)'))"
+    },
+    {
+      "fuente": "CONACYT PARAGUAY [RSS portada]",
+      "url": "https://www.conacyt.gov.py/rss.xml",
+      "error": "HTTPSConnectionPool(host='www.conacyt.gov.py', port=443): Read timed out. (read timeout=12)"
     }
   ],
   "entradas": 150,
-  "con_imagen": 137,
+  "con_imagen": 143,
   "en_espanol": 150,
   "sin_traducir": 0,
   "descartadas_sin_traducir": 0,
   "en_ingles_marcado": 0,
   "por_idioma_original": {
-    "bg": 2,
-    "cs": 1,
-    "da": 1,
-    "de": 6,
-    "en": 84,
-    "es": 23,
-    "fi": 2,
-    "fr": 3,
-    "hi": 2,
-    "it": 2,
-    "ja": 2,
-    "nl": 3,
-    "pl": 1,
-    "pt": 5,
-    "ro": 4,
-    "ru": 3,
+    "cs": 3,
+    "da": 2,
+    "de": 4,
+    "en": 80,
+    "es": 16,
+    "fi": 1,
+    "fr": 2,
+    "hu": 3,
+    "it": 3,
+    "ja": 3,
+    "nb": 2,
+    "nl": 4,
+    "pl": 2,
+    "pt": 7,
+    "ro": 3,
+    "ru": 5,
     "sk": 1,
-    "sv": 1,
-    "th": 1,
-    "tr": 1,
-    "zh": 2
+    "th": 3,
+    "tr": 2,
+    "zh": 4
   },
-  "rango_fechas": "2026-12-17 a 2026-12-18",
+  "rango_fechas": "2026-12-18 a 2026-12-18",
   "por_area": {
-    "ANTROPOLOGÍA": 1,
-    "ARQUITECTURA": 4,
-    "ARTES PLÁSTICAS": 5,
-    "BIOLOGÍA": 11,
+    "BIOLOGÍA": 10,
     "BIOTECNOLOGÍA": 3,
-    "CIENCIA": 29,
-    "CIENCIAS SOCIALES": 2,
-    "CLIMA": 7,
-    "COMUNICACIÓN": 4,
-    "ENERGÍA": 4,
-    "ESPACIO": 21,
-    "FILOSOFÍA": 1,
-    "FÍSICA": 5,
+    "CIENCIA": 38,
+    "CLIMA": 8,
+    "ENERGÍA": 5,
+    "ESPACIO": 24,
+    "FÍSICA": 7,
     "IA": 2,
-    "INTELIGENCIA ARTIFICIAL": 12,
-    "MATEMÁTICAS": 2,
-    "NEUROCIENCIA": 1,
-    "PSICOLOGÍA": 2,
-    "QUÍMICA": 7,
-    "SALUD": 12,
-    "TECNOLOGÍA": 15
+    "INTELIGENCIA ARTIFICIAL": 10,
+    "MATEMÁTICAS": 1,
+    "NEUROCIENCIA": 3,
+    "PSICOLOGÍA": 1,
+    "QUÍMICA": 3,
+    "SALUD": 10,
+    "TECNOLOGÍA": 25
   },
-  "con_texto_completo": 129,
-  "solo_resumen": 21,
+  "con_texto_completo": 120,
+  "solo_resumen": 30,
   "texto_completo_motivos": {
-    "texto_corto_o_bloqueo": 10,
-    "ok": 129,
+    "ok": 120,
+    "texto_corto_o_bloqueo": 16,
     "http_403": 8,
-    "error_red:ReadTimeout": 2,
-    "error_red:ConnectionError": 1
+    "http_500": 1,
+    "error_red:ReadTimeout": 1,
+    "http_404": 2,
+    "http_429": 1,
+    "http_401": 1
   },
-  "texto_completo_palabras_promedio": 843,
-  "texto_completo_truncadas": 9,
-  "texto_completo_segundos": 761.9
+  "texto_completo_palabras_promedio": 844,
+  "texto_completo_truncadas": 16,
+  "texto_completo_segundos": 616.8
 }
