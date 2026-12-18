@@ -645,16 +645,50 @@ def main():
         enlaces_anteriores = set()
     def _prioridad(it):
         return 1 if it.get("link") in enlaces_anteriores else 0
-    grupos = collections.defaultdict(list)
-    for it in items:
-        grupos[(it.get("_idioma_fuente") or "und", it.get("pais"), it["area"])].append(it)
-    for g in grupos.values():
-        g.sort(key=lambda x: (_prioridad(x), -x["_ts"]))
-    seleccion, claves = [], sorted(grupos, key=lambda k: -grupos[k][0]["_ts"])
-    while len(seleccion) < int(args.max * 1.4) and any(grupos.values()):
-        for k in list(claves):
-            if grupos[k] and len(seleccion) < int(args.max * 1.4):
-                seleccion.append(grupos[k].pop(0))
+    # Prioridad por temas (orden de XTM, 17 dic 2026):
+    # 1 ciencia y tecnologia, 2 salud, 3 ciencias sociales, 4 bellas artes.
+    # Cuotas de la edicion: 60% / 25% / 10% / 5%. Dentro de cada nivel
+    # se mezcla por idioma, pais y area, sin repetir la edicion anterior.
+    NIVELES = {
+        1: {"CIENCIA","TECNOLOGÍA","INTELIGENCIA ARTIFICIAL","IA","ESPACIO",
+            "FÍSICA","QUÍMICA","MATEMÁTICAS","ENERGÍA","CLIMA","BIOTECNOLOGÍA"},
+        2: {"SALUD","BIOLOGÍA","PSICOLOGÍA","NEUROCIENCIA","PSICOANÁLISIS"},
+        3: {"CIENCIAS SOCIALES","SOCIOLOGÍA","ANTROPOLOGÍA","HISTORIA",
+            "FILOSOFÍA","COMUNICACIÓN","ESTÉTICA"},
+        4: {"ARTES PLÁSTICAS","ARQUITECTURA","LITERATURA"},
+    }
+    def _nivel(it):
+        for n, areas in NIVELES.items():
+            if it["area"] in areas:
+                return n
+        return 3
+    total_candidatas = int(args.max * 1.4)
+    cuotas = {1: int(total_candidatas * 0.60), 2: int(total_candidatas * 0.25),
+              3: int(total_candidatas * 0.10), 4: total_candidatas}
+    cuotas[4] = total_candidatas - cuotas[1] - cuotas[2] - cuotas[3]
+    seleccion = []
+    for nivel in (1, 2, 3, 4):
+        grupos = collections.defaultdict(list)
+        for it in items:
+            if _nivel(it) == nivel:
+                grupos[(it.get("_idioma_fuente") or "und", it.get("pais"), it["area"])].append(it)
+        for g in grupos.values():
+            g.sort(key=lambda x: (_prioridad(x), -x["_ts"]))
+        claves = sorted(grupos, key=lambda k: -grupos[k][0]["_ts"])
+        meta = cuotas[nivel]
+        tomadas = 0
+        while tomadas < meta and any(grupos.values()):
+            for k in list(claves):
+                if grupos[k] and tomadas < meta:
+                    seleccion.append(grupos[k].pop(0))
+                    tomadas += 1
+    # Si un nivel no lleno su cuota, se completa con lo que haya,
+    # en orden de nivel y fecha, sin repetir enlaces.
+    if len(seleccion) < total_candidatas:
+        ya = {it["link"] for it in seleccion}
+        resto = sorted((it for it in items if it["link"] not in ya),
+                       key=lambda x: (_nivel(x), _prioridad(x), -x["_ts"]))
+        seleccion.extend(resto[:total_candidatas - len(seleccion)])
     items = seleccion
 
     # og:image de respaldo solo para las seleccionadas sin imagen (máx. 60).
@@ -696,6 +730,11 @@ def main():
     # Fase 4: ninguna noticia visible sin traducir. Lo que no se pudo
     # traducir al español se descarta de esta corrida (no se marca
     # "[DA]"/"[HR]"/"[ID]" ni se inventa traducción) y se recorta a --max.
+    import re as _re
+    _no_latino = _re.compile(r"[\u3040-\u30ff\u4e00-\u9fff\u0400-\u04ff\u0600-\u06ff\u0590-\u05ff\u0900-\u097f\uac00-\ud7af]")
+    for it in items:
+        if it["idioma"] == "es" and _no_latino.search(it["titulo"]):
+            it["idioma"] = it.get("idioma_original") or "und"
     descartadas_sin_traducir = [it for it in items if it["idioma"] != "es"]
     items = [it for it in items if it["idioma"] == "es"][:args.max]
 
