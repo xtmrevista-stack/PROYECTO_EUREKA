@@ -127,6 +127,7 @@ TERMINOS_CLAVE = [
     "SATÉLITE", "COHETE", "TELESCOPIO", "MEDICINA", "ENSAYO CLÍNICO", "CAMBIO CLIMÁTICO",
     "ARQUITECTURA", "ARTE", "FILOSOFÍA", "ANTROPOLOGÍA", "SOCIOLOGÍA", "COMUNICACIÓN",
     "ESTÉTICA", "MUSEO", "SUBASTA", "BANKSY", "EXPOSICIÓN", "UNIVERSIDAD", "UNAM",
+    "INVENCIONES", "DESCUBRIMIENTOS", "INNOVACIONES", "AVANCES",
 ]
 
 
@@ -398,6 +399,8 @@ TEMAS_EXCLUIDOS = [
 TERMINOS_RELEVANCIA = [
     "investig", "research", "estudio", "study", "científ", "scientist",
     "descubr", "discover", "tecnolog", "technology", "innovac", "innovation",
+    "invenc", "invent", "avance", "breakthrough", "patente", "patent",
+    "prototipo", "prototype", "nuevo método", "new method", "primera vez", "first time",
     "laborator", "experimento", "experiment", "hallazgo", "finding",
     "universidad", "university", "académic", "academic", "revista", "journal",
     "forschung", "wissenschaft", "recherche", "chercheur", "onderzoek",
@@ -448,9 +451,19 @@ def clasificar(texto: str, area_fuente: str) -> str:
     return area_fuente or "CIENCIA"
 
 
+ETIQUETAS_AVANCE = [
+    ("INVENCIONES", ["invenc", "invent", "patente", "patent", "prototipo", "prototype"]),
+    ("DESCUBRIMIENTOS", ["descubr", "discover", "hallazgo", "finding", "entdeckung", "découverte"]),
+    ("INNOVACIONES", ["innovac", "innovation", "avance", "breakthrough", "nuevo método", "new method"]),
+]
+
 def palabras_clave(texto: str, area: str) -> str:
     low = texto.lower()
     kws = []
+    # Etiquetas de avance cientifico y tecnologico (orden de XTM).
+    for etiqueta, raices in ETIQUETAS_AVANCE:
+        if any(r in low for r in raices):
+            kws.append(etiqueta)
     for term in TERMINOS_CLAVE:
         if term.lower() in low and term not in kws:
             kws.append(term)
