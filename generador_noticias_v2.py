@@ -112,7 +112,9 @@ REGLAS_AREA = [
     ("ARTES PLÁSTICAS", ["art exhibition", "exposición de arte", "exhibition", "exposición", "painting", "pintura", "sculpture", "escultura", "museum", "museo", "gallery", "galería de arte", "artist", "artista", "auction", "subasta", "christie", "sotheby", "banksy", "artwork", "obra de arte", "art collection", "colección de arte", "louvre", "smithsonian", "british museum"]),
     ("ANTROPOLOGÍA", ["anthropology", "antropología", "anthropologist", "arqueología", "archaeology", "cultural heritage", "patrimonio cultural"]),
     ("SOCIOLOGÍA", ["sociology", "sociología", "sociologist", "sociólogo", "social inequality", "desigualdad social"]),
-    ("COMUNICACIÓN", ["journalism", "periodismo", "media studies", "comunicación", "newsroom", "redacción", "press freedom", "libertad de prensa"]),
+    ("LINGÜÍSTICA", ["linguistic", "lingüíst", "semiolog", "semiotic", "semiótic", "semántica", "semantics", "gramática", "grammar", "syntax", "sintaxis", "phonolog", "fonolog", "language acquisition", "adquisición del lenguaje"]),
+    ("ARQUEOLOGÍA", ["archaeolog", "arqueolog", "excavation", "excavación", "fossil site", "yacimiento"]),
+    ("COMUNICACIÓN", ["communication studies", "ciencias de la comunicación", "media studies", "estudios de medios", "journalism studies", "investigación en comunicación"]),
     ("ESTÉTICA", ["aesthetics", "estética", "aesthetic theory", "teoría estética"]),
     ("TECNOLOGÍA", ["technology", "tecnología", "robot", "chip", "semiconductor", "software", "computer", "computadora", "internet", "smartphone", "quantum comput"]),
 ]
@@ -380,6 +382,9 @@ TEMAS_EXCLUIDOS = [
     "tyson fury", "anthony joshua", "game awards", "video game awards",
     "stock market", "bolsa de valores", "election campaign", "campaña electoral",
     "celebrity", "celebrities", "farándula", "illegal mining operation",
+    "cinema", "cine", "film festival", "festival de cine", "movie", "película",
+    "box office", "taquilla", "streaming series", "serie de televisión",
+    "tv series", "actor ", "actress", "actriz", "director de cine", "film director",
     "explotación minera ilegal",
     # cine / TV / series / estrenos
     "christmas movie", "película de navidad", "película navideña", "new movie",
@@ -656,8 +661,16 @@ def main():
                     enlaces_anteriores.add(_n["link"])
     except Exception:
         enlaces_anteriores = set()
+    PRESTIGIO = ["HARVARD","YALE","CAMBRIDGE","OXFORD","CALTECH","MIT NEWS",
+                 "PHYS.ORG","SCIENCEALERT","SCIENCE DAILY","NATURE COMMUNICATIONS",
+                 "SCIENTIFIC REPORTS","NASA","ESA ","CERN","CNRS","PRINCETON",
+                 "STANFORD","UNAM","AMERICAN PSYCHOANALYTIC","ANTHROPOLOGY NEWS",
+                 "FRONTIERS","PLOS","ELIFE","SMITHSONIAN"]
     def _prioridad(it):
-        return 1 if it.get("link") in enlaces_anteriores else 0
+        anterior = 1 if it.get("link") in enlaces_anteriores else 0
+        fuente = (it.get("fuente") or "").upper()
+        prestigio = 0 if any(k in fuente for k in PRESTIGIO) else 1
+        return (anterior, prestigio)
     # Prioridad por temas (orden de XTM, 17 dic 2026):
     # 1 ciencia y tecnologia, 2 salud, 3 ciencias sociales, 4 bellas artes.
     # Cuotas de la edicion: 60% / 25% / 10% / 5%. Dentro de cada nivel
@@ -667,7 +680,7 @@ def main():
             "FÍSICA","QUÍMICA","MATEMÁTICAS","ENERGÍA","CLIMA","BIOTECNOLOGÍA"},
         2: {"SALUD","BIOLOGÍA","PSICOLOGÍA","NEUROCIENCIA","PSICOANÁLISIS"},
         3: {"CIENCIAS SOCIALES","SOCIOLOGÍA","ANTROPOLOGÍA","HISTORIA",
-            "FILOSOFÍA","COMUNICACIÓN","ESTÉTICA"},
+            "FILOSOFÍA","COMUNICACIÓN","ESTÉTICA","LINGÜÍSTICA","ARQUEOLOGÍA"},
         4: {"ARTES PLÁSTICAS","ARQUITECTURA","LITERATURA"},
     }
     def _nivel(it):
