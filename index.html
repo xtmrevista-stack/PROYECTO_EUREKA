@@ -36,7 +36,7 @@
   .almacenar .btn-word { color:#0D47A1; }
   .almacenar button:hover { text-decoration:underline; }
   @media print { header,.controles,.meta,#cargando,#fin,footer,.leer,.almacenar{display:none!important} #galeria{grid-template-columns:1fr} .card{box-shadow:none;break-inside:avoid} }
-  .area-tag { display: inline-block; margin: 10px 16px 0; padding: 3px 8px; background: #00E676; border: 2px solid #111; font-size: 11px; font-weight: 900; text-transform: uppercase; }
+  .area-tag { display: block; margin: 10px 16px 0; padding: 6px 10px; background: #00E676; border: 2px solid #111; font-size: 12px; font-weight: 700; }
   #cargando, #fin { text-align: center; padding: 24px; font-weight: 900; text-transform: uppercase; color: #666; }
   #vacio { text-align: center; padding: 40px 20px; font-weight: 700; }
   footer { text-align: center; padding: 24px; font-size: 12px; color: #777; }
@@ -98,9 +98,12 @@ function tarjeta(n){
   const img = n.img
     ? `<img src="${escapeHtml(n.img)}" alt="${escapeHtml(n.fuente || 'EUREKA')}" loading="lazy" onerror="this.outerHTML='<div class=&quot;sin-imagen&quot;>'+this.alt+'</div>'">`
     : `<div class="sin-imagen">${escapeHtml(n.fuente || 'EUREKA')}</div>`;
+  const claves = String(n.palabras_clave || '').split(',').map(s => s.trim())
+    .filter(s => s && s.toUpperCase() !== String(n.area || '').toUpperCase())
+    .map(s => s.toLowerCase().replace(/(^|\s)\S/g, c => c.toUpperCase()));
   return `<article class="card">
-    <div class="keywords">${escapeHtml(n.palabras_clave || n.area || '')}</div>
-    <span class="area-tag">${escapeHtml(n.area || '')}</span>
+    <div class="keywords">ÁREA ACADÉMICA: ${escapeHtml(n.area || '')}</div>
+    <span class="area-tag"><strong>Palabras Clave:</strong> ${escapeHtml(claves.join(', ') || 'Investigación')}</span>
     <h2>${escapeHtml(n.titulo)}</h2>
     ${img}
     <p class="resumen">${escapeHtml(n.resumen)}</p>

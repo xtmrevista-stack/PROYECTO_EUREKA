@@ -129,6 +129,7 @@ TERMINOS_CLAVE = [
     "SATÉLITE", "COHETE", "TELESCOPIO", "MEDICINA", "ENSAYO CLÍNICO", "CAMBIO CLIMÁTICO",
     "ARQUITECTURA", "ARTE", "FILOSOFÍA", "ANTROPOLOGÍA", "SOCIOLOGÍA", "COMUNICACIÓN",
     "ESTÉTICA", "MUSEO", "SUBASTA", "BANKSY", "EXPOSICIÓN", "UNIVERSIDAD", "UNAM",
+    "DOPAMINA", "ENFERMEDAD", "INVESTIGACIÓN", "DESCUBRIMIENTO", "TRATAMIENTO", "TERAPIA",
     "INVENCIONES", "DESCUBRIMIENTOS", "INNOVACIONES", "AVANCES",
 ]
 
@@ -472,8 +473,9 @@ def palabras_clave(texto: str, area: str) -> str:
     for term in TERMINOS_CLAVE:
         if term.lower() in low and term not in kws:
             kws.append(term)
-    if area not in kws:
-        kws.insert(0, area)
+    kws = [k for k in kws if k.upper() != (area or "").upper()]
+    if not kws:
+        kws = ["INVESTIGACIÓN"]
     return ", ".join(kws[:6])
 
 
