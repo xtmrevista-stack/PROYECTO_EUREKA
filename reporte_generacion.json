@@ -1,16 +1,8 @@
 {
-  "generado": "2026-12-20 22:22 UTC",
+  "generado": "2026-12-21 08:52 UTC",
   "fuentes_totales": 691,
-  "fuentes_con_entradas": 628,
+  "fuentes_con_entradas": 650,
   "fuentes_vacias": [
-    {
-      "fuente": "ARXIV CS.LG",
-      "url": "https://arxiv.org/rss/cs.LG"
-    },
-    {
-      "fuente": "ARXIV CS AI",
-      "url": "https://arxiv.org/rss/cs.AI"
-    },
     {
       "fuente": "INDEPENDENT CIENCIA",
       "url": "https://www.independent.co.uk/news/science/rss"
@@ -32,14 +24,14 @@
       "error": "403 Client Error: Forbidden for url: https://anid.cl/feed/"
     },
     {
-      "fuente": "LOS ALAMOS LAB [RSS portada]",
-      "url": "https://www.lanl.gov/rss.xml",
-      "error": "404 Client Error: Not Found for url: https://www.lanl.gov/rss.xml"
-    },
-    {
       "fuente": "NASA JPL",
       "url": "https://www.jpl.nasa.gov/feeds/news",
       "error": "403 Client Error: Forbidden for url: https://www.jpl.nasa.gov/feeds/news"
+    },
+    {
+      "fuente": "LOS ALAMOS LAB [RSS portada]",
+      "url": "https://www.lanl.gov/rss.xml",
+      "error": "404 Client Error: Not Found for url: https://www.lanl.gov/rss.xml"
     },
     {
       "fuente": "TOYOTA RESEARCH INSTITUTE NEWS",
@@ -47,74 +39,9 @@
       "error": "403 Client Error: Forbidden for url: https://www.tri.global/rss.xml"
     },
     {
-      "fuente": "HELSINGIN YLIOPISTO",
-      "url": "https://www.helsinki.fi/fi/rss.xml",
-      "error": "404 Client Error: Not Found for url: https://www.helsinki.fi/fi/rss.xml"
-    },
-    {
       "fuente": "CLIMATE HOME NEWS",
       "url": "https://www.climatechangenews.com/feed/",
       "error": "403 Client Error: Forbidden for url: https://www.climatechangenews.com/feed/"
-    },
-    {
-      "fuente": "FRONTIERS CHEMISTRY",
-      "url": "https://www.frontiersin.org/journals/chemistry/rss",
-      "error": "503 Server Error: Service Unavailable for url: https://www.frontiersin.org/journals/chemistry/rss"
-    },
-    {
-      "fuente": "FRONTIERS COMMUNICATION",
-      "url": "https://www.frontiersin.org/journals/communication/rss",
-      "error": "503 Server Error: Service Unavailable for url: https://www.frontiersin.org/journals/communication/rss"
-    },
-    {
-      "fuente": "FRONTIERS EARTH SCIENCE",
-      "url": "https://www.frontiersin.org/journals/earth-science/rss",
-      "error": "503 Server Error: Service Unavailable for url: https://www.frontiersin.org/journals/earth-science/rss"
-    },
-    {
-      "fuente": "FRONTIERS COMPUTER SCIENCE",
-      "url": "https://www.frontiersin.org/journals/computer-science/rss",
-      "error": "503 Server Error: Service Unavailable for url: https://www.frontiersin.org/journals/computer-science/rss"
-    },
-    {
-      "fuente": "FRONTIERS ENERGY RESEARCH",
-      "url": "https://www.frontiersin.org/journals/energy-research/rss",
-      "error": "503 Server Error: Service Unavailable for url: https://www.frontiersin.org/journals/energy-research/rss"
-    },
-    {
-      "fuente": "FRONTIERS IMMUNOLOGY",
-      "url": "https://www.frontiersin.org/journals/immunology/rss",
-      "error": "503 Server Error: Service Unavailable for url: https://www.frontiersin.org/journals/immunology/rss"
-    },
-    {
-      "fuente": "FRONTIERS MATERIALS",
-      "url": "https://www.frontiersin.org/journals/materials/rss",
-      "error": "503 Server Error: Service Unavailable for url: https://www.frontiersin.org/journals/materials/rss"
-    },
-    {
-      "fuente": "FRONTIERS MARINE SCIENCE",
-      "url": "https://www.frontiersin.org/journals/marine-science/rss",
-      "error": "503 Server Error: Service Unavailable for url: https://www.frontiersin.org/journals/marine-science/rss"
-    },
-    {
-      "fuente": "FRONTIERS MICROBIOLOGY",
-      "url": "https://www.frontiersin.org/journals/microbiology/rss",
-      "error": "503 Server Error: Service Unavailable for url: https://www.frontiersin.org/journals/microbiology/rss"
-    },
-    {
-      "fuente": "FRONTIERS PLANT SCIENCE",
-      "url": "https://www.frontiersin.org/journals/plant-science/rss",
-      "error": "503 Server Error: Service Unavailable for url: https://www.frontiersin.org/journals/plant-science/rss"
-    },
-    {
-      "fuente": "FRONTIERS NUTRITION",
-      "url": "https://www.frontiersin.org/journals/nutrition/rss",
-      "error": "503 Server Error: Service Unavailable for url: https://www.frontiersin.org/journals/nutrition/rss"
-    },
-    {
-      "fuente": "FRONTIERS NEUROLOGY",
-      "url": "https://www.frontiersin.org/journals/neurology/rss",
-      "error": "503 Server Error: Service Unavailable for url: https://www.frontiersin.org/journals/neurology/rss"
     },
     {
       "fuente": "MDPI",
@@ -122,49 +49,9 @@
       "error": "403 Client Error: Forbidden for url: https://www.mdpi.com/rss"
     },
     {
-      "fuente": "FRONTIERS ONCOLOGY",
-      "url": "https://www.frontiersin.org/journals/oncology/rss",
-      "error": "503 Server Error: Service Unavailable for url: https://www.frontiersin.org/journals/oncology/rss"
-    },
-    {
-      "fuente": "FRONTIERS PUBLIC HEALTH",
-      "url": "https://www.frontiersin.org/journals/public-health/rss",
-      "error": "503 Server Error: Service Unavailable for url: https://www.frontiersin.org/journals/public-health/rss"
-    },
-    {
-      "fuente": "FRONTIERS SOCIOLOGY",
-      "url": "https://www.frontiersin.org/journals/sociology/rss",
-      "error": "503 Server Error: Service Unavailable for url: https://www.frontiersin.org/journals/sociology/rss"
-    },
-    {
-      "fuente": "FRONTIERS PSYCHIATRY",
-      "url": "https://www.frontiersin.org/journals/psychiatry/rss",
-      "error": "503 Server Error: Service Unavailable for url: https://www.frontiersin.org/journals/psychiatry/rss"
-    },
-    {
-      "fuente": "TELEX TUDOMANY",
-      "url": "https://telex.hu/rss/tudomany",
-      "error": "403 Client Error: Forbidden for url: https://telex.hu/rss/tudomany"
-    },
-    {
       "fuente": "APA FILOSOFÍA BLOG",
       "url": "https://blog.apaonline.org/feed/",
       "error": "429 Client Error: Too Many Requests for url: https://blog.apaonline.org/feed/"
-    },
-    {
-      "fuente": "ARXIV CS.CL",
-      "url": "https://arxiv.org/rss/cs.CL",
-      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/cs.CL"
-    },
-    {
-      "fuente": "ARXIV FÍSICA CUÁNTICA",
-      "url": "https://arxiv.org/rss/quant-ph",
-      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/quant-ph"
-    },
-    {
-      "fuente": "ARXIV CS.RO",
-      "url": "https://arxiv.org/rss/cs.RO",
-      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/cs.RO"
     },
     {
       "fuente": "ARXIV Q-BIO",
@@ -172,44 +59,29 @@
       "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/q-bio"
     },
     {
+      "fuente": "ARXIV CS.CL",
+      "url": "https://arxiv.org/rss/cs.CL",
+      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/cs.CL"
+    },
+    {
+      "fuente": "ARXIV CS.RO",
+      "url": "https://arxiv.org/rss/cs.RO",
+      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/cs.RO"
+    },
+    {
+      "fuente": "ARXIV CS.LG",
+      "url": "https://arxiv.org/rss/cs.LG",
+      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/cs.LG"
+    },
+    {
+      "fuente": "ARXIV FÍSICA CUÁNTICA",
+      "url": "https://arxiv.org/rss/quant-ph",
+      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/quant-ph"
+    },
+    {
       "fuente": "COLUMBIA JOURNALISM REVIEW",
       "url": "https://www.cjr.org/feed",
       "error": "403 Client Error: Forbidden for url: https://www.cjr.org/feed"
-    },
-    {
-      "fuente": "FRONTIERS AI",
-      "url": "https://www.frontiersin.org/journals/artificial-intelligence/rss",
-      "error": "503 Server Error: Service Unavailable for url: https://www.frontiersin.org/journals/artificial-intelligence/rss"
-    },
-    {
-      "fuente": "FRONTIERS MEDICINE",
-      "url": "https://www.frontiersin.org/journals/medicine/rss",
-      "error": "503 Server Error: Service Unavailable for url: https://www.frontiersin.org/journals/medicine/rss"
-    },
-    {
-      "fuente": "FRONTIERS PHYSICS",
-      "url": "https://www.frontiersin.org/journals/physics/rss",
-      "error": "503 Server Error: Service Unavailable for url: https://www.frontiersin.org/journals/physics/rss"
-    },
-    {
-      "fuente": "FRONTIERS NEUROSCIENCE",
-      "url": "https://www.frontiersin.org/journals/neuroscience/rss",
-      "error": "503 Server Error: Service Unavailable for url: https://www.frontiersin.org/journals/neuroscience/rss"
-    },
-    {
-      "fuente": "FRONTIERS ROBOTICS",
-      "url": "https://www.frontiersin.org/journals/robotics-and-ai/rss",
-      "error": "503 Server Error: Service Unavailable for url: https://www.frontiersin.org/journals/robotics-and-ai/rss"
-    },
-    {
-      "fuente": "FRONTIERS PSYCHOLOGY",
-      "url": "https://www.frontiersin.org/journals/psychology/rss",
-      "error": "503 Server Error: Service Unavailable for url: https://www.frontiersin.org/journals/psychology/rss"
-    },
-    {
-      "fuente": "FRONTIERS PLANETARY",
-      "url": "https://www.frontiersin.org/journals/astronomy-and-space-sciences/rss",
-      "error": "503 Server Error: Service Unavailable for url: https://www.frontiersin.org/journals/astronomy-and-space-sciences/rss"
     },
     {
       "fuente": "PIB INDIA CIENCIA",
@@ -217,9 +89,14 @@
       "error": "403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"
     },
     {
-      "fuente": "CBC TECHNOLOGY",
-      "url": "https://www.cbc.ca/cmlink/rss-technology",
-      "error": "HTTPSConnectionPool(host='www.cbc.ca', port=443): Read timed out. (read timeout=12)"
+      "fuente": "ARXIV CS AI",
+      "url": "https://arxiv.org/rss/cs.AI",
+      "error": "403 Client Error: Forbidden for url: https://export.arxiv.org/rss/cs.AI"
+    },
+    {
+      "fuente": "UFSC",
+      "url": "https://noticias.ufsc.br/feed/",
+      "error": "HTTPSConnectionPool(host='noticias.ufsc.br', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='noticias.ufsc.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
       "fuente": "CBC HEALTH",
@@ -227,14 +104,9 @@
       "error": "HTTPSConnectionPool(host='www.cbc.ca', port=443): Read timed out. (read timeout=12)"
     },
     {
-      "fuente": "U. HAWAII",
-      "url": "https://www.hawaii.edu/news/feed/",
-      "error": "HTTPSConnectionPool(host='www.hawaii.edu', port=443): Max retries exceeded with url: /news/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hawaii.edu', port=443) at 0x7fb708476a80>, 'Connection to www.hawaii.edu timed out. (connect timeout=12)'))"
-    },
-    {
-      "fuente": "CSIC",
-      "url": "https://www.csic.es/es/rss.xml",
-      "error": "HTTPSConnectionPool(host='www.csic.es', port=443): Max retries exceeded with url: /es/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.csic.es', port=443) at 0x7fb708765940>, 'Connection to www.csic.es timed out. (connect timeout=12)'))"
+      "fuente": "CBC TECHNOLOGY",
+      "url": "https://www.cbc.ca/cmlink/rss-technology",
+      "error": "HTTPSConnectionPool(host='www.cbc.ca', port=443): Read timed out. (read timeout=12)"
     },
     {
       "fuente": "ROYAL IRISH ACADEMY",
@@ -242,9 +114,9 @@
       "error": "403 Client Error: Forbidden for url: https://www.ria.ie/feed/"
     },
     {
-      "fuente": "CNR ITALIA",
-      "url": "https://www.cnr.it/news/rss",
-      "error": "HTTPSConnectionPool(host='www.cnr.it', port=443): Max retries exceeded with url: /news/rss (Caused by SSLError(SSLError(1, '[SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)')))"
+      "fuente": "HELSINGIN YLIOPISTO",
+      "url": "https://www.helsinki.fi/fi/rss.xml",
+      "error": "404 Client Error: Not Found for url: https://www.helsinki.fi/fi/rss.xml"
     },
     {
       "fuente": "NEC PRESS",
@@ -252,9 +124,19 @@
       "error": "403 Client Error: Forbidden for url: https://www.nec.com/en/press/rss.xml"
     },
     {
+      "fuente": "JAXA GLOBAL FEED RSS (press.rdf)",
+      "url": "https://global.jaxa.jp/rss/press.rdf",
+      "error": "403 Client Error: Forbidden for url: https://global.jaxa.jp/rss/press.rdf"
+    },
+    {
       "fuente": "CIMAT",
       "url": "https://www.cimat.mx/feed/",
       "error": "403 Client Error: Forbidden for url: https://www.cimat.mx/feed/"
+    },
+    {
+      "fuente": "CSIC",
+      "url": "https://www.csic.es/es/rss.xml",
+      "error": "HTTPSConnectionPool(host='www.csic.es', port=443): Max retries exceeded with url: /es/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.csic.es', port=443) at 0x7fcd84e1d700>, 'Connection to www.csic.es timed out. (connect timeout=12)'))"
     },
     {
       "fuente": "UNIVERSITY OF ICELAND",
@@ -272,6 +154,16 @@
       "error": "403 Client Error: Forbidden for url: https://nsu.ru/n/media/news/rss/"
     },
     {
+      "fuente": "IOWA STATE",
+      "url": "https://www.news.iastate.edu/rss.xml",
+      "error": "502 Server Error: Bad Gateway for url: https://www.news.iastate.edu/rss.xml"
+    },
+    {
+      "fuente": "NKUA ATHENS",
+      "url": "https://www.uoa.gr/?type=9821",
+      "error": "HTTPSConnectionPool(host='www.uoa.gr', port=443): Read timed out. (read timeout=12)"
+    },
+    {
       "fuente": "DARTMOUTH COLLEGE",
       "url": "https://home.dartmouth.edu/rss.xml",
       "error": "403 Client Error: Forbidden for url: https://home.dartmouth.edu/rss.xml"
@@ -282,6 +174,16 @@
       "error": "403 Client Error: Forbidden for url: https://www.ateneo.edu/rss.xml"
     },
     {
+      "fuente": "SISSA TRIESTE",
+      "url": "https://www.sissa.it/rss.xml",
+      "error": "HTTPSConnectionPool(host='www.sissa.it', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "fuente": "IPB UNIVERSITY NEWS RSS",
+      "url": "https://www.ipb.ac.id/en/feed/",
+      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    },
+    {
       "fuente": "SRM INSTITUTE OF SCIENCE AND TECHNOLOGY NEWS RSS",
       "url": "https://www.srmist.edu.in/feed/",
       "error": "403 Client Error: Forbidden for url: https://www.srmist.edu.in/feed/"
@@ -289,7 +191,7 @@
     {
       "fuente": "AHMADU BELLO U.",
       "url": "https://abu.edu.ng/feed/",
-      "error": "HTTPSConnectionPool(host='abu.edu.ng', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='abu.edu.ng', port=443) at 0x7fb6f0f11e80>, 'Connection to abu.edu.ng timed out. (connect timeout=12)'))"
+      "error": "HTTPSConnectionPool(host='abu.edu.ng', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='abu.edu.ng', port=443) at 0x7fcd50c94560>, 'Connection to abu.edu.ng timed out. (connect timeout=12)'))"
     },
     {
       "fuente": "MASINDE MULIRO UNIVERSITY NEWS RSS",
@@ -297,95 +199,82 @@
       "error": "503 Server Error: Service Unavailable for url: https://mmust.ac.ke/feed/"
     },
     {
-      "fuente": "UNIVERSITÄT KLAGENFURT",
-      "url": "https://www.aau.at/feed/",
-      "error": "HTTPSConnectionPool(host='www.aau.at', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.aau.at', port=443) at 0x7fb6f09928a0>, 'Connection to www.aau.at timed out. (connect timeout=12)'))"
+      "fuente": "UNIVERSIDADE DO ESTADO DO RIO DE JANEIRO",
+      "url": "https://www.uerj.br/feed/?post_type=noticia",
+      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
     {
-      "fuente": "UNIVERSITÄT WUPPERTAL",
-      "url": "https://www.uni-wuppertal.de/de/rss.xml",
-      "error": "HTTPSConnectionPool(host='www.uni-wuppertal.de', port=443): Read timed out. (read timeout=12)"
-    },
-    {
-      "fuente": "SILESIAN UNIVERSITY OF TECHNOLOGY",
-      "url": "https://www.polsl.pl/feed/",
-      "error": "HTTPSConnectionPool(host='www.polsl.pl', port=443): Read timed out. (read timeout=12)"
-    },
-    {
-      "fuente": "IPB UNIVERSITY NEWS RSS",
-      "url": "https://www.ipb.ac.id/en/feed/",
-      "error": "HTTPSConnectionPool(host='www.ipb.ac.id', port=443): Max retries exceeded with url: /en/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ipb.ac.id', port=443) at 0x7fb6c04ec7d0>, 'Connection to www.ipb.ac.id timed out. (connect timeout=12)'))"
+      "fuente": "UNIVERSITÉ D'ARTOIS",
+      "url": "https://www.univ-artois.fr/news/rss.xml",
+      "error": "HTTPSConnectionPool(host='www.univ-artois.fr', port=443): Read timed out. (read timeout=12)"
     }
   ],
   "entradas": 150,
-  "con_imagen": 139,
+  "con_imagen": 132,
   "en_espanol": 150,
   "sin_traducir": 0,
   "descartadas_sin_traducir": 0,
   "en_ingles_marcado": 0,
   "por_idioma_original": {
-    "bg": 1,
     "ca": 1,
-    "cs": 1,
     "da": 1,
     "de": 3,
-    "en": 80,
+    "en": 89,
     "es": 16,
-    "fi": 1,
-    "fr": 5,
-    "hu": 3,
-    "id": 1,
-    "it": 3,
+    "fr": 2,
+    "hi": 3,
+    "hu": 6,
+    "id": 2,
+    "it": 1,
     "ja": 1,
-    "nb": 1,
-    "nl": 3,
-    "pl": 4,
-    "pt": 5,
+    "nl": 2,
+    "pl": 1,
+    "pt": 3,
     "ro": 5,
-    "ru": 3,
-    "sk": 1,
+    "ru": 4,
     "th": 2,
-    "tr": 4,
-    "und": 1,
-    "zh": 4
+    "tr": 3,
+    "zh": 5
   },
-  "rango_fechas": "2026-12-18 a 2026-12-20",
+  "rango_fechas": "2026-12-18 a 2026-12-21",
   "por_area": {
-    "ANTROPOLOGÍA": 2,
+    "ANTROPOLOGÍA": 1,
     "ARQUEOLOGÍA": 1,
-    "ARQUITECTURA": 4,
-    "ARTES PLÁSTICAS": 7,
-    "BIOLOGÍA": 14,
+    "ARQUITECTURA": 2,
+    "ARTES PLÁSTICAS": 9,
+    "BIOLOGÍA": 13,
     "BIOTECNOLOGÍA": 2,
-    "CIENCIA": 32,
+    "CIENCIA": 27,
     "CIENCIAS SOCIALES": 5,
-    "CLIMA": 4,
-    "COMUNICACIÓN": 1,
-    "ENERGÍA": 3,
-    "ESPACIO": 21,
+    "CLIMA": 6,
+    "COMUNICACIÓN": 2,
+    "ENERGÍA": 4,
+    "ESPACIO": 17,
     "ESTÉTICA": 1,
-    "FILOSOFÍA": 2,
-    "FÍSICA": 4,
-    "INTELIGENCIA ARTIFICIAL": 10,
+    "FILOSOFÍA": 1,
+    "FÍSICA": 5,
+    "INTELIGENCIA ARTIFICIAL": 13,
     "LINGÜÍSTICA": 2,
-    "NEUROCIENCIA": 2,
-    "PSICOLOGÍA": 1,
+    "MATEMÁTICAS": 2,
+    "NEUROCIENCIA": 3,
+    "PSICOLOGÍA": 3,
     "QUÍMICA": 3,
-    "SALUD": 13,
-    "SOCIOLOGÍA": 1,
+    "SALUD": 11,
+    "SOCIOLOGÍA": 2,
     "TECNOLOGÍA": 15
   },
   "con_texto_completo": 130,
   "solo_resumen": 20,
   "texto_completo_motivos": {
     "ok": 130,
-    "http_403": 5,
     "texto_corto_o_bloqueo": 10,
+    "error_red:ReadTimeout": 1,
+    "error_red:ConnectTimeout": 1,
     "http_404": 3,
-    "http_406": 1,
-    "error_red:ReadTimeout": 1
+    "http_403": 4,
+    "http_429": 1
   },
-  "texto_completo_palabras_promedio": 789,
-  "texto_completo_truncadas": 9,
-  "texto_completo_segundos": 594.1
+  "texto_completo_palabras_promedio": 894,
+  "texto_completo_truncadas": 22,
+  "texto_completo_segundos": 746.2
 }
