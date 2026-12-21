@@ -5158,5 +5158,33 @@
   "area": "CIENCIA",
   "pais": "Rusia",
   "idioma": "es"
+ },
+ {
+  "fuente": "TEC DE MONTERREY CONECTA",
+  "url": "https://conecta.tec.mx/es/rss.xml",
+  "area": "CIENCIA",
+  "pais": "México",
+  "idioma": "es"
+ },
+ {
+  "fuente": "SECIHTI MÉXICO",
+  "url": "https://secihti.mx/feed/",
+  "area": "CIENCIA",
+  "pais": "México",
+  "idioma": "es"
+ },
+ {
+  "fuente": "MINISTERIO CIENCIA VENEZUELA",
+  "url": "https://mincyt.gob.ve/feed/",
+  "area": "CIENCIA",
+  "pais": "Venezuela",
+  "idioma": "es"
+ },
+ {
+  "fuente": "MINCIENCIAS COLOMBIA",
+  "url": "https://minciencias.gov.co/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Colombia",
+  "idioma": "es"
  }
 ]
