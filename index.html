@@ -100,7 +100,7 @@ function tarjeta(n){
     : `<div class="sin-imagen">${escapeHtml(n.fuente || 'EUREKA')}</div>`;
   const claves = String(n.palabras_clave || '').split(',').map(s => s.trim())
     .filter(s => s && s.toUpperCase() !== String(n.area || '').toUpperCase())
-    .map(s => s.toLowerCase().replace(/(^|\s)\S/g, c => c.toUpperCase()));
+    .map(s => (s.toUpperCase()==='IA' || s.toUpperCase()==='AI') ? 'INTELIGENCIA ARTIFICIAL (AI)' : s.toLowerCase().replace(/(^|\s)\S/g, c => c.toUpperCase()));
   return `<article class="card">
     <div class="keywords">ÁREA ACADÉMICA: ${escapeHtml(n.area || '')}</div>
     <span class="area-tag"><strong>Palabras Clave:</strong> ${escapeHtml(claves.join(', ') || 'Investigación')}</span>

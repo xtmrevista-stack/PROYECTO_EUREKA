@@ -679,7 +679,7 @@ def main():
     # Cuotas de la edicion: 60% / 25% / 10% / 5%. Dentro de cada nivel
     # se mezcla por idioma, pais y area, sin repetir la edicion anterior.
     NIVELES = {
-        1: {"CIENCIA","TECNOLOGÍA","INTELIGENCIA ARTIFICIAL","IA","ESPACIO",
+        1: {"CIENCIA","TECNOLOGÍA","INTELIGENCIA ARTIFICIAL","INTELIGENCIA ARTIFICIAL (AI)","ESPACIO",
             "FÍSICA","QUÍMICA","MATEMÁTICAS","ENERGÍA","CLIMA","BIOTECNOLOGÍA"},
         2: {"SALUD","BIOLOGÍA","PSICOLOGÍA","NEUROCIENCIA","PSICOANÁLISIS"},
         3: {"CIENCIAS SOCIALES","SOCIOLOGÍA","ANTROPOLOGÍA","HISTORIA",

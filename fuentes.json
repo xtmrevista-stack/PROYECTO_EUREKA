@@ -5186,5 +5186,12 @@
   "area": "CIENCIA",
   "pais": "Colombia",
   "idioma": "es"
+ },
+ {
+  "fuente": "NVIDIA DEVELOPER BLOG",
+  "url": "https://developer.nvidia.com/blog/feed/",
+  "area": "INTELIGENCIA ARTIFICIAL",
+  "pais": "Estados Unidos",
+  "idioma": "en"
  }
 ]
