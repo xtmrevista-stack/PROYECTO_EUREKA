@@ -5107,5 +5107,56 @@
   "area": "CIENCIA",
   "pais": "Estados Unidos",
   "idioma": "en"
+ },
+ {
+  "fuente": "GUARDIAN ARTE Y DISEÑO",
+  "url": "https://www.theguardian.com/artanddesign/rss",
+  "area": "ARTES PLÁSTICAS",
+  "region": "Europa",
+  "notas": "Verificado 12 dic 2026: 23 entradas, última Fri, 11 Dec 2026 18:11:51.",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "INDEPENDENT CIENCIA",
+  "url": "https://www.independent.co.uk/news/science/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "THE GUARDIAN CIENCIA",
+  "url": "https://www.theguardian.com/science/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "THE GUARDIAN MEDIO AMBIENTE",
+  "url": "https://www.theguardian.com/environment/rss",
+  "area": "CLIMA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "THE GUARDIAN TECNOLOGÍA",
+  "url": "https://www.theguardian.com/technology/rss",
+  "area": "TECNOLOGÍA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "BBC CIENCIA Y MEDIO AMBIENTE",
+  "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Reino Unido",
+  "idioma": "en"
+ },
+ {
+  "fuente": "RT CIENCIAS",
+  "url": "https://actualidad.rt.com/feeds/ciencias.rss",
+  "area": "CIENCIA",
+  "pais": "Rusia",
+  "idioma": "es"
  }
 ]
