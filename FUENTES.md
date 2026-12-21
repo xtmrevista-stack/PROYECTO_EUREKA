@@ -163,3 +163,323 @@ Activas por área: CIENCIA 426, IA 57, TECNOLOGÍA 53, SALUD 25, CLIMA 17, ESPAC
 
 Activas por país (top): Internacional 143, Estados Unidos 66, EEUU 40, Francia 35, Global 29, Alemania 27, Japón 25, Italia 18, Brasil 14, Canadá 13, España 13, Polonia 12, Reino Unido 12, Nigeria 11, Rusia 11, India 10, Australia 9, Países Bajos 9, México 8, Turquía 8, Chile 7, Rumanía 7, Argentina 6, Chequia 6, China 6.
 
+
+
+## Expansión 21 dic 2026: más de 1000 fuentes activas
+**Activas verificadas: 1026** (1027 entradas, 1 duplicada BBC preexistente retirada) (antes 696; añadidas 331 en esta expansión; lista completa en `fuentes_anadidas_expansion_20261221.json`). Cada añadida respondió 200 con entradas RSS/Atom parseables en petición real el 21 dic 2026; 11 candidatas que fallaron al reverificar se descartaron. Sin periódicos generalistas nuevos, sin paywall, sin entretenimiento/deportes/política. Deduplicado por URL y nombre contra `fuentes.json` y `fuentes_fallidas.json`.
+Origen de las añadidas: expansion_america.json 88, sciencedaily_biorxiv_medrxiv 76, secciones_frontiers_nature 67, asia_propia 28, expansion_africa_global.json 19, expansion_europa.json 19, universidades_wp 12, latam_es 10, institutos_conversation 8, physorg_secciones 3, museos 1. Nota honesta: parte del crecimiento son listas de sección/revista de acceso abierto ya confiables (Frontiers, Nature npj/Communications, ScienceDaily, bioRxiv/medRxiv por tema, Phys.org por sección), además de universidades y agencias nuevas por país.
+
+### Activas por país (21 dic 2026)
+| País | Fuentes |
+|---|---|
+| Internacional | 292 |
+| Estados Unidos | 91 |
+| EEUU | 40 |
+| Francia | 39 |
+| Alemania | 32 |
+| Brasil | 32 |
+| Global | 29 |
+| Japón | 27 |
+| Canadá | 25 |
+| Argentina | 22 |
+| Reino Unido | 22 |
+| Chile | 20 |
+| Italia | 20 |
+| España | 15 |
+| México | 14 |
+| Nigeria | 14 |
+| India | 13 |
+| Colombia | 12 |
+| Polonia | 12 |
+| Rusia | 12 |
+| Australia | 10 |
+| Países Bajos | 9 |
+| Indonesia | 8 |
+| Turquía | 8 |
+| Rumanía | 7 |
+| Tailandia | 7 |
+| Chequia | 6 |
+| China | 6 |
+| Finlandia | 6 |
+| Suecia | 6 |
+| Kenia | 6 |
+| Grecia | 5 |
+| Hungría | 5 |
+| Irlanda | 5 |
+| Israel | 5 |
+| Qatar | 5 |
+| Sudáfrica | 5 |
+| Sri Lanka | 5 |
+| Etiopía | 5 |
+| Uganda | 5 |
+| Austria | 4 |
+| Bélgica | 4 |
+| Eslovaquia | 4 |
+| Malasia | 4 |
+| Nueva Zelanda | 4 |
+| Filipinas | 4 |
+| Ecuador | 4 |
+| Perú | 4 |
+| Arabia Saudita | 3 |
+| Emiratos Árabes Unidos | 3 |
+| Ghana | 3 |
+| Noruega | 3 |
+| Pakistán | 3 |
+| Singapur | 3 |
+| Suiza | 3 |
+| Egipto | 3 |
+| Venezuela | 3 |
+| Argelia | 2 |
+| Bolivia | 2 |
+| Bulgaria | 2 |
+| Corea del Sur | 2 |
+| Cuba | 2 |
+| Dinamarca | 2 |
+| Islandia | 2 |
+| Kazajistán | 2 |
+| Panamá | 2 |
+| Paraguay | 2 |
+| Taiwán | 2 |
+| Senegal | 2 |
+| Uruguay | 2 |
+| Bangladesh | 2 |
+| Baréin | 2 |
+| Hong Kong | 2 |
+| Omán | 2 |
+| Tanzania | 2 |
+| Costa de Marfil | 1 |
+| El Salvador | 1 |
+| Estonia | 1 |
+| Lituania | 1 |
+| Mozambique | 1 |
+| Nicaragua | 1 |
+| Portugal | 1 |
+| Puerto Rico | 1 |
+| Serbia | 1 |
+| Botsuana | 1 |
+| Albania | 1 |
+| Camerún | 1 |
+| Irak | 1 |
+| Jordania | 1 |
+| Benín | 1 |
+| Burkina Faso | 1 |
+| Libia | 1 |
+| Malí | 1 |
+| Marruecos | 1 |
+| Namibia | 1 |
+| Zimbabue | 1 |
+| Jamaica | 1 |
+| República Dominicana | 1 |
+| África | 1 |
+| Bangladés | 1 |
+
+### Activas por área (21 dic 2026)
+| Área | Fuentes |
+|---|---|
+| CIENCIA | 691 |
+| TECNOLOGÍA | 64 |
+| IA | 58 |
+| SALUD | 52 |
+| BIOLOGÍA | 29 |
+| CLIMA | 18 |
+| ESPACIO | 17 |
+| FÍSICA | 13 |
+| CIENCIAS SOCIALES | 12 |
+| INTELIGENCIA ARTIFICIAL | 12 |
+| ARTES PLÁSTICAS | 8 |
+| ARQUITECTURA | 7 |
+| COMUNICACIÓN | 6 |
+| FILOSOFÍA | 5 |
+| PSICOANÁLISIS | 5 |
+| MATEMÁTICAS | 4 |
+| QUÍMICA | 4 |
+| NEUROCIENCIA | 4 |
+| PSICOLOGÍA | 4 |
+| ANTROPOLOGÍA | 4 |
+| BIOTECNOLOGÍA | 4 |
+| ENERGÍA | 3 |
+| SOCIOLOGÍA | 2 |
+| ESTÉTICA | 1 |
+
+### Activas por idioma (21 dic 2026)
+| Idioma | Fuentes |
+|---|---|
+| en | 658 |
+| es | 108 |
+| fr | 46 |
+| pt | 34 |
+| de | 33 |
+| it | 19 |
+| ja | 13 |
+| pl | 12 |
+| ar | 10 |
+| ru | 9 |
+| nl | 7 |
+| ro | 7 |
+| cs | 6 |
+| th | 6 |
+| tr | 6 |
+| zh | 5 |
+| fi | 5 |
+| el | 5 |
+| hu | 5 |
+| id | 5 |
+| sv | 4 |
+| sk | 3 |
+| he | 3 |
+| no | 3 |
+| am | 3 |
+| bg | 2 |
+| da | 2 |
+| is | 2 |
+| et | 1 |
+| lt | 1 |
+| sr | 1 |
+| sq | 1 |
+| ca | 1 |
+| hi | 1 |
+
+
+### Corrección final expansión 21 dic 2026 (con Asia/Oceanía)
+
+**Activas verificadas finales: 1103** (base 696, añadidas 408, 1 duplicada BBC preexistente retirada). Lista completa de añadidas en `fuentes_anadidas_expansion_20261221.json` (408). Asia/Oceanía aportó 77 tras reverificación (9 descartadas al reverificar).
+
+#### Activas por país, final
+| País | Fuentes |
+|---|---|
+| Internacional | 292 |
+| Estados Unidos | 91 |
+| Japón | 46 |
+| EEUU | 40 |
+| Francia | 39 |
+| Alemania | 32 |
+| Brasil | 32 |
+| Global | 29 |
+| Canadá | 25 |
+| Argentina | 22 |
+| Reino Unido | 21 |
+| Chile | 20 |
+| Italia | 20 |
+| India | 17 |
+| Indonesia | 16 |
+| Filipinas | 16 |
+| España | 15 |
+| México | 14 |
+| Nigeria | 14 |
+| Colombia | 12 |
+| Polonia | 12 |
+| Rusia | 12 |
+| Turquía | 12 |
+| Tailandia | 11 |
+| Australia | 10 |
+| Sri Lanka | 10 |
+| Malasia | 9 |
+| Países Bajos | 9 |
+| Rumanía | 7 |
+| Chequia | 6 |
+| China | 6 |
+| Finlandia | 6 |
+| Suecia | 6 |
+| Kenia | 6 |
+| Grecia | 5 |
+| Hungría | 5 |
+| Irlanda | 5 |
+| Israel | 5 |
+| Pakistán | 5 |
+| Qatar | 5 |
+| Sudáfrica | 5 |
+| Etiopía | 5 |
+| Uganda | 5 |
+| Austria | 4 |
+| Bélgica | 4 |
+| Eslovaquia | 4 |
+| Nueva Zelanda | 4 |
+| Ecuador | 4 |
+| Perú | 4 |
+| Arabia Saudita | 3 |
+| Corea del Sur | 3 |
+| Emiratos Árabes Unidos | 3 |
+| Ghana | 3 |
+| Noruega | 3 |
+| Singapur | 3 |
+| Suiza | 3 |
+| Taiwán | 3 |
+| Egipto | 3 |
+| Venezuela | 3 |
+| Camboya | 3 |
+| Argelia | 2 |
+| Bolivia | 2 |
+| Bulgaria | 2 |
+| Cuba | 2 |
+| Dinamarca | 2 |
+| Islandia | 2 |
+| Kazajistán | 2 |
+| Panamá | 2 |
+| Paraguay | 2 |
+| Senegal | 2 |
+| Uruguay | 2 |
+| Bangladesh | 2 |
+| Baréin | 2 |
+| Hong Kong | 2 |
+| Irak | 2 |
+| Omán | 2 |
+| Tanzania | 2 |
+| Nepal | 2 |
+| Costa de Marfil | 1 |
+| El Salvador | 1 |
+| Estonia | 1 |
+| Lituania | 1 |
+| Mozambique | 1 |
+| Nicaragua | 1 |
+| Portugal | 1 |
+| Puerto Rico | 1 |
+| Serbia | 1 |
+| Botsuana | 1 |
+| Albania | 1 |
+| Camerún | 1 |
+| Jordania | 1 |
+| Benín | 1 |
+| Burkina Faso | 1 |
+| Libia | 1 |
+| Malí | 1 |
+| Marruecos | 1 |
+| Namibia | 1 |
+| Zimbabue | 1 |
+| Jamaica | 1 |
+| República Dominicana | 1 |
+| África | 1 |
+| Bangladés | 1 |
+| Líbano | 1 |
+| Maldivas | 1 |
+| Myanmar | 1 |
+| Palestina | 1 |
+| Siria | 1 |
+| Vietnam | 1 |
+
+#### Activas por área, final
+| Área | Fuentes |
+|---|---|
+| CIENCIA | 747 |
+| TECNOLOGÍA | 76 |
+| IA | 59 |
+| SALUD | 53 |
+| BIOLOGÍA | 30 |
+| ESPACIO | 20 |
+| CLIMA | 18 |
+| FÍSICA | 13 |
+| CIENCIAS SOCIALES | 13 |
+| INTELIGENCIA ARTIFICIAL | 12 |
+| ARTES PLÁSTICAS | 9 |
+| ARQUITECTURA | 7 |
+| COMUNICACIÓN | 6 |
+| FILOSOFÍA | 5 |
+| PSICOANÁLISIS | 5 |
+| MATEMÁTICAS | 4 |
+| QUÍMICA | 4 |
+| NEUROCIENCIA | 4 |
+| PSICOLOGÍA | 4 |
+| ANTROPOLOGÍA | 4 |
+| BIOTECNOLOGÍA | 4 |
+| ENERGÍA | 3 |
+| SOCIOLOGÍA | 2 |
+| ESTÉTICA | 1 |

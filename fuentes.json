@@ -5146,13 +5146,6 @@
   "idioma": "en"
  },
  {
-  "fuente": "BBC CIENCIA Y MEDIO AMBIENTE",
-  "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-  "area": "CIENCIA",
-  "pais": "Reino Unido",
-  "idioma": "en"
- },
- {
   "fuente": "RT CIENCIAS",
   "url": "https://actualidad.rt.com/feeds/ciencias.rss",
   "area": "CIENCIA",
@@ -5192,6 +5185,2862 @@
   "url": "https://developer.nvidia.com/blog/feed/",
   "area": "INTELIGENCIA ARTIFICIAL",
   "pais": "Estados Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD ABOMEY-CALAVI BENIN",
+  "url": "https://www.uac.bj/feed/",
+  "area": "CIENCIA",
+  "pais": "Benín",
+  "idioma": "fr"
+ },
+ {
+  "fuente": "2IE BURKINA FASO",
+  "url": "https://www.2ie-edu.org/feed/",
+  "area": "TECNOLOGÍA",
+  "pais": "Burkina Faso",
+  "idioma": "fr"
+ },
+ {
+  "fuente": "ACADEMIA DE CIENCIAS ETIOPIA",
+  "url": "https://eas-et.org/feed/",
+  "area": "CIENCIA",
+  "pais": "Etiopía",
+  "idioma": "en"
+ },
+ {
+  "fuente": "INSTITUTO SALUD PUBLICA ETIOPIA",
+  "url": "https://ephi.gov.et/feed/",
+  "area": "SALUD",
+  "pais": "Etiopía",
+  "idioma": "am"
+ },
+ {
+  "fuente": "UNIVERSIDAD HARAMAYA ETIOPIA",
+  "url": "https://www.haramaya.edu.et/feed/",
+  "area": "BIOLOGÍA",
+  "pais": "Etiopía",
+  "idioma": "en"
+ },
+ {
+  "fuente": "AFRICA CDC",
+  "url": "https://africacdc.org/news-item/feed/",
+  "area": "SALUD",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD MOUNT KENYA",
+  "url": "https://mku.ac.ke/feed/",
+  "area": "CIENCIA",
+  "pais": "Kenia",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE BENGASI LIBIA",
+  "url": "https://uob.edu.ly/feed/",
+  "area": "CIENCIA",
+  "pais": "Libia",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE BAMAKO MALI USTTB",
+  "url": "https://usttb.edu.ml/feed/",
+  "area": "CIENCIA",
+  "pais": "Malí",
+  "idioma": "fr"
+ },
+ {
+  "fuente": "UNIVERSIDAD IBN ZOHR AGADIR",
+  "url": "https://www.uiz.ac.ma/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Marruecos",
+  "idioma": "ar"
+ },
+ {
+  "fuente": "UNIVERSIDAD NUST NAMIBIA",
+  "url": "https://www.nust.na/rss.xml",
+  "area": "TECNOLOGÍA",
+  "pais": "Namibia",
+  "idioma": "en"
+ },
+ {
+  "fuente": "INSTITUTO NIGERIANO INVESTIGACION MEDICA",
+  "url": "https://nimr.gov.ng/feed/",
+  "area": "SALUD",
+  "pais": "Nigeria",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE JOS",
+  "url": "https://www.unijos.edu.ng/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Nigeria",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE PORT HARCOURT",
+  "url": "http://www.uniport.edu.ng/feed/",
+  "area": "CIENCIA",
+  "pais": "Nigeria",
+  "idioma": "en"
+ },
+ {
+  "fuente": "AGENCIA ESPACIAL SUDAFRICANA SANSA",
+  "url": "https://www.sansa.org.za/feed/",
+  "area": "ESPACIO",
+  "pais": "Sudáfrica",
+  "idioma": "en"
+ },
+ {
+  "fuente": "INSTITUTO INVESTIGACION VIRUS UGANDA",
+  "url": "https://uvri.go.ug/rss.xml",
+  "area": "SALUD",
+  "pais": "Uganda",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD KYAMBOGO UGANDA",
+  "url": "https://kyu.ac.ug/feed/",
+  "area": "CIENCIA",
+  "pais": "Uganda",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD MBARARA UGANDA",
+  "url": "https://www.must.ac.ug/feed/",
+  "area": "SALUD",
+  "pais": "Uganda",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD MIDLANDS ZIMBABUE",
+  "url": "https://www.msu.ac.zw/feed/",
+  "area": "CIENCIA",
+  "pais": "Zimbabue",
+  "idioma": "en"
+ },
+ {
+  "fuente": "ITBA ARGENTINA",
+  "url": "https://www.itba.edu.ar/feed/",
+  "area": "TECNOLOGÍA",
+  "pais": "Argentina",
+  "idioma": "es"
+ },
+ {
+  "fuente": "MUSEO ARGENTINO DE CIENCIAS NATURALES",
+  "url": "https://www.macnconicet.gob.ar/feed/",
+  "area": "CIENCIA",
+  "pais": "Argentina",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UNAHUR ARGENTINA",
+  "url": "https://unahur.edu.ar/feed/",
+  "area": "CIENCIA",
+  "pais": "Argentina",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UNAJ ARGENTINA",
+  "url": "https://www.unaj.edu.ar/feed/",
+  "area": "CIENCIA",
+  "pais": "Argentina",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UNGS ARGENTINA",
+  "url": "https://www.ungs.edu.ar/feed",
+  "area": "CIENCIA",
+  "pais": "Argentina",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UNIVERSIDAD NACIONAL DE CHILECITO",
+  "url": "https://www.undec.edu.ar/feed/",
+  "area": "CIENCIA",
+  "pais": "Argentina",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UNIVERSIDAD NACIONAL DE MORENO",
+  "url": "https://www.unm.edu.ar/feed/",
+  "area": "CIENCIA",
+  "pais": "Argentina",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UNIVERSIDAD NACIONAL DE SALTA",
+  "url": "https://www.unsa.edu.ar/feed/",
+  "area": "CIENCIA",
+  "pais": "Argentina",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UNIVERSIDAD NACIONAL DE VILLA MARIA",
+  "url": "https://www.unvm.edu.ar/feed/",
+  "area": "CIENCIA",
+  "pais": "Argentina",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UNIVERSIDAD NACIONAL DEL CENTRO ARGENTINA",
+  "url": "https://www.unicen.edu.ar/noticias/feed/",
+  "area": "CIENCIA",
+  "pais": "Argentina",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UNLZ ARGENTINA",
+  "url": "https://www.unlz.edu.ar/?feed=rss2",
+  "area": "CIENCIA",
+  "pais": "Argentina",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UNNE ARGENTINA",
+  "url": "https://www.unne.edu.ar/feed/",
+  "area": "CIENCIA",
+  "pais": "Argentina",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UNSE ARGENTINA",
+  "url": "https://www.unse.edu.ar/feed/",
+  "area": "CIENCIA",
+  "pais": "Argentina",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UNTDF ARGENTINA",
+  "url": "https://www.untdf.edu.ar/feed/",
+  "area": "CIENCIA",
+  "pais": "Argentina",
+  "idioma": "es"
+ },
+ {
+  "fuente": "ACADEMIA BRASILEIRA DE CIENCIAS",
+  "url": "https://www.abc.org.br/feed/",
+  "area": "CIENCIA",
+  "pais": "Brasil",
+  "idioma": "pt"
+ },
+ {
+  "fuente": "MAMIRAUÁ BRASIL",
+  "url": "https://mamiraua.org.br/feed/",
+  "area": "BIOLOGÍA",
+  "pais": "Brasil",
+  "idioma": "pt"
+ },
+ {
+  "fuente": "RNP BRASIL",
+  "url": "https://www.rnp.br/feed/",
+  "area": "TECNOLOGÍA",
+  "pais": "Brasil",
+  "idioma": "pt"
+ },
+ {
+  "fuente": "SBM BRASIL",
+  "url": "https://sbm.org.br/feed/",
+  "area": "MATEMÁTICAS",
+  "pais": "Brasil",
+  "idioma": "pt"
+ },
+ {
+  "fuente": "SBQ BRASIL",
+  "url": "https://www.sbq.org.br/feed/",
+  "area": "QUÍMICA",
+  "pais": "Brasil",
+  "idioma": "pt"
+ },
+ {
+  "fuente": "UEM BRASIL",
+  "url": "https://www.uem.br/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Brasil",
+  "idioma": "pt"
+ },
+ {
+  "fuente": "UFAC BRASIL",
+  "url": "https://www.ufac.br/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Brasil",
+  "idioma": "pt"
+ },
+ {
+  "fuente": "UFCA BRASIL",
+  "url": "https://www.ufca.edu.br/feed/",
+  "area": "CIENCIA",
+  "pais": "Brasil",
+  "idioma": "pt"
+ },
+ {
+  "fuente": "UFJF BRASIL",
+  "url": "https://www2.ufjf.br/noticias/feed/",
+  "area": "CIENCIA",
+  "pais": "Brasil",
+  "idioma": "pt"
+ },
+ {
+  "fuente": "UFOPA BRASIL",
+  "url": "https://ufopa.edu.br/feed/",
+  "area": "CIENCIA",
+  "pais": "Brasil",
+  "idioma": "pt"
+ },
+ {
+  "fuente": "UFPEL BRASIL",
+  "url": "https://ccs2.ufpel.edu.br/wp/feed/",
+  "area": "CIENCIA",
+  "pais": "Brasil",
+  "idioma": "pt"
+ },
+ {
+  "fuente": "UFRRJ BRASIL",
+  "url": "https://portal.ufrrj.br/feed/",
+  "area": "CIENCIA",
+  "pais": "Brasil",
+  "idioma": "pt"
+ },
+ {
+  "fuente": "UNEB BRASIL",
+  "url": "https://portal.uneb.br/feed/",
+  "area": "CIENCIA",
+  "pais": "Brasil",
+  "idioma": "pt"
+ },
+ {
+  "fuente": "UNICENTRO BRASIL",
+  "url": "https://www3.unicentro.br/feed/",
+  "area": "CIENCIA",
+  "pais": "Brasil",
+  "idioma": "pt"
+ },
+ {
+  "fuente": "UNIFAL MG BRASIL",
+  "url": "https://www.unifal-mg.edu.br/portal/feed/",
+  "area": "CIENCIA",
+  "pais": "Brasil",
+  "idioma": "pt"
+ },
+ {
+  "fuente": "UNILA BRASIL",
+  "url": "https://portal.unila.edu.br/RSS",
+  "area": "CIENCIA",
+  "pais": "Brasil",
+  "idioma": "pt"
+ },
+ {
+  "fuente": "UNILAB BRASIL",
+  "url": "https://unilab.edu.br/feed/",
+  "area": "CIENCIA",
+  "pais": "Brasil",
+  "idioma": "pt"
+ },
+ {
+  "fuente": "UNIRIO BRASIL",
+  "url": "https://www.unirio.br/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Brasil",
+  "idioma": "pt"
+ },
+ {
+  "fuente": "BISHOP'S UNIVERSITY",
+  "url": "https://www.ubishops.ca/feed/",
+  "area": "CIENCIA",
+  "pais": "Canadá",
+  "idioma": "en"
+ },
+ {
+  "fuente": "BRANDON UNIVERSITY",
+  "url": "https://news.brandonu.ca/feed/",
+  "area": "CIENCIA",
+  "pais": "Canadá",
+  "idioma": "en"
+ },
+ {
+  "fuente": "GENOME CANADA",
+  "url": "https://genomecanada.ca/feed/",
+  "area": "BIOLOGÍA",
+  "pais": "Canadá",
+  "idioma": "en"
+ },
+ {
+  "fuente": "LAURENTIAN UNIVERSITY",
+  "url": "https://laurentian.ca/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Canadá",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MITACS",
+  "url": "https://www.mitacs.ca/feed/",
+  "area": "CIENCIA",
+  "pais": "Canadá",
+  "idioma": "en"
+ },
+ {
+  "fuente": "CCHEN CHILE",
+  "url": "https://www.cchen.cl/?feed=rss2",
+  "area": "FÍSICA",
+  "pais": "Chile",
+  "idioma": "es"
+ },
+ {
+  "fuente": "DUOC UC CHILE",
+  "url": "https://www.duoc.cl/feed/",
+  "area": "TECNOLOGÍA",
+  "pais": "Chile",
+  "idioma": "es"
+ },
+ {
+  "fuente": "IFOP CHILE",
+  "url": "https://www.ifop.cl/feed/",
+  "area": "CIENCIA",
+  "pais": "Chile",
+  "idioma": "es"
+ },
+ {
+  "fuente": "INIA CHILE",
+  "url": "https://www.inia.cl/feed/",
+  "area": "CIENCIA",
+  "pais": "Chile",
+  "idioma": "es"
+ },
+ {
+  "fuente": "SERNAGEOMIN CHILE",
+  "url": "https://www.sernageomin.cl/feed/",
+  "area": "CIENCIA",
+  "pais": "Chile",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UCSC CHILE",
+  "url": "https://ucsc.cl/feed/",
+  "area": "CIENCIA",
+  "pais": "Chile",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UCT CHILE",
+  "url": "https://www.uct.cl/feed/",
+  "area": "CIENCIA",
+  "pais": "Chile",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UFRO CHILE",
+  "url": "https://www.ufro.cl/feed/",
+  "area": "CIENCIA",
+  "pais": "Chile",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UMAG CHILE",
+  "url": "https://umag.cl/feed/",
+  "area": "CIENCIA",
+  "pais": "Chile",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UMCE CHILE",
+  "url": "https://www.umce.cl/feed/",
+  "area": "CIENCIA",
+  "pais": "Chile",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UNIVERSIDAD CENTRAL CHILE",
+  "url": "https://www.ucentral.cl/feed/",
+  "area": "CIENCIA",
+  "pais": "Chile",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UTA CHILE",
+  "url": "https://www.uta.cl/index.php/feed/",
+  "area": "CIENCIA",
+  "pais": "Chile",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UTEM CHILE",
+  "url": "https://www.utem.cl/feed/",
+  "area": "TECNOLOGÍA",
+  "pais": "Chile",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UDENAR COLOMBIA",
+  "url": "https://www.udenar.edu.co/feed/",
+  "area": "CIENCIA",
+  "pais": "Colombia",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UNIATLANTICO COLOMBIA",
+  "url": "https://www.uniatlantico.edu.co/feed/",
+  "area": "CIENCIA",
+  "pais": "Colombia",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE SUCRE",
+  "url": "https://unisucre.edu.co/feed/",
+  "area": "CIENCIA",
+  "pais": "Colombia",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UNIVERSIDAD POPULAR DEL CESAR",
+  "url": "https://www.unicesar.edu.co/feed/",
+  "area": "CIENCIA",
+  "pais": "Colombia",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UPN COLOMBIA",
+  "url": "https://www.upn.edu.co/feed/",
+  "area": "CIENCIA",
+  "pais": "Colombia",
+  "idioma": "es"
+ },
+ {
+  "fuente": "FLACSO ECUADOR",
+  "url": "https://www.flacso.edu.ec/rss.xml",
+  "area": "CIENCIAS SOCIALES",
+  "pais": "Ecuador",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UIDE ECUADOR",
+  "url": "https://www.uide.edu.ec/feed/",
+  "area": "CIENCIA",
+  "pais": "Ecuador",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UNACH ECUADOR",
+  "url": "https://www.unach.edu.ec/feed/",
+  "area": "CIENCIA",
+  "pais": "Ecuador",
+  "idioma": "es"
+ },
+ {
+  "fuente": "ADLER PLANETARIUM",
+  "url": "https://www.adlerplanetarium.org/news/feed/",
+  "area": "ESPACIO",
+  "pais": "Estados Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "AICHE",
+  "url": "https://www.aiche.org/rss.xml",
+  "area": "QUÍMICA",
+  "pais": "Estados Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "ARPA-H",
+  "url": "https://arpa-h.gov/rss.xml",
+  "area": "SALUD",
+  "pais": "Estados Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "CAL POLY SAN LUIS OBISPO",
+  "url": "https://www.calpoly.edu/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Estados Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "CALIFORNIA ACADEMY OF SCIENCES",
+  "url": "https://www.calacademy.org/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Estados Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "COLGATE UNIVERSITY",
+  "url": "https://www.colgate.edu/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Estados Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "DARPA",
+  "url": "https://www.darpa.mil/rss.xml",
+  "area": "TECNOLOGÍA",
+  "pais": "Estados Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "ECOLOGICAL SOCIETY OF AMERICA",
+  "url": "https://esa.org/feed/",
+  "area": "BIOLOGÍA",
+  "pais": "Estados Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "KENT STATE UNIVERSITY",
+  "url": "https://www.kent.edu/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Estados Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MARSHALL UNIVERSITY",
+  "url": "https://www.marshall.edu/news/feed/",
+  "area": "CIENCIA",
+  "pais": "Estados Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "PACE UNIVERSITY",
+  "url": "https://www.pace.edu/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Estados Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SAINT JOSEPH'S UNIVERSITY",
+  "url": "https://www.sju.edu/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Estados Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SIERRA AI",
+  "url": "https://sierra.ai/rss.xml",
+  "area": "IA",
+  "pais": "Estados Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SUPABASE",
+  "url": "https://supabase.com/rss.xml",
+  "area": "TECNOLOGÍA",
+  "pais": "Estados Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UMBC",
+  "url": "https://umbc.edu/feed/",
+  "area": "CIENCIA",
+  "pais": "Estados Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNC CHARLOTTE",
+  "url": "https://www.charlotte.edu/feed/",
+  "area": "CIENCIA",
+  "pais": "Estados Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSITY AT ALBANY",
+  "url": "https://www.albany.edu/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Estados Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSITY OF THE WEST INDIES MONA",
+  "url": "https://www.mona.uwi.edu/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Jamaica",
+  "idioma": "en"
+ },
+ {
+  "fuente": "ECOSUR",
+  "url": "https://www.ecosur.mx/feed/",
+  "area": "CIENCIA",
+  "pais": "México",
+  "idioma": "es"
+ },
+ {
+  "fuente": "U. AUTONOMA DE ZACATECAS",
+  "url": "https://www.uaz.edu.mx/blog/feed/",
+  "area": "CIENCIA",
+  "pais": "México",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UNISON MEXICO",
+  "url": "https://www.unison.mx/feed/",
+  "area": "CIENCIA",
+  "pais": "México",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UNIVERSIDAD ANAHUAC",
+  "url": "https://www.anahuac.mx/rss.xml",
+  "area": "CIENCIA",
+  "pais": "México",
+  "idioma": "es"
+ },
+ {
+  "fuente": "INTN PARAGUAY",
+  "url": "https://intn.gov.py/feed/",
+  "area": "TECNOLOGÍA",
+  "pais": "Paraguay",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UNC PERU",
+  "url": "https://www.unc.edu.pe/feed/",
+  "area": "CIENCIA",
+  "pais": "Perú",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UNSAAC PERU",
+  "url": "https://www.unsaac.edu.pe/feed/",
+  "area": "CIENCIA",
+  "pais": "Perú",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UTEC PERU",
+  "url": "https://utec.edu.pe/rss.xml",
+  "area": "TECNOLOGÍA",
+  "pais": "Perú",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UAPA",
+  "url": "https://www.uapa.edu.do/feed/",
+  "area": "CIENCIA",
+  "pais": "República Dominicana",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE LA REPUBLICA FACULTAD DE CIENCIAS",
+  "url": "https://fcien.edu.uy/feed/",
+  "area": "CIENCIA",
+  "pais": "Uruguay",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UCAB VENEZUELA",
+  "url": "https://www.ucab.edu.ve/feed/",
+  "area": "CIENCIA",
+  "pais": "Venezuela",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UNIMET VENEZUELA",
+  "url": "https://www.unimet.edu.ve/feed/",
+  "area": "CIENCIA",
+  "pais": "Venezuela",
+  "idioma": "es"
+ },
+ {
+  "fuente": "PIK POTSDAM INSTITUT FUER KLIMAFOLGENFORSCHUNG",
+  "url": "https://www.pik-potsdam.de/rss.xml",
+  "area": "CLIMA",
+  "pais": "Alemania",
+  "idioma": "de"
+ },
+ {
+  "fuente": "TECHNISCHE UNIVERSITAET DORTMUND",
+  "url": "https://www.tu-dortmund.de/?type=9818",
+  "area": "CIENCIA",
+  "pais": "Alemania",
+  "idioma": "de"
+ },
+ {
+  "fuente": "UNIVERSITAET ERFURT",
+  "url": "https://www.uni-erfurt.de/?type=9818",
+  "area": "CIENCIA",
+  "pais": "Alemania",
+  "idioma": "de"
+ },
+ {
+  "fuente": "UNIVERSITAET GREIFSWALD",
+  "url": "https://www.uni-greifswald.de/?type=9818",
+  "area": "CIENCIA",
+  "pais": "Alemania",
+  "idioma": "de"
+ },
+ {
+  "fuente": "UNIVERSITAET ROSTOCK",
+  "url": "https://www.uni-rostock.de/?type=9818",
+  "area": "CIENCIA",
+  "pais": "Alemania",
+  "idioma": "de"
+ },
+ {
+  "fuente": "MUSEO NACIONAL DE CIENCIAS NATURALES MADRID",
+  "url": "https://www.mncn.csic.es/es/rss.xml",
+  "area": "CIENCIA",
+  "pais": "España",
+  "idioma": "es"
+ },
+ {
+  "fuente": "ACADEMIE DES SCIENCES PARIS",
+  "url": "https://www.academie-sciences.fr/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Francia",
+  "idioma": "fr"
+ },
+ {
+  "fuente": "UNIVERSITE DE COMPIEGNE UTC",
+  "url": "https://www.utc.fr/feed/",
+  "area": "TECNOLOGÍA",
+  "pais": "Francia",
+  "idioma": "fr"
+ },
+ {
+  "fuente": "UNIVERSITE DE NICE COTE DAZUR",
+  "url": "https://univ-cotedazur.fr/adminsite/webservices/export_rss.jsp?NOMBRE=10&CODE_RUBRIQUE=ACCUEIL-FR&LANGUE=0",
+  "area": "CIENCIA",
+  "pais": "Francia",
+  "idioma": "fr"
+ },
+ {
+  "fuente": "UNIVERSITE LYON 2",
+  "url": "https://www.univ-lyon2.fr/adminsite/webservices/export_rss.jsp?NOMBRE=10&CODE_RUBRIQUE=ACCUEIL-FR&LANGUE=0",
+  "area": "CIENCIAS SOCIALES",
+  "pais": "Francia",
+  "idioma": "fr"
+ },
+ {
+  "fuente": "ACCADEMIA DEI LINCEI",
+  "url": "https://www.lincei.it/it/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Italia",
+  "idioma": "it"
+ },
+ {
+  "fuente": "UNIVERSITA DI SIENA",
+  "url": "https://www.unisi.it/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Italia",
+  "idioma": "it"
+ },
+ {
+  "fuente": "BANGOR UNIVERSITY",
+  "url": "https://www.bangor.ac.uk/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Reino Unido",
+  "idioma": "en"
+ },
+ {
+  "fuente": "COVENTRY UNIVERSITY",
+  "url": "https://www.coventry.ac.uk/news/rss/",
+  "area": "CIENCIA",
+  "pais": "Reino Unido",
+  "idioma": "en"
+ },
+ {
+  "fuente": "INSTITUTE OF PHYSICS",
+  "url": "https://www.iop.org/rss.xml",
+  "area": "FÍSICA",
+  "pais": "Reino Unido",
+  "idioma": "en"
+ },
+ {
+  "fuente": "ROYAL ASTRONOMICAL SOCIETY",
+  "url": "https://www.ras.ac.uk/rss.xml",
+  "area": "ESPACIO",
+  "pais": "Reino Unido",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSITY OF PLYMOUTH",
+  "url": "https://www.plymouth.ac.uk/feeds/news",
+  "area": "CIENCIA",
+  "pais": "Reino Unido",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSITY OF PORTSMOUTH",
+  "url": "https://www.port.ac.uk/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Reino Unido",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSITY OF SALFORD",
+  "url": "https://www.salford.ac.uk/news/rss",
+  "area": "CIENCIA",
+  "pais": "Reino Unido",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS AGING NEUROSCIENCE",
+  "url": "https://www.frontiersin.org/journals/aging-neuroscience/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS BEHAVIORAL NEUROSCIENCE",
+  "url": "https://www.frontiersin.org/journals/behavioral-neuroscience/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS CELLULAR NEUROSCIENCE",
+  "url": "https://www.frontiersin.org/journals/cellular-neuroscience/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS HUMAN NEUROSCIENCE",
+  "url": "https://www.frontiersin.org/journals/human-neuroscience/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS NEURAL CIRCUITS",
+  "url": "https://www.frontiersin.org/journals/neural-circuits/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS SYNAPTIC NEUROSCIENCE",
+  "url": "https://www.frontiersin.org/journals/synaptic-neuroscience/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS CARDIOVASCULAR MEDICINE",
+  "url": "https://www.frontiersin.org/journals/cardiovascular-medicine/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS CELL AND DEVELOPMENTAL BIOLOGY",
+  "url": "https://www.frontiersin.org/journals/cell-and-developmental-biology/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS ECOLOGY AND EVOLUTION",
+  "url": "https://www.frontiersin.org/journals/ecology-and-evolution/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS ENDOCRINOLOGY",
+  "url": "https://www.frontiersin.org/journals/endocrinology/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS ENVIRONMENTAL SCIENCE",
+  "url": "https://www.frontiersin.org/journals/environmental-science/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS GENETICS",
+  "url": "https://www.frontiersin.org/journals/genetics/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS MOLECULAR BIOSCIENCES",
+  "url": "https://www.frontiersin.org/journals/molecular-biosciences/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS PHARMACOLOGY",
+  "url": "https://www.frontiersin.org/journals/pharmacology/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS PHYSIOLOGY",
+  "url": "https://www.frontiersin.org/journals/physiology/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS SUSTAINABLE FOOD SYSTEMS",
+  "url": "https://www.frontiersin.org/journals/sustainable-food-systems/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS SUSTAINABLE CITIES",
+  "url": "https://www.frontiersin.org/journals/sustainable-cities/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS BIG DATA",
+  "url": "https://www.frontiersin.org/journals/big-data/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS BIOENGINEERING AND BIOTECHNOLOGY",
+  "url": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS BLOCKCHAIN",
+  "url": "https://www.frontiersin.org/journals/blockchain/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS BUILT ENVIRONMENT",
+  "url": "https://www.frontiersin.org/journals/built-environment/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS CLIMATE",
+  "url": "https://www.frontiersin.org/journals/climate/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS CONSERVATION SCIENCE",
+  "url": "https://www.frontiersin.org/journals/conservation-science/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS DIGITAL HEALTH",
+  "url": "https://www.frontiersin.org/journals/digital-health/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS DRUG DISCOVERY",
+  "url": "https://www.frontiersin.org/journals/drug-discovery/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS EDUCATION",
+  "url": "https://www.frontiersin.org/journals/education/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS FUTURE TRANSPORTATION",
+  "url": "https://www.frontiersin.org/journals/future-transportation/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS GLOBAL WOMENS HEALTH",
+  "url": "https://www.frontiersin.org/journals/global-womens-health/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS HEALTH SERVICES",
+  "url": "https://www.frontiersin.org/journals/health-services/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS HUMAN DYNAMICS",
+  "url": "https://www.frontiersin.org/journals/human-dynamics/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS IMAGING",
+  "url": "https://www.frontiersin.org/journals/imaging/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS INSECT SCIENCE",
+  "url": "https://www.frontiersin.org/journals/insect-science/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS LANGUAGE SCIENCES",
+  "url": "https://www.frontiersin.org/journals/language-sciences/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS MECHANICAL ENGINEERING",
+  "url": "https://www.frontiersin.org/journals/mechanical-engineering/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS MICROBIOMES",
+  "url": "https://www.frontiersin.org/journals/microbiomes/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS NANOTECHNOLOGY",
+  "url": "https://www.frontiersin.org/journals/nanotechnology/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS NETWORK PHYSIOLOGY",
+  "url": "https://www.frontiersin.org/journals/network-physiology/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS PEDIATRICS",
+  "url": "https://www.frontiersin.org/journals/pediatrics/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS REHABILITATION SCIENCES",
+  "url": "https://www.frontiersin.org/journals/rehabilitation-sciences/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS RESEARCH METRICS AND ANALYTICS",
+  "url": "https://www.frontiersin.org/journals/research-metrics-and-analytics/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS SCIENCE",
+  "url": "https://www.frontiersin.org/journals/science/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS SURGERY",
+  "url": "https://www.frontiersin.org/journals/surgery/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS TROPICAL DISEASES",
+  "url": "https://www.frontiersin.org/journals/tropical-diseases/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS UROLOGY",
+  "url": "https://www.frontiersin.org/journals/urology/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS VETERINARY SCIENCE",
+  "url": "https://www.frontiersin.org/journals/veterinary-science/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS VIRTUAL REALITY",
+  "url": "https://www.frontiersin.org/journals/virtual-reality/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS WATER",
+  "url": "https://www.frontiersin.org/journals/water/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS ALLERGY",
+  "url": "https://www.frontiersin.org/journals/allergy/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS ANTIBIOTICS",
+  "url": "https://www.frontiersin.org/journals/antibiotics/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS EPIDEMIOLOGY",
+  "url": "https://www.frontiersin.org/journals/epidemiology/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS FUNGAL BIOLOGY",
+  "url": "https://www.frontiersin.org/journals/fungal-biology/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "FRONTIERS GEOCHEMISTRY",
+  "url": "https://www.frontiersin.org/journals/geochemistry/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "ARXIV CS.CR",
+  "url": "https://arxiv.org/rss/cs.CR",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "NATURE COMMUNICATIONS BIOLOGY",
+  "url": "https://www.nature.com/commsbio.rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "NATURE COMMUNICATIONS CHEMISTRY",
+  "url": "https://www.nature.com/commschem.rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "NATURE COMMUNICATIONS ENGINEERING",
+  "url": "https://www.nature.com/commseng.rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "NATURE COMMUNICATIONS MEDICINE",
+  "url": "https://www.nature.com/commsmed.rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "NPJ QUANTUM INFORMATION",
+  "url": "https://www.nature.com/npjqi.rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "NPJ SCIENCE OF LEARNING",
+  "url": "https://www.nature.com/npjscilearn.rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "NPJ CLIMATE AND ATMOSPHERIC SCIENCE",
+  "url": "https://www.nature.com/npjclimatsci.rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "NPJ GENOMIC MEDICINE",
+  "url": "https://www.nature.com/npjgenmed.rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "NPJ VACCINES",
+  "url": "https://www.nature.com/npjvaccines.rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "NPJ FLEXIBLE ELECTRONICS",
+  "url": "https://www.nature.com/npjflexelectron.rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "NPJ 2D MATERIALS",
+  "url": "https://www.nature.com/npj2dmaterials.rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "NPJ SPACE EXPLORATION",
+  "url": "https://www.nature.com/npjspaceexplor.rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "NPJ ARTIFICIAL INTELLIGENCE",
+  "url": "https://www.nature.com/npjai.rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "NPJ MENTAL HEALTH",
+  "url": "https://www.nature.com/npjmentalhealth.rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "PHYS.ORG CHEMISTRY NEWS",
+  "url": "https://phys.org/rss-feed/chemistry-news/",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "PHYS.ORG NANOTECH NEWS",
+  "url": "https://phys.org/rss-feed/nanotech-news/",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "PHYS.ORG TECHNOLOGY NEWS",
+  "url": "https://phys.org/rss-feed/technology-news/",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY SPACE EXPLORATION",
+  "url": "https://www.sciencedaily.com/rss/space_time/space_exploration.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY ASTRONOMY",
+  "url": "https://www.sciencedaily.com/rss/space_time/astronomy.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY ASTROPHYSICS",
+  "url": "https://www.sciencedaily.com/rss/space_time/astrophysics.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY SOLAR SYSTEM",
+  "url": "https://www.sciencedaily.com/rss/space_time/solar_system.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY EXTRASOLAR PLANETS",
+  "url": "https://www.sciencedaily.com/rss/space_time/extrasolar_planets.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY GEOLOGY",
+  "url": "https://www.sciencedaily.com/rss/earth_climate/geology.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY CLIMATE",
+  "url": "https://www.sciencedaily.com/rss/earth_climate/climate.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY OCEANOGRAPHY",
+  "url": "https://www.sciencedaily.com/rss/earth_climate/oceanography.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY WEATHER",
+  "url": "https://www.sciencedaily.com/rss/earth_climate/weather.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY ENVIRONMENTAL SCIENCE",
+  "url": "https://www.sciencedaily.com/rss/earth_climate/environmental_science.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY ECOLOGY",
+  "url": "https://www.sciencedaily.com/rss/earth_climate/ecology.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY EARLY HUMANS",
+  "url": "https://www.sciencedaily.com/rss/fossils_ruins/early_humans.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY HUMAN EVOLUTION",
+  "url": "https://www.sciencedaily.com/rss/fossils_ruins/human_evolution.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY PALEONTOLOGY",
+  "url": "https://www.sciencedaily.com/rss/fossils_ruins/paleontology.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY ARCHAEOLOGY",
+  "url": "https://www.sciencedaily.com/rss/fossils_ruins/archaeology.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY ANTHROPOLOGY",
+  "url": "https://www.sciencedaily.com/rss/fossils_ruins/anthropology.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY BIOLOGY",
+  "url": "https://www.sciencedaily.com/rss/plants_animals/biology.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY ZOOLOGY",
+  "url": "https://www.sciencedaily.com/rss/plants_animals/zoology.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY BOTANY",
+  "url": "https://www.sciencedaily.com/rss/plants_animals/botany.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY GENETICS",
+  "url": "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY EVOLUTION",
+  "url": "https://www.sciencedaily.com/rss/plants_animals/evolution.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY MARINE BIOLOGY",
+  "url": "https://www.sciencedaily.com/rss/plants_animals/marine_biology.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY PHYSICS",
+  "url": "https://www.sciencedaily.com/rss/matter_energy/physics.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY CHEMISTRY",
+  "url": "https://www.sciencedaily.com/rss/matter_energy/chemistry.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY NANOTECHNOLOGY",
+  "url": "https://www.sciencedaily.com/rss/matter_energy/nanotechnology.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY MATERIALS SCIENCE",
+  "url": "https://www.sciencedaily.com/rss/matter_energy/materials_science.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY QUANTUM PHYSICS",
+  "url": "https://www.sciencedaily.com/rss/matter_energy/quantum_physics.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY COMPUTER SCIENCE",
+  "url": "https://www.sciencedaily.com/rss/computers_math/computer_science.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY MATHEMATICS",
+  "url": "https://www.sciencedaily.com/rss/computers_math/mathematics.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY CANCER",
+  "url": "https://www.sciencedaily.com/rss/health_medicine/cancer.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY HEART DISEASE",
+  "url": "https://www.sciencedaily.com/rss/health_medicine/heart_disease.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY DIABETES",
+  "url": "https://www.sciencedaily.com/rss/health_medicine/diabetes.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY NUTRITION",
+  "url": "https://www.sciencedaily.com/rss/health_medicine/nutrition.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY PHARMACOLOGY",
+  "url": "https://www.sciencedaily.com/rss/health_medicine/pharmacology.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY PSYCHOLOGY",
+  "url": "https://www.sciencedaily.com/rss/mind_brain/psychology.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY NEUROSCIENCE",
+  "url": "https://www.sciencedaily.com/rss/mind_brain/neuroscience.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCEDAILY MENTAL HEALTH",
+  "url": "https://www.sciencedaily.com/rss/mind_brain/mental_health.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "BIORXIV BIOCHEMISTRY",
+  "url": "https://connect.biorxiv.org/biorxiv_xml.php?subject=biochemistry",
+  "area": "BIOLOGÍA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "BIORXIV BIOENGINEERING",
+  "url": "https://connect.biorxiv.org/biorxiv_xml.php?subject=bioengineering",
+  "area": "BIOLOGÍA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "BIORXIV BIOINFORMATICS",
+  "url": "https://connect.biorxiv.org/biorxiv_xml.php?subject=bioinformatics",
+  "area": "BIOLOGÍA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "BIORXIV BIOPHYSICS",
+  "url": "https://connect.biorxiv.org/biorxiv_xml.php?subject=biophysics",
+  "area": "BIOLOGÍA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "BIORXIV ECOLOGY",
+  "url": "https://connect.biorxiv.org/biorxiv_xml.php?subject=ecology",
+  "area": "BIOLOGÍA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "BIORXIV EPIDEMIOLOGY",
+  "url": "https://connect.biorxiv.org/biorxiv_xml.php?subject=epidemiology",
+  "area": "BIOLOGÍA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "BIORXIV EVOLUTIONARY BIOLOGY",
+  "url": "https://connect.biorxiv.org/biorxiv_xml.php?subject=evolutionary-biology",
+  "area": "BIOLOGÍA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "BIORXIV GENETICS",
+  "url": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genetics",
+  "area": "BIOLOGÍA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "BIORXIV GENOMICS",
+  "url": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+  "area": "BIOLOGÍA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "BIORXIV IMMUNOLOGY",
+  "url": "https://connect.biorxiv.org/biorxiv_xml.php?subject=immunology",
+  "area": "BIOLOGÍA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "BIORXIV MICROBIOLOGY",
+  "url": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+  "area": "BIOLOGÍA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "BIORXIV NEUROSCIENCE",
+  "url": "https://connect.biorxiv.org/biorxiv_xml.php?subject=neuroscience",
+  "area": "BIOLOGÍA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "BIORXIV PALEONTOLOGY",
+  "url": "https://connect.biorxiv.org/biorxiv_xml.php?subject=paleontology",
+  "area": "BIOLOGÍA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "BIORXIV PATHOLOGY",
+  "url": "https://connect.biorxiv.org/biorxiv_xml.php?subject=pathology",
+  "area": "BIOLOGÍA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "BIORXIV PHYSIOLOGY",
+  "url": "https://connect.biorxiv.org/biorxiv_xml.php?subject=physiology",
+  "area": "BIOLOGÍA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "BIORXIV ZOOLOGY",
+  "url": "https://connect.biorxiv.org/biorxiv_xml.php?subject=zoology",
+  "area": "BIOLOGÍA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MEDRXIV ANESTHESIA",
+  "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=anesthesia",
+  "area": "SALUD",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MEDRXIV DERMATOLOGY",
+  "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=dermatology",
+  "area": "SALUD",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MEDRXIV ENDOCRINOLOGY",
+  "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=endocrinology",
+  "area": "SALUD",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MEDRXIV EPIDEMIOLOGY",
+  "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=epidemiology",
+  "area": "SALUD",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MEDRXIV GASTROENTEROLOGY",
+  "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=gastroenterology",
+  "area": "SALUD",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MEDRXIV HEMATOLOGY",
+  "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=hematology",
+  "area": "SALUD",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MEDRXIV NEPHROLOGY",
+  "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=nephrology",
+  "area": "SALUD",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MEDRXIV NEUROLOGY",
+  "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=neurology",
+  "area": "SALUD",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MEDRXIV NURSING",
+  "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=nursing",
+  "area": "SALUD",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MEDRXIV NUTRITION",
+  "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=nutrition",
+  "area": "SALUD",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MEDRXIV ONCOLOGY",
+  "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=oncology",
+  "area": "SALUD",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MEDRXIV OPHTHALMOLOGY",
+  "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=ophthalmology",
+  "area": "SALUD",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MEDRXIV ORTHOPEDICS",
+  "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=orthopedics",
+  "area": "SALUD",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MEDRXIV OTOLARYNGOLOGY",
+  "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=otolaryngology",
+  "area": "SALUD",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MEDRXIV PATHOLOGY",
+  "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=pathology",
+  "area": "SALUD",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MEDRXIV PEDIATRICS",
+  "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=pediatrics",
+  "area": "SALUD",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MEDRXIV RHEUMATOLOGY",
+  "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=rheumatology",
+  "area": "SALUD",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MEDRXIV SURGERY",
+  "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=surgery",
+  "area": "SALUD",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MEDRXIV TOXICOLOGY",
+  "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=toxicology",
+  "area": "SALUD",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MEDRXIV TRANSPLANTATION",
+  "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=transplantation",
+  "area": "SALUD",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MEDRXIV UROLOGY",
+  "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=urology",
+  "area": "SALUD",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "ARXIV CS.DC",
+  "url": "https://arxiv.org/rss/cs.DC",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "ARXIV CS.NE",
+  "url": "https://arxiv.org/rss/cs.NE",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "U. LEON",
+  "url": "https://www.unileon.es/noticias/feed/",
+  "area": "CIENCIA",
+  "pais": "España",
+  "idioma": "es"
+ },
+ {
+  "fuente": "U. CADIZ",
+  "url": "https://www.uca.es/feed/",
+  "area": "CIENCIA",
+  "pais": "España",
+  "idioma": "es"
+ },
+ {
+  "fuente": "U. CORDOBA ARG",
+  "url": "https://www.unc.edu.ar/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Argentina",
+  "idioma": "es"
+ },
+ {
+  "fuente": "U. LA PLATA",
+  "url": "https://www.unlp.edu.ar/feed/",
+  "area": "CIENCIA",
+  "pais": "Argentina",
+  "idioma": "es"
+ },
+ {
+  "fuente": "U. ROSARIO COL",
+  "url": "https://www.urosario.edu.co/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Colombia",
+  "idioma": "es"
+ },
+ {
+  "fuente": "U. EAFIT",
+  "url": "https://www.eafit.edu.co/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Colombia",
+  "idioma": "es"
+ },
+ {
+  "fuente": "U. LIMA",
+  "url": "https://www.ulima.edu.pe/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Perú",
+  "idioma": "es"
+ },
+ {
+  "fuente": "U. PANAMA",
+  "url": "https://www.up.ac.pa/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Panamá",
+  "idioma": "es"
+ },
+ {
+  "fuente": "U. MAYOR SAN SIMON",
+  "url": "https://www.umss.edu.bo/noticias/feed/",
+  "area": "CIENCIA",
+  "pais": "Bolivia",
+  "idioma": "es"
+ },
+ {
+  "fuente": "USFQ ECUADOR",
+  "url": "https://www.usfq.edu.ec/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Ecuador",
+  "idioma": "es"
+ },
+ {
+  "fuente": "UC SANTA BARBARA",
+  "url": "https://www.ucsb.edu/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Estados Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "U. COLORADO BOULDER",
+  "url": "https://www.colorado.edu/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Estados Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "ARIZONA STATE U",
+  "url": "https://www.asu.edu/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Estados Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "WASHINGTON STATE U",
+  "url": "https://www.wsu.edu/feed/",
+  "area": "CIENCIA",
+  "pais": "Estados Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "RENSSELAER POLYTECHNIC",
+  "url": "https://www.rpi.edu/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Estados Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "U. SAN FRANCISCO",
+  "url": "https://www.usfca.edu/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Estados Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "U. TORONTO",
+  "url": "https://www.utoronto.ca/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Canadá",
+  "idioma": "en"
+ },
+ {
+  "fuente": "U. WATERLOO",
+  "url": "https://www.uwaterloo.ca/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Canadá",
+  "idioma": "en"
+ },
+ {
+  "fuente": "U. OTTAWA",
+  "url": "https://www.uottawa.ca/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Canadá",
+  "idioma": "en"
+ },
+ {
+  "fuente": "QUEENS U CANADA",
+  "url": "https://www.queensu.ca/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Canadá",
+  "idioma": "en"
+ },
+ {
+  "fuente": "U. MANITOBA",
+  "url": "https://www.umanitoba.ca/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Canadá",
+  "idioma": "en"
+ },
+ {
+  "fuente": "YORK U CANADA",
+  "url": "https://www.yorku.ca/feed/",
+  "area": "CIENCIA",
+  "pais": "Canadá",
+  "idioma": "en"
+ },
+ {
+  "fuente": "US DEPARTMENT OF ENERGY",
+  "url": "https://www.energy.gov/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "THE CONVERSATION AU",
+  "url": "https://theconversation.com/au/articles.atom",
+  "area": "CIENCIA",
+  "pais": "Australia",
+  "idioma": "en"
+ },
+ {
+  "fuente": "THE CONVERSATION CA",
+  "url": "https://theconversation.com/ca/articles.atom",
+  "area": "CIENCIA",
+  "pais": "Canadá",
+  "idioma": "en"
+ },
+ {
+  "fuente": "THE CONVERSATION AFRICA",
+  "url": "https://theconversation.com/africa/articles.atom",
+  "area": "CIENCIA",
+  "pais": "África",
+  "idioma": "en"
+ },
+ {
+  "fuente": "THE CONVERSATION NZ",
+  "url": "https://theconversation.com/nz/articles.atom",
+  "area": "CIENCIA",
+  "pais": "Nueva Zelanda",
+  "idioma": "en"
+ },
+ {
+  "fuente": "THE CONVERSATION ID",
+  "url": "https://theconversation.com/id/articles.atom",
+  "area": "CIENCIA",
+  "pais": "Indonesia",
+  "idioma": "en"
+ },
+ {
+  "fuente": "THE GUARDIAN EDUCATION",
+  "url": "https://www.theguardian.com/education/rss",
+  "area": "CIENCIA",
+  "pais": "Reino Unido",
+  "idioma": "en"
+ },
+ {
+  "fuente": "THE GUARDIAN GLOBAL-DEVELOPMENT",
+  "url": "https://www.theguardian.com/global-development/rss",
+  "area": "CIENCIA",
+  "pais": "Reino Unido",
+  "idioma": "en"
+ },
+ {
+  "fuente": "KANAZAWA U",
+  "url": "https://www.kanazawa-u.ac.jp/feed/",
+  "area": "CIENCIA",
+  "pais": "Japón",
+  "idioma": "ja"
+ },
+ {
+  "fuente": "NIIGATA U",
+  "url": "https://www.niigata-u.ac.jp/en/feed/",
+  "area": "CIENCIA",
+  "pais": "Japón",
+  "idioma": "ja"
+ },
+ {
+  "fuente": "FENG CHIA U",
+  "url": "https://www.fcu.edu.tw/feed/",
+  "area": "CIENCIA",
+  "pais": "Taiwán",
+  "idioma": "zh"
+ },
+ {
+  "fuente": "HKUST",
+  "url": "https://www.hkust.edu.hk/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Hong Kong",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SMU SINGAPORE",
+  "url": "https://www.smu.edu.sg/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Singapur",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UCSI MALAYSIA",
+  "url": "https://www.ucsiuniversity.edu.my/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Malasia",
+  "idioma": "en"
+ },
+ {
+  "fuente": "DIPONEGORO",
+  "url": "https://www.undip.ac.id/feed/",
+  "area": "CIENCIA",
+  "pais": "Indonesia",
+  "idioma": "id"
+ },
+ {
+  "fuente": "HASANUDDIN",
+  "url": "https://www.unhas.ac.id/feed/",
+  "area": "CIENCIA",
+  "pais": "Indonesia",
+  "idioma": "id"
+ },
+ {
+  "fuente": "THAMMASAT",
+  "url": "https://www.tu.ac.th/feed/",
+  "area": "CIENCIA",
+  "pais": "Tailandia",
+  "idioma": "th"
+ },
+ {
+  "fuente": "KING MONGKUT THONBURI",
+  "url": "https://www.kmutt.ac.th/feed/",
+  "area": "CIENCIA",
+  "pais": "Tailandia",
+  "idioma": "th"
+ },
+ {
+  "fuente": "SURANAREE",
+  "url": "https://sut.ac.th/feed/",
+  "area": "CIENCIA",
+  "pais": "Tailandia",
+  "idioma": "th"
+ },
+ {
+  "fuente": "IIT MADRAS",
+  "url": "https://www.iitm.ac.in/rss.xml",
+  "area": "CIENCIA",
+  "pais": "India",
+  "idioma": "en"
+ },
+ {
+  "fuente": "IIT KANPUR",
+  "url": "https://www.iitk.ac.in/rss.xml",
+  "area": "CIENCIA",
+  "pais": "India",
+  "idioma": "en"
+ },
+ {
+  "fuente": "JNU DELHI",
+  "url": "https://www.jnu.ac.in/rss.xml",
+  "area": "CIENCIA",
+  "pais": "India",
+  "idioma": "en"
+ },
+ {
+  "fuente": "VIT INDIA",
+  "url": "https://www.vit.ac.in/feed/",
+  "area": "CIENCIA",
+  "pais": "India",
+  "idioma": "en"
+ },
+ {
+  "fuente": "AMRITA INDIA",
+  "url": "https://www.amrita.edu/feed/",
+  "area": "CIENCIA",
+  "pais": "India",
+  "idioma": "en"
+ },
+ {
+  "fuente": "U. CHITTAGONG",
+  "url": "https://www.cu.ac.bd/feed/",
+  "area": "CIENCIA",
+  "pais": "Bangladés",
+  "idioma": "en"
+ },
+ {
+  "fuente": "U. MORATUWA",
+  "url": "https://www.uom.lk/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Sri Lanka",
+  "idioma": "en"
+ },
+ {
+  "fuente": "LUMS PAKISTAN",
+  "url": "https://www.lums.edu.pk/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Pakistán",
+  "idioma": "en"
+ },
+ {
+  "fuente": "TEL AVIV U",
+  "url": "https://www.tau.ac.il/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Israel",
+  "idioma": "he"
+ },
+ {
+  "fuente": "BAR ILAN U",
+  "url": "https://www.biu.ac.il/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Israel",
+  "idioma": "he"
+ },
+ {
+  "fuente": "KING SAUD U",
+  "url": "https://www.ksu.edu.sa/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Arabia Saudita",
+  "idioma": "ar"
+ },
+ {
+  "fuente": "QATAR U",
+  "url": "https://www.qu.edu.qa/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Qatar",
+  "idioma": "ar"
+ },
+ {
+  "fuente": "HAMAD BIN KHALIFA",
+  "url": "https://www.hbku.edu.qa/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Qatar",
+  "idioma": "en"
+ },
+ {
+  "fuente": "AMERICAN U SHARJAH",
+  "url": "https://www.aus.edu/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Emiratos Árabes Unidos",
+  "idioma": "en"
+ },
+ {
+  "fuente": "U. NIZWA OMAN",
+  "url": "https://www.unizwa.edu.om/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Omán",
+  "idioma": "ar"
+ },
+ {
+  "fuente": "U. BAHRAIN",
+  "url": "https://www.uob.edu.bh/feed/",
+  "area": "CIENCIA",
+  "pais": "Baréin",
+  "idioma": "ar"
+ },
+ {
+  "fuente": "NAZARBAYEV U",
+  "url": "https://www.nu.edu.kz/feed/",
+  "area": "CIENCIA",
+  "pais": "Kazajistán",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MALOKA BOGOTA",
+  "url": "https://maloka.org/feed/",
+  "area": "CIENCIA",
+  "pais": "Colombia",
+  "idioma": "es"
+ },
+ {
+  "fuente": "INSTITUTO DE TECNOLOGIA DE CAMBOYA",
+  "url": "https://itc.edu.kh/feed/",
+  "area": "TECNOLOGÍA",
+  "pais": "Camboya",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD INTERNACIONAL PARAGON",
+  "url": "https://www.paragoniu.edu.kh/feed/",
+  "area": "CIENCIA",
+  "pais": "Camboya",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD PUTHISASTRA",
+  "url": "https://www.puthisastra.edu.kh/feed/",
+  "area": "SALUD",
+  "pais": "Camboya",
+  "idioma": "en"
+ },
+ {
+  "fuente": "REBELLIONS AI",
+  "url": "https://rebellions.ai/feed/",
+  "area": "IA",
+  "pais": "Corea del Sur",
+  "idioma": "en"
+ },
+ {
+  "fuente": "AGENCIA ESPACIAL DE FILIPINAS",
+  "url": "https://philsa.gov.ph/feed/",
+  "area": "ESPACIO",
+  "pais": "Filipinas",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD ATENEO DE DAVAO",
+  "url": "https://www.addu.edu.ph/feed/",
+  "area": "CIENCIA",
+  "pais": "Filipinas",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE CIENCIA Y TECNOLOGIA DE MINDANAO",
+  "url": "https://www.ustp.edu.ph/feed/",
+  "area": "TECNOLOGÍA",
+  "pais": "Filipinas",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE CIENCIA Y TECNOLOGIA DE NUEVA ECIJA",
+  "url": "https://neust.edu.ph/feed/",
+  "area": "TECNOLOGÍA",
+  "pais": "Filipinas",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD DEL SUR DE MINDANAO",
+  "url": "https://www.usm.edu.ph/feed/",
+  "area": "CIENCIA",
+  "pais": "Filipinas",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD ESTATAL DE BENGUET",
+  "url": "https://bsu.edu.ph/feed/",
+  "area": "CIENCIA",
+  "pais": "Filipinas",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD ESTATAL DE BOHOL",
+  "url": "https://bisu.edu.ph/feed/",
+  "area": "CIENCIA",
+  "pais": "Filipinas",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD ESTATAL DE CAVITE",
+  "url": "https://cvsu.edu.ph/feed/",
+  "area": "CIENCIA",
+  "pais": "Filipinas",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD ESTATAL DE DAVAO DEL NORTE",
+  "url": "https://dnsc.edu.ph/feed/",
+  "area": "CIENCIA",
+  "pais": "Filipinas",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD ESTATAL DE DAVAO ORIENTAL",
+  "url": "https://dorsu.edu.ph/feed/",
+  "area": "CIENCIA",
+  "pais": "Filipinas",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD ESTATAL DE MINDANAO OCCIDENTAL",
+  "url": "https://wmsu.edu.ph/?feed=rss2",
+  "area": "CIENCIA",
+  "pais": "Filipinas",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD ESTATAL DE QUEZON DEL SUR",
+  "url": "https://www.slsu.edu.ph/feed/",
+  "area": "CIENCIA",
+  "pais": "Filipinas",
+  "idioma": "en"
+ },
+ {
+  "fuente": "HCLTECH",
+  "url": "https://www.hcltech.com/rss.xml",
+  "area": "TECNOLOGÍA",
+  "pais": "India",
+  "idioma": "en"
+ },
+ {
+  "fuente": "IIT DHARWAD",
+  "url": "https://www.iitdh.ac.in/rss.xml",
+  "area": "TECNOLOGÍA",
+  "pais": "India",
+  "idioma": "en"
+ },
+ {
+  "fuente": "INSTITUTO INDIO DE CIENCIA Y TECNOLOGIA ESPACIAL",
+  "url": "https://www.iist.ac.in/rss.xml",
+  "area": "ESPACIO",
+  "pais": "India",
+  "idioma": "en"
+ },
+ {
+  "fuente": "NIT MIZORAM",
+  "url": "https://nitmz.ac.in/feed/",
+  "area": "TECNOLOGÍA",
+  "pais": "India",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD BUDI LUHUR",
+  "url": "https://www.budiluhur.ac.id/feed/",
+  "area": "CIENCIA",
+  "pais": "Indonesia",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD CENDERAWASIH",
+  "url": "https://www.uncen.ac.id/feed/",
+  "area": "CIENCIA",
+  "pais": "Indonesia",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD CRISTIANA SATYA WACANA",
+  "url": "https://www.uksw.edu/feed/",
+  "area": "CIENCIA",
+  "pais": "Indonesia",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE LAMPUNG",
+  "url": "https://www.unila.ac.id/feed/",
+  "area": "CIENCIA",
+  "pais": "Indonesia",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD ESTATAL DE SEMARANG",
+  "url": "https://unnes.ac.id/feed/",
+  "area": "CIENCIA",
+  "pais": "Indonesia",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD MUHAMMADIYAH DE MALANG",
+  "url": "https://umm.ac.id/feed/",
+  "area": "CIENCIA",
+  "pais": "Indonesia",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD PARAMADINA",
+  "url": "https://paramadina.ac.id/index.php/feed/",
+  "area": "CIENCIA",
+  "pais": "Indonesia",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD PATTIMURA",
+  "url": "https://unpatti.ac.id/feed/",
+  "area": "CIENCIA",
+  "pais": "Indonesia",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE DIYALA",
+  "url": "https://uodiyala.edu.iq/feed/",
+  "area": "CIENCIA",
+  "pais": "Irak",
+  "idioma": "en"
+ },
+ {
+  "fuente": "INSTITUTO DE TECNOLOGIA DE MURORAN",
+  "url": "https://muroran-it.ac.jp/feed/",
+  "area": "TECNOLOGÍA",
+  "pais": "Japón",
+  "idioma": "ja"
+ },
+ {
+  "fuente": "INSTITUTO NACIONAL DE GENETICA JAPON",
+  "url": "https://www.nig.ac.jp/feed/",
+  "area": "BIOLOGÍA",
+  "pais": "Japón",
+  "idioma": "en"
+ },
+ {
+  "fuente": "NARO JAPON",
+  "url": "https://www.naro.go.jp/top_new_feed.xml",
+  "area": "CIENCIA",
+  "pais": "Japón",
+  "idioma": "en"
+ },
+ {
+  "fuente": "OBSERVATORIO ASTRONOMICO NACIONAL DE JAPON",
+  "url": "https://www.nao.ac.jp/atom.xml",
+  "area": "ESPACIO",
+  "pais": "Japón",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD AZABU",
+  "url": "https://www.azabu-u.ac.jp/atom.xml",
+  "area": "CIENCIA",
+  "pais": "Japón",
+  "idioma": "ja"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE AICHI",
+  "url": "https://www.aichi-u.ac.jp/rss.xml?id=39875",
+  "area": "CIENCIA",
+  "pais": "Japón",
+  "idioma": "ja"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE FUKUOKA",
+  "url": "https://www.fukuoka-u.ac.jp/rss/news.xml",
+  "area": "CIENCIA",
+  "pais": "Japón",
+  "idioma": "ja"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE KAGAWA",
+  "url": "https://www.kagawa-u.ac.jp/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Japón",
+  "idioma": "ja"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE KANAZAWA",
+  "url": "https://kanazawa-u.ac.jp/feed/",
+  "area": "CIENCIA",
+  "pais": "Japón",
+  "idioma": "ja"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE KOCHI",
+  "url": "https://www.kochi-u.ac.jp/news/feed/",
+  "area": "CIENCIA",
+  "pais": "Japón",
+  "idioma": "ja"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE KUMAMOTO",
+  "url": "https://www.kumamoto-u.ac.jp/RSS",
+  "area": "CIENCIA",
+  "pais": "Japón",
+  "idioma": "ja"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE LA CIUDAD DE NAGOYA",
+  "url": "https://www.nagoya-cu.ac.jp/news.xml",
+  "area": "CIENCIA",
+  "pais": "Japón",
+  "idioma": "ja"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE MIYAZAKI",
+  "url": "https://www.miyazaki-u.ac.jp/newsrelease/atom.xml",
+  "area": "CIENCIA",
+  "pais": "Japón",
+  "idioma": "ja"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE SHIGA",
+  "url": "https://www.shiga-u.ac.jp/feed/",
+  "area": "CIENCIA",
+  "pais": "Japón",
+  "idioma": "ja"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE TOTTORI",
+  "url": "https://www.tottori-u.ac.jp/services/rdf/rss10/1036.xml",
+  "area": "CIENCIA",
+  "pais": "Japón",
+  "idioma": "ja"
+ },
+ {
+  "fuente": "UNIVERSIDAD KOKUGAKUIN",
+  "url": "https://www.kokugakuin.ac.jp/feed",
+  "area": "CIENCIA",
+  "pais": "Japón",
+  "idioma": "ja"
+ },
+ {
+  "fuente": "UNIVERSIDAD KONAN",
+  "url": "https://www.konan-u.ac.jp/news/feed",
+  "area": "CIENCIA",
+  "pais": "Japón",
+  "idioma": "ja"
+ },
+ {
+  "fuente": "UNIVERSIDAD TECNOLOGICA DE NAGAOKA",
+  "url": "https://www.nagaokaut.ac.jp/news/rss.xml",
+  "area": "TECNOLOGÍA",
+  "pais": "Japón",
+  "idioma": "ja"
+ },
+ {
+  "fuente": "UNIVERSIDAD TOKAI",
+  "url": "https://www.u-tokai.ac.jp/feed/",
+  "area": "CIENCIA",
+  "pais": "Japón",
+  "idioma": "ja"
+ },
+ {
+  "fuente": "CONSEJO NACIONAL DE INVESTIGACION CIENTIFICA LIBANO",
+  "url": "https://cnrs.edu.lb/feed/",
+  "area": "CIENCIA",
+  "pais": "Líbano",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MIMOS MALASIA",
+  "url": "https://www.mimos.my/feed/",
+  "area": "TECNOLOGÍA",
+  "pais": "Malasia",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE EDUCACION SULTAN IDRIS",
+  "url": "https://www.upsi.edu.my/feed/",
+  "area": "CIENCIA",
+  "pais": "Malasia",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD ISLAMICA DE CIENCIAS DE MALASIA",
+  "url": "https://www.usim.edu.my/feed/",
+  "area": "CIENCIA",
+  "pais": "Malasia",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD SUNWAY",
+  "url": "https://sunway.edu.my/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Malasia",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD TAYLOR",
+  "url": "https://www.taylors.edu.my/feed/",
+  "area": "CIENCIA",
+  "pais": "Malasia",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD NACIONAL DE MALDIVAS",
+  "url": "https://mnu.edu.mv/feed/",
+  "area": "CIENCIA",
+  "pais": "Maldivas",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD TECNOLOGICA DE YANGON",
+  "url": "https://ytu.edu.mm/feed/",
+  "area": "TECNOLOGÍA",
+  "pais": "Myanmar",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE POKHARA",
+  "url": "https://pu.edu.np/feed/",
+  "area": "CIENCIA",
+  "pais": "Nepal",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD LUMBINI BUDDHA",
+  "url": "https://lbu.edu.np/feed/",
+  "area": "CIENCIA",
+  "pais": "Nepal",
+  "idioma": "en"
+ },
+ {
+  "fuente": "GIKI PAKISTAN",
+  "url": "https://giki.edu.pk/feed/",
+  "area": "TECNOLOGÍA",
+  "pais": "Pakistán",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD ISLAMICA INTERNACIONAL ISLAMABAD",
+  "url": "https://www.iiu.edu.pk/feed/",
+  "area": "CIENCIA",
+  "pais": "Pakistán",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD ISLAMICA DE GAZA",
+  "url": "https://www.iugaza.edu.ps/feed/",
+  "area": "CIENCIA",
+  "pais": "Palestina",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE HOMS",
+  "url": "https://homs-univ.edu.sy/feed/",
+  "area": "CIENCIA",
+  "pais": "Siria",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD ABIERTA DE SRI LANKA",
+  "url": "https://ou.ac.lk/feed/",
+  "area": "CIENCIA",
+  "pais": "Sri Lanka",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE JAFFNA",
+  "url": "https://jfn.ac.lk/feed/",
+  "area": "CIENCIA",
+  "pais": "Sri Lanka",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE VAVUNIYA",
+  "url": "https://www.vau.ac.lk/feed/",
+  "area": "CIENCIA",
+  "pais": "Sri Lanka",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD NSBM",
+  "url": "https://www.nsbm.ac.lk/feed/",
+  "area": "CIENCIA",
+  "pais": "Sri Lanka",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD UVA WELLASSA",
+  "url": "https://www.uwu.ac.lk/feed/",
+  "area": "CIENCIA",
+  "pais": "Sri Lanka",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MTEC TAILANDIA",
+  "url": "https://www.mtec.or.th/feed/",
+  "area": "CIENCIA",
+  "pais": "Tailandia",
+  "idioma": "en"
+ },
+ {
+  "fuente": "NECTEC TAILANDIA",
+  "url": "https://www.nectec.or.th/feed",
+  "area": "TECNOLOGÍA",
+  "pais": "Tailandia",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE LA CAMARA DE COMERCIO DE TAILANDIA",
+  "url": "https://www.utcc.ac.th/feed/",
+  "area": "CIENCIA",
+  "pais": "Tailandia",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD SRIPATUM",
+  "url": "https://www.spu.ac.th/feed/",
+  "area": "CIENCIA",
+  "pais": "Tailandia",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD MING CHUAN",
+  "url": "https://web2.mcu.edu.tw/feed/",
+  "area": "CIENCIA",
+  "pais": "Taiwán",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE BELLAS ARTES MIMAR SINAN",
+  "url": "https://msgsu.edu.tr/feed/",
+  "area": "ARTES PLÁSTICAS",
+  "pais": "Turquía",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD ESTAMBUL AREL",
+  "url": "https://arel.edu.tr/feed/",
+  "area": "CIENCIA",
+  "pais": "Turquía",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD HALIC",
+  "url": "https://halic.edu.tr/tr/feed",
+  "area": "CIENCIA",
+  "pais": "Turquía",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD ISTINYE",
+  "url": "https://www.istinye.edu.tr/tr/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Turquía",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD NACIONAL DE ECONOMIA VIETNAM",
+  "url": "https://neu.edu.vn/feed/",
+  "area": "CIENCIAS SOCIALES",
+  "pais": "Vietnam",
   "idioma": "en"
  }
 ]
