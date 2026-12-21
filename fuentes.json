@@ -935,13 +935,6 @@
   "idioma": "es"
  },
  {
-  "fuente": "ELDIARIO CIENCIA",
-  "url": "https://www.eldiario.es/rss/",
-  "area": "CIENCIA",
-  "pais": "España",
-  "idioma": "es"
- },
- {
   "fuente": "HIPERTEXTUAL",
   "url": "https://hipertextual.com/feed",
   "area": "TECNOLOGÍA",
@@ -1750,22 +1743,8 @@
   "empresa": "Sarvam AI"
  },
  {
-  "fuente": "THE HINDU CIENCIA-TEC",
-  "url": "https://www.thehindu.com/sci-tech/feeder/default.rss",
-  "area": "CIENCIA",
-  "pais": "India",
-  "idioma": "en"
- },
- {
   "fuente": "THE WIRE SCIENCE",
   "url": "https://science.thewire.in/feed",
-  "area": "CIENCIA",
-  "pais": "India",
-  "idioma": "en"
- },
- {
-  "fuente": "TIMES OF INDIA CIENCIA",
-  "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
   "area": "CIENCIA",
   "pais": "India",
   "idioma": "en"
@@ -2192,15 +2171,6 @@
   "idioma": "en"
  },
  {
-  "fuente": "GUARDIAN ARTE Y DISEÑO",
-  "url": "https://www.theguardian.com/artanddesign/rss",
-  "area": "ARTES PLÁSTICAS",
-  "region": "Europa",
-  "notas": "Verificado 12 dic 2026: 23 entradas, última Fri, 11 Dec 2026 18:11:51.",
-  "pais": "Internacional",
-  "idioma": "en"
- },
- {
   "fuente": "GUGGENHEIM",
   "url": "https://www.guggenheim.org/feed",
   "area": "ARTES PLÁSTICAS",
@@ -2250,13 +2220,6 @@
   "fuente": "IEEE SPECTRUM IA",
   "url": "https://spectrum.ieee.org/rss/topic/artificial-intelligence",
   "area": "INTELIGENCIA ARTIFICIAL",
-  "pais": "Internacional",
-  "idioma": "en"
- },
- {
-  "fuente": "INDEPENDENT CIENCIA",
-  "url": "https://www.independent.co.uk/news/science/rss",
-  "area": "CIENCIA",
   "pais": "Internacional",
   "idioma": "en"
  },
@@ -2703,27 +2666,6 @@
   "fuente": "TEXAS AUSTIN",
   "url": "https://news.utexas.edu/feed/",
   "area": "CIENCIA",
-  "pais": "Internacional",
-  "idioma": "en"
- },
- {
-  "fuente": "THE GUARDIAN CIENCIA",
-  "url": "https://www.theguardian.com/science/rss",
-  "area": "CIENCIA",
-  "pais": "Internacional",
-  "idioma": "en"
- },
- {
-  "fuente": "THE GUARDIAN MEDIO AMBIENTE",
-  "url": "https://www.theguardian.com/environment/rss",
-  "area": "CLIMA",
-  "pais": "Internacional",
-  "idioma": "en"
- },
- {
-  "fuente": "THE GUARDIAN TECNOLOGÍA",
-  "url": "https://www.theguardian.com/technology/rss",
-  "area": "TECNOLOGÍA",
   "pais": "Internacional",
   "idioma": "en"
  },
@@ -3359,13 +3301,6 @@
   "pais": "Países Bajos",
   "idioma": "en",
   "empresa": "Weaviate"
- },
- {
-  "fuente": "LA REPUBLICA PERU",
-  "url": "https://larepublica.pe/rss/ciencia.xml",
-  "area": "CIENCIA",
-  "pais": "Perú",
-  "idioma": "es"
  },
  {
   "fuente": "FORUM AKADEMICKIE",
@@ -5158,5 +5093,19 @@
   "pais": "Uganda",
   "idioma": "en",
   "notas": "Fase 7 universidad gratuita verificada RSS 10 entradas, última 2026-12-11, artículo ~734 palabras"
+ },
+ {
+  "fuente": "THE CONVERSATION GLOBAL",
+  "url": "https://theconversation.com/global/articles.atom",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "THE CONVERSATION US",
+  "url": "https://theconversation.com/us/articles.atom",
+  "area": "CIENCIA",
+  "pais": "Estados Unidos",
+  "idioma": "en"
  }
 ]
