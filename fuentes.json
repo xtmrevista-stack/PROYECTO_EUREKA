@@ -390,13 +390,6 @@
   "idioma": "en"
  },
  {
-  "fuente": "MCGILL REPORTER",
-  "url": "https://reporter.mcgill.ca/feed/",
-  "area": "CIENCIA",
-  "pais": "Canadá",
-  "idioma": "en"
- },
- {
   "fuente": "MCMASTER DAILY NEWS",
   "url": "https://dailynews.mcmaster.ca/feed/",
   "area": "CIENCIA",
@@ -931,13 +924,6 @@
   "fuente": "CSIC",
   "url": "https://www.csic.es/es/rss.xml",
   "area": "CIENCIA",
-  "pais": "España",
-  "idioma": "es"
- },
- {
-  "fuente": "HIPERTEXTUAL",
-  "url": "https://hipertextual.com/feed",
-  "area": "TECNOLOGÍA",
   "pais": "España",
   "idioma": "es"
  },
@@ -2826,13 +2812,6 @@
   "fuente": "ROYAL IRISH ACADEMY",
   "url": "https://www.ria.ie/feed/",
   "area": "CIENCIAS SOCIALES",
-  "pais": "Irlanda",
-  "idioma": "en"
- },
- {
-  "fuente": "RTE SCIENCE",
-  "url": "https://www.rte.ie/news/rss",
-  "area": "CIENCIA",
   "pais": "Irlanda",
   "idioma": "en"
  },
@@ -5106,15 +5085,6 @@
   "url": "https://theconversation.com/us/articles.atom",
   "area": "CIENCIA",
   "pais": "Estados Unidos",
-  "idioma": "en"
- },
- {
-  "fuente": "GUARDIAN ARTE Y DISEÑO",
-  "url": "https://www.theguardian.com/artanddesign/rss",
-  "area": "ARTES PLÁSTICAS",
-  "region": "Europa",
-  "notas": "Verificado 12 dic 2026: 23 entradas, última Fri, 11 Dec 2026 18:11:51.",
-  "pais": "Internacional",
   "idioma": "en"
  },
  {
@@ -7589,13 +7559,6 @@
   "idioma": "en"
  },
  {
-  "fuente": "UNIVERSIDAD ESTATAL DE DAVAO DEL NORTE",
-  "url": "https://dnsc.edu.ph/feed/",
-  "area": "CIENCIA",
-  "pais": "Filipinas",
-  "idioma": "en"
- },
- {
   "fuente": "UNIVERSIDAD ESTATAL DE DAVAO ORIENTAL",
   "url": "https://dorsu.edu.ph/feed/",
   "area": "CIENCIA",
@@ -8006,13 +7969,6 @@
   "url": "https://web2.mcu.edu.tw/feed/",
   "area": "CIENCIA",
   "pais": "Taiwán",
-  "idioma": "en"
- },
- {
-  "fuente": "UNIVERSIDAD DE BELLAS ARTES MIMAR SINAN",
-  "url": "https://msgsu.edu.tr/feed/",
-  "area": "ARTES PLÁSTICAS",
-  "pais": "Turquía",
   "idioma": "en"
  },
  {

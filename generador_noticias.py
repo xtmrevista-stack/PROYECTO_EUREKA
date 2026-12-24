@@ -378,7 +378,7 @@ def og_image(url: str) -> str:
 # sí entra de arte: artistas plásticos, museos, exposiciones, patrimonio,
 # arqueología y subastas (Banksy, Christie's, Sotheby's...).
 TEMAS_EXCLUIDOS = [
-    "indulto", "fiscal general", "tribunal supremo", "juicio", "condena", "sentencia judicial", "partido político", "elecciones", "congreso", "senado", "diputados",
+    "gaza", "hamás", "hamas", "bombardeo", "ataques israelíes", "ataque aéreo", "muertos en", "indulto", "fiscal general", "tribunal supremo", "juicio", "condena", "sentencia judicial", "partido político", "elecciones", "congreso", "senado", "diputados",
     "arrested", "arrestados", "police said", "policía dijo", "boxing", "boxeo",
     "football match", "partido de fútbol", "world cup", "copa del mundo",
     "tyson fury", "anthony joshua", "game awards", "video game awards",
