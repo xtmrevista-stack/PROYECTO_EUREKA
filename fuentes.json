@@ -7998,5 +7998,40 @@
   "area": "CIENCIAS SOCIALES",
   "pais": "Vietnam",
   "idioma": "en"
+ },
+ {
+  "fuente": "MCGILL REPORTER",
+  "url": "https://reporter.mcgill.ca/feed/",
+  "area": "CIENCIA",
+  "pais": "Canadá",
+  "idioma": "en"
+ },
+ {
+  "fuente": "HIPERTEXTUAL",
+  "url": "https://hipertextual.com/feed",
+  "area": "TECNOLOGÍA",
+  "pais": "España",
+  "idioma": "es"
+ },
+ {
+  "fuente": "GUARDIAN ARTE Y DISEÑO",
+  "url": "https://www.theguardian.com/artanddesign/rss",
+  "area": "ARTES PLÁSTICAS",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD ESTATAL DE DAVAO DEL NORTE",
+  "url": "https://dnsc.edu.ph/feed/",
+  "area": "CIENCIA",
+  "pais": "Filipinas",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UNIVERSIDAD DE BELLAS ARTES MIMAR SINAN",
+  "url": "https://msgsu.edu.tr/feed/",
+  "area": "ARTES PLÁSTICAS",
+  "pais": "Turquía",
+  "idioma": "en"
  }
 ]
