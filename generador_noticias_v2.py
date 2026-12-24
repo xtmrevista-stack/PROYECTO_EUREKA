@@ -668,7 +668,9 @@ def main():
                  "PHYS.ORG","SCIENCEALERT","SCIENCE DAILY","NATURE COMMUNICATIONS",
                  "SCIENTIFIC REPORTS","NASA","ESA ","CERN","CNRS","PRINCETON",
                  "STANFORD","UNAM","AMERICAN PSYCHOANALYTIC","ANTHROPOLOGY NEWS",
-                 "FRONTIERS","PLOS","ELIFE","SMITHSONIAN"]
+                 "FRONTIERS","PLOS","ELIFE","SMITHSONIAN","THE CONVERSATION","SCIENCEDAILY",
+                 "EUREKALERT","POPULAR SCIENCE","POPULAR MECHANICS","TECH XPLORE",
+                 "MEDICAL XPRESS","NEW ATLAS","ARS TECHNICA"]
     def _prioridad(it):
         anterior = 1 if it.get("link") in enlaces_anteriores else 0
         fuente = (it.get("fuente") or "").upper()
@@ -709,6 +711,12 @@ def main():
         while tomadas < meta and any(grupos.values()):
             for k in list(claves):
                 if grupos[k] and tomadas < meta:
+                    it = grupos[k][0]
+                    fuente = (it.get("fuente") or "").upper()
+                    tope = 3 if any(p in fuente for p in PRESTIGIO) else 2
+                    if sum(1 for s in seleccion if (s.get("fuente") or "").upper() == fuente) >= tope:
+                        grupos[k].pop(0)
+                        continue
                     seleccion.append(grupos[k].pop(0))
                     tomadas += 1
     # Si un nivel no lleno su cuota, se completa con lo que haya,
