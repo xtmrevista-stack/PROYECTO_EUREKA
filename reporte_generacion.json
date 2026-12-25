@@ -1,7 +1,7 @@
 {
-  "generado": "2026-12-25 03:05 UTC",
+  "generado": "2026-12-25 10:29 UTC",
   "fuentes_totales": 1102,
-  "fuentes_con_entradas": 1035,
+  "fuentes_con_entradas": 1034,
   "fuentes_vacias": [
     {
       "fuente": "U. DE CONCEPCION",
@@ -12,24 +12,28 @@
       "url": "https://noticias.unb.br/?format=feed&type=rss"
     },
     {
-      "fuente": "ARXIV CS AI",
-      "url": "https://arxiv.org/rss/cs.AI"
+      "fuente": "WEIGHTS AND BIASES BLOG",
+      "url": "https://wandb.ai/fully-connected/rss.xml"
     },
     {
       "fuente": "ARXIV CS.CL",
       "url": "https://arxiv.org/rss/cs.CL"
     },
     {
-      "fuente": "ARXIV Q-BIO",
-      "url": "https://arxiv.org/rss/q-bio"
+      "fuente": "ARXIV CS.RO",
+      "url": "https://arxiv.org/rss/cs.RO"
     },
     {
       "fuente": "ARXIV FÍSICA CUÁNTICA",
       "url": "https://arxiv.org/rss/quant-ph"
     },
     {
-      "fuente": "ARXIV CS.RO",
-      "url": "https://arxiv.org/rss/cs.RO"
+      "fuente": "ARXIV Q-BIO",
+      "url": "https://arxiv.org/rss/q-bio"
+    },
+    {
+      "fuente": "ARXIV CS.LG",
+      "url": "https://arxiv.org/rss/cs.LG"
     },
     {
       "fuente": "NITDA NIGERIA",
@@ -40,12 +44,12 @@
       "url": "https://arxiv.org/rss/cs.CR"
     },
     {
-      "fuente": "ARXIV CS.NE",
-      "url": "https://arxiv.org/rss/cs.NE"
-    },
-    {
       "fuente": "ARXIV CS.DC",
       "url": "https://arxiv.org/rss/cs.DC"
+    },
+    {
+      "fuente": "ARXIV CS.NE",
+      "url": "https://arxiv.org/rss/cs.NE"
     },
     {
       "fuente": "BAR ILAN U",
@@ -54,14 +58,14 @@
   ],
   "fuentes_error": [
     {
-      "fuente": "UNIVERSITAET LEIPZIG",
-      "url": "https://www.uni-leipzig.de/feed/",
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-    },
-    {
       "fuente": "UNIVERSITAET FREIBURG",
       "url": "https://uni-freiburg.de/feed/",
       "error": "404 Client Error: Not Found for url: https://uni-freiburg.de/feed/"
+    },
+    {
+      "fuente": "NASA JPL",
+      "url": "https://www.jpl.nasa.gov/feeds/news",
+      "error": "403 Client Error: Forbidden for url: https://www.jpl.nasa.gov/feeds/news"
     },
     {
       "fuente": "LOS ALAMOS LAB [RSS portada]",
@@ -69,9 +73,9 @@
       "error": "404 Client Error: Not Found for url: https://www.lanl.gov/rss.xml"
     },
     {
-      "fuente": "NASA JPL",
-      "url": "https://www.jpl.nasa.gov/feeds/news",
-      "error": "403 Client Error: Forbidden for url: https://www.jpl.nasa.gov/feeds/news"
+      "fuente": "UNIVERSITAET LEIPZIG",
+      "url": "https://www.uni-leipzig.de/feed/",
+      "error": "404 Client Error: Not Found for url: https://www.uni-leipzig.de/feed"
     },
     {
       "fuente": "TOYOTA RESEARCH INSTITUTE NEWS",
@@ -94,29 +98,9 @@
       "error": "403 Client Error: Forbidden for url: https://www.mdpi.com/rss"
     },
     {
-      "fuente": "APA FILOSOFÍA BLOG",
-      "url": "https://blog.apaonline.org/feed/",
-      "error": "429 Client Error: Too Many Requests for url: https://blog.apaonline.org/feed/"
-    },
-    {
-      "fuente": "UFSC",
-      "url": "https://noticias.ufsc.br/feed/",
-      "error": "HTTPSConnectionPool(host='noticias.ufsc.br', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='noticias.ufsc.br', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-    },
-    {
-      "fuente": "CSIRO BLOG ECOS",
-      "url": "https://ecos.csiro.au/feed/",
-      "error": "HTTPSConnectionPool(host='ecos.csiro.au', port=443): Read timed out. (read timeout=12)"
-    },
-    {
-      "fuente": "PIB INDIA CIENCIA",
-      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
-      "error": "403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"
-    },
-    {
-      "fuente": "SOFIA UNIVERSITY",
-      "url": "https://www.uni-sofia.bg/index.php/bul/rss/feed/my_feed",
-      "error": "HTTPSConnectionPool(host='www.uni-sofia.bg', port=443): Max retries exceeded with url: /index.php/bul/rss/feed/my_feed (Caused by NewConnectionError(\"HTTPSConnection(host='www.uni-sofia.bg', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+      "fuente": "CBC HEALTH",
+      "url": "https://www.cbc.ca/cmlink/rss-health",
+      "error": "HTTPSConnectionPool(host='www.cbc.ca', port=443): Read timed out. (read timeout=12)"
     },
     {
       "fuente": "CBC TECHNOLOGY",
@@ -124,9 +108,14 @@
       "error": "HTTPSConnectionPool(host='www.cbc.ca', port=443): Read timed out. (read timeout=12)"
     },
     {
-      "fuente": "CBC HEALTH",
-      "url": "https://www.cbc.ca/cmlink/rss-health",
-      "error": "HTTPSConnectionPool(host='www.cbc.ca', port=443): Read timed out. (read timeout=12)"
+      "fuente": "APA FILOSOFÍA BLOG",
+      "url": "https://blog.apaonline.org/feed/",
+      "error": "429 Client Error: Too Many Requests for url: https://blog.apaonline.org/feed/"
+    },
+    {
+      "fuente": "PIB INDIA CIENCIA",
+      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+      "error": "403 Client Error: Forbidden for url: https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"
     },
     {
       "fuente": "NATURE COMMUNICATIONS",
@@ -136,12 +125,17 @@
     {
       "fuente": "CSIC",
       "url": "https://www.csic.es/es/rss.xml",
-      "error": "HTTPSConnectionPool(host='www.csic.es', port=443): Max retries exceeded with url: /es/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.csic.es', port=443) at 0x7f44809b1f70>, 'Connection to www.csic.es timed out. (connect timeout=12)'))"
+      "error": "HTTPSConnectionPool(host='www.csic.es', port=443): Max retries exceeded with url: /es/rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.csic.es', port=443) at 0x7fddd8c08ce0>, 'Connection to www.csic.es timed out. (connect timeout=12)'))"
     },
     {
       "fuente": "ROYAL IRISH ACADEMY",
       "url": "https://www.ria.ie/feed/",
       "error": "403 Client Error: Forbidden for url: https://www.ria.ie/feed/"
+    },
+    {
+      "fuente": "CNR ITALIA",
+      "url": "https://www.cnr.it/news/rss",
+      "error": "HTTPSConnectionPool(host='www.cnr.it', port=443): Max retries exceeded with url: /news/rss (Caused by SSLError(SSLError(1, '[SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1011)')))"
     },
     {
       "fuente": "NEC PRESS",
@@ -164,11 +158,6 @@
       "error": "500 Server Error: 500 Service unavailable (with message) for url: https://www.ulisboa.pt/rss.xml"
     },
     {
-      "fuente": "FERMILAB",
-      "url": "https://news.fnal.gov/feed/",
-      "error": "HTTPSConnectionPool(host='news.fnal.gov', port=443): Read timed out. (read timeout=12)"
-    },
-    {
       "fuente": "U. ESTATAL DE NOVOSIBIRSK RSS",
       "url": "https://nsu.ru/n/media/news/rss/",
       "error": "403 Client Error: Forbidden for url: https://nsu.ru/n/media/news/rss/"
@@ -186,17 +175,17 @@
     {
       "fuente": "U. HEBREA RSS",
       "url": "https://new.huji.ac.il/feed",
-      "error": "HTTPSConnectionPool(host='new.huji.ac.il', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='new.huji.ac.il', port=443) at 0x7f445c34d3d0>, 'Connection to new.huji.ac.il timed out. (connect timeout=12)'))"
+      "error": "HTTPSConnectionPool(host='new.huji.ac.il', port=443): Max retries exceeded with url: /feed (Caused by ConnectTimeoutError(<HTTPSConnection(host='new.huji.ac.il', port=443) at 0x7fdde8ac96a0>, 'Connection to new.huji.ac.il timed out. (connect timeout=12)'))"
+    },
+    {
+      "fuente": "U. LAGOS",
+      "url": "https://unilag.edu.ng/feed/",
+      "error": "HTTPSConnectionPool(host='unilag.edu.ng', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError(\"HTTPSConnection(host='unilag.edu.ng', port=443): Failed to resolve 'unilag.edu.ng' ([Errno -3] Temporary failure in name resolution)\"))"
     },
     {
       "fuente": "DARTMOUTH COLLEGE",
       "url": "https://home.dartmouth.edu/rss.xml",
       "error": "403 Client Error: Forbidden for url: https://home.dartmouth.edu/rss.xml"
-    },
-    {
-      "fuente": "DELTA TU DELFT",
-      "url": "https://delta.tudelft.nl/feed/",
-      "error": "HTTPSConnectionPool(host='delta.tudelft.nl', port=443): Read timed out. (read timeout=12)"
     },
     {
       "fuente": "ATENEO DE MANILA UNIVERSITY NEWS RSS",
@@ -209,6 +198,11 @@
       "error": "403 Client Error: Forbidden for url: https://www.srmist.edu.in/feed/"
     },
     {
+      "fuente": "POLITEHNICA BUCURESTI",
+      "url": "https://upb.ro/feed/",
+      "error": "HTTPSConnectionPool(host='upb.ro', port=443): Read timed out. (read timeout=12)"
+    },
+    {
       "fuente": "OSAKA METROPOLITAN UNIVERSITY NEWS RSS",
       "url": "https://www.omu.ac.jp/en/news/feed.xml",
       "error": "404 Client Error: Not Found for url: https://www.omu.ac.jp/en/news/feed.xml"
@@ -219,19 +213,14 @@
       "error": "503 Server Error: Service Unavailable for url: https://mmust.ac.ke/feed/"
     },
     {
-      "fuente": "U. LAGOS",
-      "url": "https://unilag.edu.ng/feed/",
-      "error": "HTTPSConnectionPool(host='unilag.edu.ng', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError(\"HTTPSConnection(host='unilag.edu.ng', port=443): Failed to resolve 'unilag.edu.ng' ([Errno -3] Temporary failure in name resolution)\"))"
-    },
-    {
-      "fuente": "UNIVERSIDADE DO ESTADO DO RIO DE JANEIRO",
-      "url": "https://www.uerj.br/feed/?post_type=noticia",
-      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      "fuente": "UNIVERSITY OF DAR ES SALAAM NEWS RSS",
+      "url": "https://www.udsm.ac.tz/rss.xml",
+      "error": "500 Server Error: 500 Service unavailable (with message) for url: https://www.udsm.ac.tz/rss.xml"
     },
     {
       "fuente": "UNIVERSITÄT KLAGENFURT",
       "url": "https://www.aau.at/feed/",
-      "error": "HTTPSConnectionPool(host='www.aau.at', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.aau.at', port=443) at 0x7f445c671370>, 'Connection to www.aau.at timed out. (connect timeout=12)'))"
+      "error": "HTTPSConnectionPool(host='www.aau.at', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.aau.at', port=443) at 0x7fddb840db80>, 'Connection to www.aau.at timed out. (connect timeout=12)'))"
     },
     {
       "fuente": "ACADEMIA BRASILEIRA DE CIENCIAS",
@@ -244,14 +233,39 @@
       "error": "HTTPSConnectionPool(host='www.ipb.ac.id', port=443): Read timed out. (read timeout=12)"
     },
     {
-      "fuente": "NATURE COMMUNICATIONS BIOLOGY",
-      "url": "https://www.nature.com/commsbio.rss",
-      "error": "503 Server Error: Backend is unhealthy for url: https://www.nature.com/commsbio.rss"
+      "fuente": "NATURE COMMUNICATIONS CHEMISTRY",
+      "url": "https://www.nature.com/commschem.rss",
+      "error": "503 Server Error: Backend is unhealthy for url: https://www.nature.com/commschem.rss"
+    },
+    {
+      "fuente": "NATURE COMMUNICATIONS ENGINEERING",
+      "url": "https://www.nature.com/commseng.rss",
+      "error": "503 Server Error: Backend is unhealthy for url: https://www.nature.com/commseng.rss"
+    },
+    {
+      "fuente": "NATURE COMMUNICATIONS MEDICINE",
+      "url": "https://www.nature.com/commsmed.rss",
+      "error": "503 Server Error: Backend is unhealthy for url: https://www.nature.com/commsmed.rss"
     },
     {
       "fuente": "NPJ QUANTUM INFORMATION",
       "url": "https://www.nature.com/npjqi.rss",
       "error": "503 Server Error: Backend is unhealthy for url: https://www.nature.com/npjqi.rss"
+    },
+    {
+      "fuente": "NPJ SCIENCE OF LEARNING",
+      "url": "https://www.nature.com/npjscilearn.rss",
+      "error": "503 Server Error: Backend is unhealthy for url: https://www.nature.com/npjscilearn.rss"
+    },
+    {
+      "fuente": "NPJ SPACE EXPLORATION",
+      "url": "https://www.nature.com/npjspaceexplor.rss",
+      "error": "503 Server Error: Backend is unhealthy for url: https://www.nature.com/npjspaceexplor.rss"
+    },
+    {
+      "fuente": "NPJ VACCINES",
+      "url": "https://www.nature.com/npjvaccines.rss",
+      "error": "503 Server Error: Backend is unhealthy for url: https://www.nature.com/npjvaccines.rss"
     },
     {
       "fuente": "NPJ GENOMIC MEDICINE",
@@ -264,14 +278,9 @@
       "error": "503 Server Error: Backend is unhealthy for url: https://www.nature.com/npj2dmaterials.rss"
     },
     {
-      "fuente": "NPJ VACCINES",
-      "url": "https://www.nature.com/npjvaccines.rss",
-      "error": "503 Server Error: Backend is unhealthy for url: https://www.nature.com/npjvaccines.rss"
-    },
-    {
-      "fuente": "NPJ SCIENCE OF LEARNING",
-      "url": "https://www.nature.com/npjscilearn.rss",
-      "error": "503 Server Error: Backend is unhealthy for url: https://www.nature.com/npjscilearn.rss"
+      "fuente": "NPJ ARTIFICIAL INTELLIGENCE",
+      "url": "https://www.nature.com/npjai.rss",
+      "error": "503 Server Error: Backend is unhealthy for url: https://www.nature.com/npjai.rss"
     },
     {
       "fuente": "NPJ MENTAL HEALTH",
@@ -279,34 +288,29 @@
       "error": "503 Server Error: Backend is unhealthy for url: https://www.nature.com/npjmentalhealth.rss"
     },
     {
-      "fuente": "NPJ ARTIFICIAL INTELLIGENCE",
-      "url": "https://www.nature.com/npjai.rss",
-      "error": "503 Server Error: Backend is unhealthy for url: https://www.nature.com/npjai.rss"
+      "fuente": "UNIVERSIDAD DE PORT HARCOURT",
+      "url": "http://www.uniport.edu.ng/feed/",
+      "error": "HTTPConnectionPool(host='www.uniport.edu.ng', port=80): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPConnection(host='www.uniport.edu.ng', port=80) at 0x7fdd88b8cbc0>, 'Connection to www.uniport.edu.ng timed out. (connect timeout=12)'))"
     },
     {
-      "fuente": "NPJ SPACE EXPLORATION",
-      "url": "https://www.nature.com/npjspaceexplor.rss",
-      "error": "503 Server Error: Backend is unhealthy for url: https://www.nature.com/npjspaceexplor.rss"
+      "fuente": "MUSEO ARGENTINO DE CIENCIAS NATURALES",
+      "url": "https://www.macnconicet.gob.ar/feed/",
+      "error": "HTTPSConnectionPool(host='www.macnconicet.gob.ar', port=443): Read timed out. (read timeout=12)"
     },
     {
       "fuente": "SBQ BRASIL",
       "url": "https://www.sbq.org.br/feed/",
-      "error": "HTTPSConnectionPool(host='www.sbq.org.br', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sbq.org.br', port=443) at 0x7f441c172a80>, 'Connection to www.sbq.org.br timed out. (connect timeout=12)'))"
-    },
-    {
-      "fuente": "U. AUTONOMA DE ZACATECAS",
-      "url": "https://www.uaz.edu.mx/blog/feed/",
-      "error": "HTTPSConnectionPool(host='www.uaz.edu.mx', port=443): Max retries exceeded with url: /blog/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.uaz.edu.mx', port=443) at 0x7f441c17f020>, 'Connection to www.uaz.edu.mx timed out. (connect timeout=12)'))"
-    },
-    {
-      "fuente": "UNIVERSIDAD ATENEO DE DAVAO",
-      "url": "https://www.addu.edu.ph/feed/",
-      "error": "HTTPSConnectionPool(host='www.addu.edu.ph', port=443): Max retries exceeded with url: /feed/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.addu.edu.ph', port=443): Failed to resolve 'www.addu.edu.ph' ([Errno -2] Name or service not known)\"))"
+      "error": "HTTPSConnectionPool(host='www.sbq.org.br', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sbq.org.br', port=443) at 0x7fddd8849ca0>, 'Connection to www.sbq.org.br timed out. (connect timeout=12)'))"
     },
     {
       "fuente": "UNIVERSIDAD DE CIENCIA Y TECNOLOGIA DE MINDANAO",
       "url": "https://www.ustp.edu.ph/feed/",
       "error": "523 Server Error: <none> for url: https://www.ustp.edu.ph/feed/"
+    },
+    {
+      "fuente": "U. AUTONOMA DE ZACATECAS",
+      "url": "https://www.uaz.edu.mx/blog/feed/",
+      "error": "HTTPSConnectionPool(host='www.uaz.edu.mx', port=443): Max retries exceeded with url: /blog/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.uaz.edu.mx', port=443) at 0x7fdd788dbda0>, 'Connection to www.uaz.edu.mx timed out. (connect timeout=12)'))"
     },
     {
       "fuente": "UNIVERSIDAD ISLAMICA DE CIENCIAS DE MALASIA",
@@ -326,74 +330,71 @@
     {
       "fuente": "UNIVERSIDAD ESTATAL DE MINDANAO OCCIDENTAL",
       "url": "https://wmsu.edu.ph/?feed=rss2",
-      "error": "HTTPSConnectionPool(host='wmsu.edu.ph', port=443): Max retries exceeded with url: /?feed=rss2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wmsu.edu.ph', port=443) at 0x7f4480ac97c0>, 'Connection to wmsu.edu.ph timed out. (connect timeout=12)'))"
+      "error": "HTTPSConnectionPool(host='wmsu.edu.ph', port=443): Max retries exceeded with url: /?feed=rss2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wmsu.edu.ph', port=443) at 0x7fddb86f4260>, 'Connection to wmsu.edu.ph timed out. (connect timeout=12)'))"
     }
   ],
   "entradas": 150,
-  "con_imagen": 139,
+  "con_imagen": 136,
   "en_espanol": 150,
   "sin_traducir": 0,
-  "descartadas_sin_traducir": 3,
+  "descartadas_sin_traducir": 5,
   "en_ingles_marcado": 0,
   "por_idioma_original": {
     "ar": 1,
-    "ca": 1,
     "da": 2,
-    "de": 3,
-    "en": 83,
-    "es": 23,
-    "fr": 2,
+    "de": 1,
+    "en": 90,
+    "es": 19,
     "hi": 2,
     "hu": 4,
     "it": 1,
     "ja": 4,
     "nb": 1,
     "nl": 3,
-    "pl": 1,
+    "pl": 3,
     "pt": 4,
     "ro": 4,
-    "ru": 5,
-    "th": 1,
-    "tr": 2,
-    "zh": 3
+    "ru": 4,
+    "th": 2,
+    "tr": 1,
+    "zh": 4
   },
-  "rango_fechas": "2026-12-23 a 2026-12-25",
+  "rango_fechas": "2026-12-22 a 2026-12-25",
   "por_area": {
     "ANTROPOLOGÍA": 4,
     "ARQUEOLOGÍA": 1,
-    "ARQUITECTURA": 2,
+    "ARQUITECTURA": 3,
     "ARTES PLÁSTICAS": 7,
-    "BIOLOGÍA": 15,
-    "BIOTECNOLOGÍA": 3,
-    "CIENCIA": 30,
+    "BIOLOGÍA": 14,
+    "BIOTECNOLOGÍA": 5,
+    "CIENCIA": 29,
     "CIENCIAS SOCIALES": 4,
-    "CLIMA": 4,
+    "CLIMA": 3,
     "COMUNICACIÓN": 2,
-    "ENERGÍA": 1,
-    "ESPACIO": 24,
+    "ENERGÍA": 4,
+    "ESPACIO": 20,
+    "FILOSOFÍA": 3,
     "FÍSICA": 7,
-    "IA": 2,
-    "INTELIGENCIA ARTIFICIAL": 11,
+    "INTELIGENCIA ARTIFICIAL": 10,
     "LINGÜÍSTICA": 1,
-    "NEUROCIENCIA": 6,
-    "PSICOLOGÍA": 4,
+    "MATEMÁTICAS": 1,
+    "NEUROCIENCIA": 5,
+    "PSICOLOGÍA": 3,
     "QUÍMICA": 3,
-    "SALUD": 6,
+    "SALUD": 9,
     "SOCIOLOGÍA": 1,
-    "TECNOLOGÍA": 12
+    "TECNOLOGÍA": 11
   },
-  "con_texto_completo": 117,
-  "solo_resumen": 33,
+  "con_texto_completo": 125,
+  "solo_resumen": 25,
   "texto_completo_motivos": {
-    "texto_corto_o_bloqueo": 9,
-    "ok": 117,
-    "http_401": 2,
-    "http_403": 19,
-    "http_500": 1,
-    "error_red:ConnectionError": 1,
+    "ok": 125,
+    "texto_corto_o_bloqueo": 12,
+    "http_403": 11,
+    "http_401": 1,
     "http_404": 1
   },
-  "texto_completo_palabras_promedio": 870,
-  "texto_completo_truncadas": 14,
-  "texto_completo_segundos": 667.7
+  "texto_completo_palabras_promedio": 931,
+  "texto_completo_truncadas": 20,
+  "texto_completo_segundos": 694.0
 }
