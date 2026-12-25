@@ -1725,5 +1725,605 @@
   "area": "FILOSOFÍA",
   "pais": "España",
   "idioma": "es"
+ },
+ {
+  "fuente": "SCIENTIFIC AMERICAN",
+  "url": "https://www.scientificamerican.com/feed/",
+  "area": "CIENCIA",
+  "motivo": "sin entradas / feed vacío o no accesible",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "IFLSCIENCE",
+  "url": "https://www.iflscience.com/rss.xml",
+  "area": "CIENCIA",
+  "motivo": "sin entradas / feed vacío o no accesible",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "DISCOVER MAGAZINE",
+  "url": "https://www.discovermagazine.com/feed",
+  "area": "CIENCIA",
+  "motivo": "sin entradas / feed vacío o no accesible",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MEDICAL NEWS TODAY",
+  "url": "https://www.medicalnewstoday.com/rss",
+  "area": "SALUD",
+  "motivo": "sin entradas / feed vacío o no accesible",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "NIH NEWS",
+  "url": "https://www.nih.gov/news-events/news-releases/rss.xml",
+  "area": "SALUD",
+  "motivo": "sin entradas / feed vacío o no accesible",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "WHO NEWS",
+  "url": "https://www.who.int/feeds/entity/mediacentre/news/en/rss.xml",
+  "area": "SALUD",
+  "motivo": "sin entradas / feed vacío o no accesible",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "STANFORD NEWS",
+  "url": "https://news.stanford.edu/rss",
+  "area": "CIENCIA",
+  "motivo": "sin entradas / feed vacío o no accesible",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "COLUMBIA NEWS",
+  "url": "https://news.columbia.edu/rss",
+  "area": "CIENCIA",
+  "motivo": "(\"Connection broken: InvalidChunkLength(got length b'', 0 bytes read)\", InvalidChunkLength(got length b'', 0 bytes read))",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "CORNELL CHRONICLE",
+  "url": "https://news.cornell.edu/rss",
+  "area": "CIENCIA",
+  "motivo": "sin entradas / feed vacío o no accesible",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "U CHICAGO NEWS",
+  "url": "https://news.uchicago.edu/rss",
+  "area": "CIENCIA",
+  "motivo": "sin entradas / feed vacío o no accesible",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "JOHNS HOPKINS HUB",
+  "url": "https://hub.jhu.edu/feed/",
+  "area": "CIENCIA",
+  "motivo": "sin entradas / feed vacío o no accesible",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "DUKE TODAY",
+  "url": "https://today.duke.edu/rss",
+  "area": "CIENCIA",
+  "motivo": "HTTPSConnectionPool(host='today.duke.edu', port=443): Max retries exceeded with url: /rss (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UCLA NEWSROOM",
+  "url": "https://newsroom.ucla.edu/feed",
+  "area": "CIENCIA",
+  "motivo": "sin entradas / feed vacío o no accesible",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "CARNEGIE MELLON",
+  "url": "https://www.cmu.edu/news/rss.xml",
+  "area": "TECNOLOGÍA",
+  "motivo": "sin entradas / feed vacío o no accesible",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "OXFORD NEWS",
+  "url": "https://www.ox.ac.uk/news/rss.xml",
+  "area": "CIENCIA",
+  "motivo": "(\"Connection broken: InvalidChunkLength(got length b'', 0 bytes read)\", InvalidChunkLength(got length b'', 0 bytes read))",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "IMPERIAL COLLEGE",
+  "url": "https://www.imperial.ac.uk/news/rss/",
+  "area": "CIENCIA",
+  "motivo": "sin entradas / feed vacío o no accesible",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UCL NEWS",
+  "url": "https://www.ucl.ac.uk/news/rss.xml",
+  "area": "CIENCIA",
+  "motivo": "sin entradas / feed vacío o no accesible",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "ETH ZURICH",
+  "url": "https://ethz.ch/en/news-and-events/eth-news/rss",
+  "area": "CIENCIA",
+  "motivo": "sin entradas / feed vacío o no accesible",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MAX PLANCK",
+  "url": "https://www.mpg.de/rss",
+  "area": "CIENCIA",
+  "motivo": "sin entradas / feed vacío o no accesible",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SORBONNE",
+  "url": "https://www.sorbonne-universite.fr/en/news/rss.xml",
+  "area": "CIENCIA",
+  "motivo": "sin entradas / feed vacío o no accesible",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "KAROLINSKA",
+  "url": "https://news.ki.se/rss",
+  "area": "SALUD",
+  "motivo": "sin entradas / feed vacío o no accesible",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "CINVESTAV",
+  "url": "https://www.cinvestav.mx/feed",
+  "area": "CIENCIA",
+  "motivo": "sin entradas / feed vacío o no accesible",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "TEC DE MONTERREY",
+  "url": "https://tec.mx/es/noticias/rss",
+  "area": "TECNOLOGÍA",
+  "motivo": "HTTPSConnectionPool(host='conecta.tec.mx', port=443): Read timed out. (read timeout=20)",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "AGENCIA EFE CIENCIA",
+  "url": "https://efe.com/rss/ciencia",
+  "area": "CIENCIA",
+  "motivo": "sin entradas / feed vacío o no accesible",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "AGENCIA SINC",
+  "url": "https://www.agenciasinc.es/rss",
+  "area": "CIENCIA",
+  "motivo": "sin entradas / feed vacío o no accesible",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "AMERICAN PSYCHOLOGICAL ASSOC",
+  "url": "https://www.apa.org/news/psycport/rss.xml",
+  "area": "PSICOLOGÍA",
+  "motivo": "sin entradas / feed vacío o no accesible",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "PSYCHOLOGY TODAY",
+  "url": "https://www.psychologytoday.com/intl/rss",
+  "area": "PSICOLOGÍA",
+  "motivo": "sin entradas / feed vacío o no accesible",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MAYO CLINIC",
+  "url": "https://newsnetwork.mayoclinic.org/feed/",
+  "area": "SALUD",
+  "motivo": "sin entradas / feed vacío o no accesible",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "CONICET",
+  "url": "https://www.conicet.gov.ar/feed/",
+  "area": "CIENCIA",
+  "region": "Argentina",
+  "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://conicet.gov.ar/feed/, https://www.conicet.gov.ar/feed/, https://www.conicet.gov.ar/noticias/feed, https://www.conicet.gov.ar/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+  "motivo": "HTTP 410",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "UBA",
+  "url": "https://uba.ar/feed",
+  "area": "CIENCIA",
+  "region": "Argentina",
+  "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (3 URL(s)): https://uba.ar/feed, https://www.uba.ar/feed/, https://www.uba.ar/noticias/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+  "motivo": "HTTP 200, feed vacío (0 entradas)",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "TSINGHUA",
+  "url": "https://www.tsinghua.edu.cn/en/feed",
+  "area": "CIENCIA",
+  "region": "Asia",
+  "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://www.tsinghua.edu.cn/en/feed, https://www.tsinghua.edu.cn/en/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+  "motivo": "HTTP 404",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "U. DE TOKIO",
+  "url": "https://www.u-tokyo.ac.jp/focus/en/feed",
+  "area": "CIENCIA",
+  "region": "Asia",
+  "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://www.u-tokyo.ac.jp/en/feed, https://www.u-tokyo.ac.jp/feed, https://www.u-tokyo.ac.jp/focus/en/feed, https://www.u-tokyo.ac.jp/focus/en/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+  "motivo": "HTTP 404",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "U. DE PEKÍN",
+  "url": "https://english.pku.edu.cn/feed",
+  "area": "CIENCIA",
+  "region": "Asia",
+  "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (2 URL(s)): https://english.pku.edu.cn/feed, https://english.pku.edu.cn/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+  "motivo": "HTTP 404",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "USP / JORNAL DA USP",
+  "url": "https://www5.usp.br/rss",
+  "area": "CIENCIA",
+  "region": "Brasil",
+  "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://jornal.usp.br/feed/, https://jornal.usp.br/rss, https://www5.usp.br/feed/, https://www5.usp.br/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+  "motivo": "HTTPSConnectionPool(host='www5.usp.br', port=443): Max retries exceeded with url: /rss (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden')))",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MCGILL",
+  "url": "https://www.mcgill.ca/newsroom/feed",
+  "area": "CIENCIA",
+  "region": "Canadá",
+  "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://www.mcgill.ca/feed, https://www.mcgill.ca/newsroom/feed, https://www.mcgill.ca/newsroom/rss, https://www.mcgill.ca/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+  "motivo": "HTTP 404",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "PUC CHILE",
+  "url": "https://www.uc.cl/feed/",
+  "area": "CIENCIA",
+  "region": "Chile",
+  "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://www.uc.cl/feed/, https://www.uc.cl/noticias/feed, https://www.uc.cl/noticias/rss, https://www.uc.cl/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+  "motivo": "HTTP 404",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "U. DE CHILE",
+  "url": "https://www.uchile.cl/feed/",
+  "area": "CIENCIA",
+  "region": "Chile",
+  "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://uchile.cl/feed, https://www.uchile.cl/feed/, https://www.uchile.cl/noticias/feed, https://www.uchile.cl/noticias/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+  "motivo": "HTTP 404",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "U. NACIONAL DE COLOMBIA",
+  "url": "https://unal.edu.co/feed/",
+  "area": "CIENCIA",
+  "region": "Colombia",
+  "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (5 URL(s)): https://agenciadenoticias.unal.edu.co/feed, https://agenciadenoticias.unal.edu.co/rss, https://unal.edu.co/feed/, https://unal.edu.co/noticias/feed, https://www.unal.edu.co/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+  "motivo": "HTTP 404",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MOMA",
+  "url": "https://www.moma.org/calendar/feed",
+  "area": "ARTES PLÁSTICAS",
+  "region": "EEUU",
+  "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://www.moma.org/calendar/feed, https://www.moma.org/feed, https://www.moma.org/magazine/feed, https://www.moma.org/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+  "motivo": "HTTP 403",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "TATE",
+  "url": "https://www.tate.org.uk/rss",
+  "area": "ARTES PLÁSTICAS",
+  "region": "Europa",
+  "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (4 URL(s)): https://www.tate.org.uk/feed, https://www.tate.org.uk/rss, https://www.tate.org.uk/rss.xml, https://www.tate.org.uk/whats-on/feed. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+  "motivo": "HTTP 404",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "MUSEO DEL PRADO",
+  "url": "https://www.museodelprado.es/feed",
+  "area": "ARTES PLÁSTICAS",
+  "region": "Europa",
+  "notas": "Probada(s) 12 dic 2026 sin éxito desde esta VM (3 URL(s)): https://www.museodelprado.es/actualidad/noticias/rss, https://www.museodelprado.es/feed, https://www.museodelprado.es/rss. No está demostrado que el feed no exista; puede ser bloqueo 403/proxy o que no haya RSS público.",
+  "motivo": "HTTP 403",
+  "pais": "Internacional",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SCIENCE ADVANCES",
+  "url": "https://www.science.org/rss/science-advances.xml",
+  "area": "CIENCIA",
+  "pais": "Global",
+  "idioma": "en",
+  "motivo": "HTTP 410"
+ },
+ {
+  "fuente": "PNAS",
+  "url": "https://www.pnas.org/rss/current.xml",
+  "area": "CIENCIA",
+  "pais": "Global",
+  "idioma": "en",
+  "motivo_retiro_fase7": "paywall_muro_de_pago",
+  "auditoria_fase7": {
+   "clase": "bloqueo",
+   "http": 403,
+   "palabras": 0,
+   "articulo": "https://www.pnas.org/doi/abs/10.1073/iti4926123?af=R"
+  }
+ },
+ {
+  "fuente": "BIG THINK",
+  "url": "https://bigthink.com/feed/",
+  "area": "CIENCIA",
+  "region": "EEUU",
+  "notas": "Verificado 12 dic 2026: 10 entradas, última Fri, 11 Dec 2026 15:30:00.",
+  "pais": "Internacional",
+  "idioma": "en",
+  "motivo_retiro_fase7": "paywall_muro_de_pago",
+  "auditoria_fase7": {
+   "clase": "bloqueo",
+   "http": 403,
+   "palabras": 0,
+   "articulo": "https://bigthink.com/starts-with-a-bang/listen-direct-detection-dark-matter-searches/"
+  }
+ },
+ {
+  "fuente": "EL PAÍS CIENCIA",
+  "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ciencia/portada",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en",
+  "motivo_retiro_fase7": "paywall_muro_de_pago",
+  "auditoria_fase7": {
+   "clase": "gratis_completo",
+   "http": 200,
+   "palabras": 2243,
+   "articulo": "https://elpais.com/ciencia/2026-12-12/el-hombre-que-oculta-el-supuesto-adn-de-cristobal-colon-desde-hace-23-anos.html"
+  }
+ },
+ {
+  "fuente": "MIT TECHNOLOGY REVIEW",
+  "url": "https://www.technologyreview.com/feed/",
+  "area": "TECNOLOGÍA",
+  "pais": "Internacional",
+  "idioma": "en",
+  "motivo_retiro_fase7": "paywall_muro_de_pago",
+  "auditoria_fase7": {
+   "clase": "gratis_completo",
+   "http": 200,
+   "palabras": 1031,
+   "articulo": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+  }
+ },
+ {
+  "fuente": "NAUTILUS",
+  "url": "https://nautil.us/feed/",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en",
+  "motivo_retiro_fase7": "paywall_muro_de_pago",
+  "auditoria_fase7": {
+   "clase": "gratis_completo",
+   "http": 200,
+   "palabras": 889,
+   "articulo": "https://nautil.us/inside-the-new-normal-of-ai-cyberattacks-1287570/"
+  }
+ },
+ {
+  "fuente": "PHILOSOPHY NOW",
+  "url": "https://philosophynow.org/rss",
+  "area": "FILOSOFÍA",
+  "region": "Europa",
+  "notas": "Verificado 12 dic 2026: 30 entradas, última Tue, 08 Dec 2026 00:00:00.",
+  "pais": "Internacional",
+  "idioma": "en",
+  "motivo_retiro_fase7": "paywall_muro_de_pago",
+  "auditoria_fase7": {
+   "clase": "gratis_completo",
+   "http": 200,
+   "palabras": 1077,
+   "articulo": "https://philosophynow.org/issues/177/The_Cuddly_Scary_Robot_Cat"
+  }
+ },
+ {
+  "fuente": "SCIENCE MAGAZINE",
+  "url": "https://www.science.org/rss/news_current.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "idioma": "en",
+  "motivo_retiro_fase7": "paywall_muro_de_pago",
+  "auditoria_fase7": {
+   "clase": "bloqueo",
+   "http": 403,
+   "palabras": 0,
+   "articulo": "https://www.science.org/content/article/federal-research-spending-u-s-universities-rose-last-year-despite-trump-surprised"
+  }
+ },
+ {
+  "fuente": "WIRED SCIENCE",
+  "url": "https://www.wired.com/feed/category/science/latest/rss",
+  "area": "TECNOLOGÍA",
+  "pais": "Internacional",
+  "idioma": "en",
+  "motivo_retiro_fase7": "paywall_muro_de_pago",
+  "auditoria_fase7": {
+   "clase": "gratis_completo",
+   "http": 200,
+   "palabras": 770,
+   "articulo": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/"
+  }
+ },
+ {
+  "fuente": "BERKELEY NEWS",
+  "url": "https://news.berkeley.edu/feed/",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "articulo": "https://chemistry.berkeley.edu/news/three-uc-berkeley-innovators-elected-national-academy-inventors",
+  "http": 200,
+  "metodo": "trafilatura",
+  "motivo": "",
+  "palabras": 708,
+  "clase": "gratis_completo",
+  "idioma": "en"
+ },
+ {
+  "fuente": "DAILY NOUS",
+  "url": "https://dailynous.com/feed/",
+  "area": "FILOSOFÍA",
+  "pais": "Internacional",
+  "articulo": "https://dailynous.com/2026/12/11/a-tenured-trans-philosopher-resigns/",
+  "http": 200,
+  "metodo": "trafilatura",
+  "motivo": "",
+  "palabras": 624,
+  "clase": "gratis_completo",
+  "idioma": "en"
+ },
+ {
+  "fuente": "INDEPENDENT CIENCIA",
+  "url": "https://www.independent.co.uk/news/science/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "clase": "feed_vacio",
+  "detalle": "status 200",
+  "idioma": "en"
+ },
+ {
+  "fuente": "KNOWABLE MAGAZINE",
+  "url": "https://knowablemagazine.org/rss",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "articulo": "https://knowablemagazine.org/content/article/physical-world/2026/the-top-science-stories-2026-in-physics",
+  "http": 403,
+  "metodo": "",
+  "motivo": "http_403",
+  "palabras": 0,
+  "clase": "bloqueo",
+  "idioma": "en"
+ },
+ {
+  "fuente": "NPR CIENCIA",
+  "url": "https://feeds.npr.org/1007/rss.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "articulo": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
+  "http": 200,
+  "metodo": "trafilatura",
+  "motivo": "",
+  "palabras": 568,
+  "clase": "gratis_completo",
+  "idioma": "en"
+ },
+ {
+  "fuente": "GITHUB BLOG",
+  "url": "https://github.blog/feed/",
+  "area": "TECNOLOGÍA",
+  "pais": "Internacional",
+  "clase": "feed_error",
+  "detalle": "ReadTimeout",
+  "idioma": "en"
+ },
+ {
+  "fuente": "PSYPOST",
+  "url": "https://www.psypost.org/feed/",
+  "area": "PSICOLOGÍA",
+  "pais": "Internacional",
+  "articulo": "https://www.psypost.org/a-small-cash-reward-for-winning-a-debate-is-enough-to-make-people-less-open-to-persuasion/",
+  "http": 200,
+  "metodo": "trafilatura",
+  "motivo": "",
+  "palabras": 914,
+  "clase": "gratis_completo",
+  "idioma": "en"
+ },
+ {
+  "fuente": "SINGULARITY HUB",
+  "url": "https://singularityhub.com/feed/",
+  "area": "TECNOLOGÍA",
+  "pais": "Internacional",
+  "articulo": "https://singularityhub.com/2026/12/12/this-weeks-awesome-tech-stories-from-around-the-web-through-december-12-2/",
+  "http": 200,
+  "metodo": "trafilatura",
+  "motivo": "",
+  "palabras": 975,
+  "clase": "gratis_completo",
+  "idioma": "en"
+ },
+ {
+  "fuente": "TEXAS AUSTIN",
+  "url": "https://news.utexas.edu/feed/",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "articulo": "https://news.utexas.edu/2026/12/11/longhorns-turn-lessons-from-abroad-into-projects-back-home/",
+  "http": 200,
+  "metodo": "trafilatura",
+  "motivo": "",
+  "palabras": 684,
+  "clase": "gratis_completo",
+  "idioma": "en"
+ },
+ {
+  "fuente": "THE VERGE CIENCIA",
+  "url": "https://www.theverge.com/rss/science/index.xml",
+  "area": "CIENCIA",
+  "pais": "Internacional",
+  "articulo": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+  "http": 200,
+  "metodo": "trafilatura",
+  "motivo": "",
+  "palabras": 1086,
+  "clase": "gratis_completo",
+  "idioma": "en"
  }
 ]
