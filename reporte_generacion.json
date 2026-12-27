@@ -1,19 +1,15 @@
 {
-  "generado": "2026-12-27 07:13 UTC",
+  "generado": "2026-12-27 14:35 UTC",
   "fuentes_totales": 300,
-  "fuentes_con_entradas": 249,
+  "fuentes_con_entradas": 250,
   "fuentes_vacias": [
-    {
-      "fuente": "CARNEGIE MELLON",
-      "url": "https://www.cmu.edu/news/rss.xml"
-    },
-    {
-      "fuente": "AMERICAN PSYCHOLOGICAL ASSOC",
-      "url": "https://www.apa.org/news/psycport/rss.xml"
-    },
     {
       "fuente": "CORNELL CHRONICLE",
       "url": "https://news.cornell.edu/rss"
+    },
+    {
+      "fuente": "CARNEGIE MELLON",
+      "url": "https://www.cmu.edu/news/rss.xml"
     },
     {
       "fuente": "UBA",
@@ -26,10 +22,6 @@
     {
       "fuente": "AGENCIA EFE CIENCIA",
       "url": "https://efe.com/rss/ciencia"
-    },
-    {
-      "fuente": "INDEPENDENT CIENCIA",
-      "url": "https://www.independent.co.uk/news/science/rss"
     }
   ],
   "fuentes_error": [
@@ -54,11 +46,6 @@
       "error": "503 Server Error: Backend is unhealthy for url: https://www.nature.com/srep.rss"
     },
     {
-      "fuente": "NATURE COMMUNICATIONS CHEMISTRY",
-      "url": "https://www.nature.com/commschem.rss",
-      "error": "503 Server Error: Backend is unhealthy for url: https://www.nature.com/commschem.rss"
-    },
-    {
       "fuente": "NATURE COMMUNICATIONS BIOLOGY",
       "url": "https://www.nature.com/commsbio.rss",
       "error": "503 Server Error: Backend is unhealthy for url: https://www.nature.com/commsbio.rss"
@@ -69,9 +56,24 @@
       "error": "503 Server Error: Backend is unhealthy for url: https://www.nature.com/commseng.rss"
     },
     {
+      "fuente": "NATURE COMMUNICATIONS CHEMISTRY",
+      "url": "https://www.nature.com/commschem.rss",
+      "error": "503 Server Error: Backend is unhealthy for url: https://www.nature.com/commschem.rss"
+    },
+    {
       "fuente": "NATURE COMMUNICATIONS MEDICINE",
       "url": "https://www.nature.com/commsmed.rss",
       "error": "503 Server Error: Backend is unhealthy for url: https://www.nature.com/commsmed.rss"
+    },
+    {
+      "fuente": "IFLSCIENCE",
+      "url": "https://www.iflscience.com/rss.xml",
+      "error": "403 Client Error: Forbidden for url: https://www.iflscience.com/rss.xml"
+    },
+    {
+      "fuente": "DISCOVER MAGAZINE",
+      "url": "https://www.discovermagazine.com/feed",
+      "error": "403 Client Error: Forbidden for url: https://www.discovermagazine.com/feed"
     },
     {
       "fuente": "NIH NEWS",
@@ -79,9 +81,19 @@
       "error": "403 Client Error: Forbidden for url: https://www.nih.gov/news-events/news-releases/rss.xml"
     },
     {
-      "fuente": "IFLSCIENCE",
-      "url": "https://www.iflscience.com/rss.xml",
-      "error": "403 Client Error: Forbidden for url: https://www.iflscience.com/rss.xml"
+      "fuente": "COLUMBIA NEWS",
+      "url": "https://news.columbia.edu/rss",
+      "error": "403 Client Error: Forbidden for url: https://news.columbia.edu/rss"
+    },
+    {
+      "fuente": "JOHNS HOPKINS HUB",
+      "url": "https://hub.jhu.edu/feed/",
+      "error": "403 Client Error: Forbidden for url: https://hub.jhu.edu/feed/"
+    },
+    {
+      "fuente": "U CHICAGO NEWS",
+      "url": "https://news.uchicago.edu/rss",
+      "error": "404 Client Error: Not Found for url: https://news.uchicago.edu/rss"
     },
     {
       "fuente": "STANFORD NEWS",
@@ -94,36 +106,6 @@
       "error": "404 Client Error: Not Found for url: https://www.medicalnewstoday.com/rss"
     },
     {
-      "fuente": "SCIENTIFIC AMERICAN",
-      "url": "https://www.scientificamerican.com/feed/",
-      "error": "404 Client Error: Not Found for url: https://www.scientificamerican.com/feed/"
-    },
-    {
-      "fuente": "DISCOVER MAGAZINE",
-      "url": "https://www.discovermagazine.com/feed",
-      "error": "403 Client Error: Forbidden for url: https://www.discovermagazine.com/feed"
-    },
-    {
-      "fuente": "COLUMBIA NEWS",
-      "url": "https://news.columbia.edu/rss",
-      "error": "403 Client Error: Forbidden for url: https://news.columbia.edu/rss"
-    },
-    {
-      "fuente": "U CHICAGO NEWS",
-      "url": "https://news.uchicago.edu/rss",
-      "error": "404 Client Error: Not Found for url: https://news.uchicago.edu/rss"
-    },
-    {
-      "fuente": "JOHNS HOPKINS HUB",
-      "url": "https://hub.jhu.edu/feed/",
-      "error": "403 Client Error: Forbidden for url: https://hub.jhu.edu/feed/"
-    },
-    {
-      "fuente": "PSYCHOLOGY TODAY",
-      "url": "https://www.psychologytoday.com/intl/rss",
-      "error": "404 Client Error: Not Found for url: https://www.psychologytoday.com/intl/rss"
-    },
-    {
       "fuente": "UCLA NEWSROOM",
       "url": "https://newsroom.ucla.edu/feed",
       "error": "404 Client Error: Not Found for url: https://newsroom.ucla.edu/feed"
@@ -134,19 +116,19 @@
       "error": "403 Client Error: Forbidden for url: https://newsnetwork.mayoclinic.org/feed/"
     },
     {
-      "fuente": "WHO NEWS",
-      "url": "https://www.who.int/feeds/entity/mediacentre/news/en/rss.xml",
-      "error": "404 Client Error: Not Found for url: https://www.who.int/feeds/entity/mediacentre/news/en/rss.xml"
+      "fuente": "PSYCHOLOGY TODAY",
+      "url": "https://www.psychologytoday.com/intl/rss",
+      "error": "404 Client Error: Not Found for url: https://www.psychologytoday.com/intl/rss"
     },
     {
-      "fuente": "FILOSOFÍA HOY",
-      "url": "https://www.filosofiahoy.es/feed",
-      "error": "520 Server Error: <none> for url: https://www.filosofiahoy.es/feed"
+      "fuente": "AMERICAN PSYCHOLOGICAL ASSOC",
+      "url": "https://www.apa.org/news/psycport/rss.xml",
+      "error": "404 Client Error: Not Found for url: https://www.apa.org/news/psycport/rss.xml"
     },
     {
-      "fuente": "UCL NEWS",
-      "url": "https://www.ucl.ac.uk/news/rss.xml",
-      "error": "404 Client Error: Not Found for url: https://www.ucl.ac.uk/news/rss.xml"
+      "fuente": "SCIENTIFIC AMERICAN",
+      "url": "https://www.scientificamerican.com/feed/",
+      "error": "404 Client Error: Not Found for url: https://www.scientificamerican.com/feed/"
     },
     {
       "fuente": "ETH ZURICH",
@@ -154,24 +136,9 @@
       "error": "404 Client Error: Not Found for url: https://ethz.ch/en/news-and-events/eth-news/rss"
     },
     {
-      "fuente": "MOMA",
-      "url": "https://www.moma.org/calendar/feed",
-      "error": "403 Client Error: Forbidden for url: https://www.moma.org/calendar/feed"
-    },
-    {
-      "fuente": "U. NACIONAL DE COLOMBIA",
-      "url": "https://unal.edu.co/feed/",
-      "error": "403 Client Error: Forbidden for url: https://unal.edu.co/feed/"
-    },
-    {
-      "fuente": "U. DE TOKIO",
-      "url": "https://www.u-tokyo.ac.jp/focus/en/feed",
-      "error": "404 Client Error: Not Found for url: https://www.u-tokyo.ac.jp/focus/en/feed"
-    },
-    {
-      "fuente": "MUSEO DEL PRADO",
-      "url": "https://www.museodelprado.es/feed",
-      "error": "403 Client Error: Forbidden for url: https://www.museodelprado.es/feed"
+      "fuente": "MCGILL",
+      "url": "https://www.mcgill.ca/newsroom/feed",
+      "error": "404 Client Error: Not Found for url: https://www.mcgill.ca/newsroom/feed"
     },
     {
       "fuente": "MAX PLANCK",
@@ -179,29 +146,24 @@
       "error": "404 Client Error: Not Found for url: https://www.mpg.de/rss"
     },
     {
-      "fuente": "CINVESTAV",
-      "url": "https://www.cinvestav.mx/feed",
-      "error": "404 Client Error: Not Found for url: https://www.cinvestav.mx/feed"
+      "fuente": "U. NACIONAL DE COLOMBIA",
+      "url": "https://unal.edu.co/feed/",
+      "error": "403 Client Error: Forbidden for url: https://unal.edu.co/feed/"
     },
     {
-      "fuente": "MCGILL",
-      "url": "https://www.mcgill.ca/newsroom/feed",
-      "error": "404 Client Error: Not Found for url: https://www.mcgill.ca/newsroom/feed"
+      "fuente": "MUSEO DEL PRADO",
+      "url": "https://www.museodelprado.es/feed",
+      "error": "403 Client Error: Forbidden for url: https://www.museodelprado.es/feed"
     },
     {
-      "fuente": "AGENCIA SINC",
-      "url": "https://www.agenciasinc.es/rss",
-      "error": "404 Client Error: Not Found for url: https://www.agenciasinc.es/rss"
+      "fuente": "MOMA",
+      "url": "https://www.moma.org/calendar/feed",
+      "error": "403 Client Error: Forbidden for url: https://www.moma.org/calendar/feed"
     },
     {
-      "fuente": "SORBONNE",
-      "url": "https://www.sorbonne-universite.fr/en/news/rss.xml",
-      "error": "404 Client Error: Not Found for url: https://www.sorbonne-universite.fr/en/news/rss.xml"
-    },
-    {
-      "fuente": "SCIENCE ADVANCES",
-      "url": "https://www.science.org/rss/science-advances.xml",
-      "error": "410 Client Error: Gone for url: https://www.science.org/rss/science-advances.xml"
+      "fuente": "U. DE TOKIO",
+      "url": "https://www.u-tokyo.ac.jp/focus/en/feed",
+      "error": "404 Client Error: Not Found for url: https://www.u-tokyo.ac.jp/focus/en/feed"
     },
     {
       "fuente": "OXFORD NEWS",
@@ -209,9 +171,34 @@
       "error": "403 Client Error: Forbidden for url: https://www.ox.ac.uk/news/rss.xml"
     },
     {
+      "fuente": "FILOSOFÍA HOY",
+      "url": "https://www.filosofiahoy.es/feed",
+      "error": "520 Server Error: <none> for url: https://www.filosofiahoy.es/feed"
+    },
+    {
       "fuente": "KAROLINSKA",
       "url": "https://news.ki.se/rss",
       "error": "404 Client Error: Not Found for url: https://news.ki.se/rss"
+    },
+    {
+      "fuente": "SORBONNE",
+      "url": "https://www.sorbonne-universite.fr/en/news/rss.xml",
+      "error": "404 Client Error: Not Found for url: https://www.sorbonne-universite.fr/en/news/rss.xml"
+    },
+    {
+      "fuente": "AGENCIA SINC",
+      "url": "https://www.agenciasinc.es/rss",
+      "error": "404 Client Error: Not Found for url: https://www.agenciasinc.es/rss"
+    },
+    {
+      "fuente": "CINVESTAV",
+      "url": "https://www.cinvestav.mx/feed",
+      "error": "404 Client Error: Not Found for url: https://www.cinvestav.mx/feed"
+    },
+    {
+      "fuente": "SCIENCE ADVANCES",
+      "url": "https://www.science.org/rss/science-advances.xml",
+      "error": "410 Client Error: Gone for url: https://www.science.org/rss/science-advances.xml"
     },
     {
       "fuente": "IMPERIAL COLLEGE",
@@ -219,19 +206,24 @@
       "error": "404 Client Error: Not Found for url: https://www.imperial.ac.uk/news/rss/"
     },
     {
+      "fuente": "TSINGHUA",
+      "url": "https://www.tsinghua.edu.cn/en/feed",
+      "error": "404 Client Error: Not Found for url: https://www.tsinghua.edu.cn/en/feed"
+    },
+    {
+      "fuente": "WHO NEWS",
+      "url": "https://www.who.int/feeds/entity/mediacentre/news/en/rss.xml",
+      "error": "404 Client Error: Not Found for url: https://www.who.int/feeds/entity/mediacentre/news/en/rss.xml"
+    },
+    {
       "fuente": "CONICET",
       "url": "https://www.conicet.gov.ar/feed/",
       "error": "410 Client Error: Gone for url: https://www.conicet.gov.ar/feed/"
     },
     {
-      "fuente": "PUC CHILE",
-      "url": "https://www.uc.cl/feed/",
-      "error": "404 Client Error: Page Not Found for url: https://www.uc.cl/feed/"
-    },
-    {
-      "fuente": "TSINGHUA",
-      "url": "https://www.tsinghua.edu.cn/en/feed",
-      "error": "404 Client Error: Not Found for url: https://www.tsinghua.edu.cn/en/feed"
+      "fuente": "UCL NEWS",
+      "url": "https://www.ucl.ac.uk/news/rss.xml",
+      "error": "404 Client Error: Not Found for url: https://www.ucl.ac.uk/news/rss.xml"
     },
     {
       "fuente": "TATE",
@@ -242,6 +234,11 @@
       "fuente": "TEC DE MONTERREY",
       "url": "https://tec.mx/es/noticias/rss",
       "error": "404 Client Error: Not Found for url: https://conecta.tec.mx/es/noticias/rss"
+    },
+    {
+      "fuente": "PUC CHILE",
+      "url": "https://www.uc.cl/feed/",
+      "error": "404 Client Error: Page Not Found for url: https://www.uc.cl/feed/"
     },
     {
       "fuente": "U. DE CHILE",
@@ -255,7 +252,7 @@
     }
   ],
   "entradas": 150,
-  "con_imagen": 138,
+  "con_imagen": 129,
   "en_espanol": 150,
   "sin_traducir": 0,
   "descartadas_sin_traducir": 2,
@@ -265,44 +262,44 @@
     "es": 5,
     "fr": 3
   },
-  "rango_fechas": "2026-12-17 a 2026-12-27",
+  "rango_fechas": "2026-12-24 a 2026-12-27",
   "por_area": {
     "ANTROPOLOGÍA": 2,
     "ARQUEOLOGÍA": 3,
     "ARQUITECTURA": 4,
     "ARTES PLÁSTICAS": 6,
-    "BIOLOGÍA": 7,
+    "BIOLOGÍA": 9,
     "BIOTECNOLOGÍA": 4,
-    "CIENCIA": 18,
-    "CIENCIAS SOCIALES": 4,
-    "CLIMA": 11,
-    "COMUNICACIÓN": 1,
+    "CIENCIA": 20,
+    "CIENCIAS SOCIALES": 2,
+    "CLIMA": 10,
+    "COMUNICACIÓN": 2,
     "ENERGÍA": 6,
-    "ESPACIO": 16,
+    "ESPACIO": 15,
     "FILOSOFÍA": 1,
-    "FÍSICA": 10,
+    "FÍSICA": 11,
     "IA": 1,
     "INTELIGENCIA ARTIFICIAL": 11,
     "LINGÜÍSTICA": 2,
     "MATEMÁTICAS": 3,
     "NEUROCIENCIA": 5,
     "PSICOANÁLISIS": 2,
-    "PSICOLOGÍA": 5,
+    "PSICOLOGÍA": 4,
     "QUÍMICA": 8,
-    "SALUD": 11,
-    "SOCIOLOGÍA": 1,
-    "TECNOLOGÍA": 8
+    "SALUD": 10,
+    "SOCIOLOGÍA": 2,
+    "TECNOLOGÍA": 7
   },
-  "con_texto_completo": 125,
-  "solo_resumen": 25,
+  "con_texto_completo": 128,
+  "solo_resumen": 22,
   "texto_completo_motivos": {
-    "ok": 125,
-    "http_403": 19,
+    "ok": 128,
+    "http_403": 18,
     "error_red:ReadTimeout": 2,
-    "texto_corto_o_bloqueo": 3,
+    "texto_corto_o_bloqueo": 1,
     "http_406": 1
   },
-  "texto_completo_palabras_promedio": 1360,
-  "texto_completo_truncadas": 47,
-  "texto_completo_segundos": 988.0
+  "texto_completo_palabras_promedio": 1362,
+  "texto_completo_truncadas": 48,
+  "texto_completo_segundos": 933.3
 }
