@@ -1,14 +1,9 @@
-# Proyecto Eureka — Renovación cada 8 horas, a prueba de retrasos
-# GitHub intenta cada hora a y 17 minutos. Si las noticias tienen
-# menos de 6 horas, sale en segundos sin hacer nada. Si ya pasaron
-# más de 6 horas, genera edición nueva. Así la página cambia cada
-# 8 horas aunque GitHub retrase o se salte una corrida.
 name: Actualización diaria Eureka
 
 on:
   schedule:
-    - cron: '17 * * * *'   # cada hora, a y 17 minutos
-  workflow_dispatch:        # también se puede lanzar a mano
+    - cron: '17 * * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -30,19 +25,15 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "seguir=true" >> "$GITHUB_OUTPUT"
-            echo "Corrida a mano: se genera edición nueva."
             exit 0
           fi
           ULTIMO=$(git log -1 --format=%ct -- noticias.json)
           AHORA=$(date +%s)
           EDAD=$((AHORA - ULTIMO))
-          echo "Edad de las noticias: $EDAD segundos"
           if [ "$EDAD" -lt 21600 ]; then
             echo "seguir=false" >> "$GITHUB_OUTPUT"
-            echo "Todavía no toca. Salgo sin hacer nada."
           else
             echo "seguir=true" >> "$GITHUB_OUTPUT"
-            echo "Ya toca renovar."
           fi
       - name: Configurar Python
         if: steps.chequeo.outputs.seguir == 'true'
@@ -51,7 +42,7 @@ jobs:
           python-version: '3.12'
       - name: Instalar dependencias ligeras
         if: steps.chequeo.outputs.seguir == 'true'
-        run: pip install feedparser requests beautifulsoup4 trafilatura readability-lxml
+        run: pip install feedparser requests beautifulsoup4 trafilatura readability-lxml python-docx
       - uses: actions/cache@v4
         if: steps.chequeo.outputs.seguir == 'true'
         with:
@@ -61,7 +52,7 @@ jobs:
             ~/.local/cache/argos-translate
             ~/.cache/huggingface
           key: argos-nllb-v2
-      - name: Instalar Argos Translate (traducción offline, sin cuota ni clave)
+      - name: Instalar Argos Translate
         if: steps.chequeo.outputs.seguir == 'true'
         run: |
           pip install --no-deps argostranslate ctranslate2 sentencepiece minisbd onnxruntime filelock numpy
@@ -77,7 +68,7 @@ jobs:
                          if p.from_code == "en" and p.to_code == "es")
               package.install_from_path(pkg.download())
           EOF
-      - name: Descargar NLLB-200 distilled 600M CT2 int8 (offline, ~620 MB, queda en caché)
+      - name: Descargar NLLB-200
         if: steps.chequeo.outputs.seguir == 'true'
         run: |
           python3 - <<'EOF'
@@ -93,11 +84,14 @@ jobs:
           DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}
           GOOGLE_TRANSLATE_API_KEY: ${{ secrets.GOOGLE_TRANSLATE_API_KEY }}
         run: python3 generador_noticias_v2.py --max 150
-      - name: Publicar cambios solo si hay noticias nuevas
+      - name: Generar acervo en Word
+        if: steps.chequeo.outputs.seguir == 'true'
+        run: python3 generar_acervo.py
+      - name: Publicar cambios
         if: steps.chequeo.outputs.seguir == 'true'
         run: |
           git config user.name "Eureka-Bot"
           git config user.email "bot@eureka.com"
-          git add noticias.json reporte_generacion.json
+          git add noticias.json reporte_generacion.json acervo
           git diff --cached --quiet || git commit -m "Actualización diaria Eureka $(date -u +%Y-%m-%d)"
           git push
