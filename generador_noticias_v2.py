@@ -403,7 +403,8 @@ TEMAS_EXCLUIDOS = [
     "juegos olímpicos", "gol de", "goalkeeper", "portero del",
     # entretenimiento de empresas, promociones y avisos (31 dic 2026)
     "se vuelve musical", "becomes a musical", "musical mientras",
-    "dune part", "estiramientos que te ayudarán", "tirarte pedos",
+    "goes musical", "scam se bacho",
+    "dune part", "dune-part", "dune: part", "estiramientos que te ayudarán", "tirarte pedos",
     "le regalará", "regalará una", "free gift", "when you buy",
     "gratis cuando compre", "convocatoria de ponencias", "call for papers",
     "incertidumbre, inteligencia artificial, guerra",
